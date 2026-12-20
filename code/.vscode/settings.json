@@ -1,0 +1,12 @@
+{
+    "liveServer.settings.ignoreFiles": [
+      ".vscode/**",
+      "**/chroma_db/**",
+      "**/temp_uploads/**",
+      "**/generated_images/**",
+      "**/*.sqlite3",
+      "**/*.bin",
+      "**/*"
+    ]
+  }
+  
