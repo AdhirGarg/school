@@ -9,7 +9,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import StreamingResponse
 
-from backend.ingest import process_pdf
+from backend.ingest import process_document, get_saved_labels, get_ingested_files
 from backend.agent import stream_tutor_pipeline, stream_mcq_more_info, IMAGE_OUTPUT_DIR
 from backend.mcq_service import list_available_chapters, build_quiz, calculate_badge
 from backend.logger import logger
@@ -76,55 +76,65 @@ def grade_mcq_quiz(req: ScoreRequest):
     return calculate_badge(req.score, req.total)
 
 # --- OPTION 2: CHAPTER-SPECIFIC TEXTBOOK Q&A & INGESTION ---
+@app.get("/labels")
+def list_labels():
+    return {"labels": get_saved_labels()}
+@app.get("/files")
+def list_ingested_files():
+    return {"files": get_ingested_files()}
+
 @app.post("/upload")
-async def upload_textbook(
-    subject: str = Form(...),
-    chapter: str = Form("Chapter 1"),
+async def upload_document(
+    labels: str = Form(""),
     file: UploadFile = File(...)
 ):
     req_start = time.perf_counter()
-    logger.info(f"=== API POST /upload | Subject: {subject} | Chapter: {chapter} | File: {file.filename} ===")
-    if not file.filename.lower().endswith(".pdf"):
-        raise HTTPException(status_code=400, detail="Only PDF files are supported.")
+    ext = os.path.splitext(file.filename)[1].lower()
+    if ext not in (".pdf", ".png", ".jpg", ".jpeg", ".webp", ".bmp"):
+        raise HTTPException(status_code=400, detail="Only PDF or Image (PNG/JPG/WEBP) files are supported.")
+
+    label_list = [x.strip() for x in labels.split(",") if x.strip()]
+    logger.info(f"=== API POST /upload | Labels: {label_list} | File: {file.filename} ===")
 
     temp_path = os.path.join(TEMP_UPLOAD_DIR, f"{uuid.uuid4().hex}_{file.filename}")
     try:
         with open(temp_path, "wb") as buffer:
             shutil.copyfileobj(file.file, buffer)
 
-        chunks_added = process_pdf(
+        chunks_added = process_document(
             file_path=temp_path,
-            subject=subject,
-            chapter=chapter,
+            labels=label_list,
             original_filename=file.filename
         )
         total_time = round(time.perf_counter() - req_start, 2)
-        logger.info(f"=== END /upload | Indexed {chunks_added} chunks in {total_time}s ===\n")
         return {
             "status": "success",
             "filename": file.filename,
-            "subject": subject,
-            "chapter": chapter,
+            "labels": label_list,
             "chunks_indexed": chunks_added,
             "processing_time_sec": total_time
         }
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
     finally:
         if os.path.exists(temp_path):
             os.remove(temp_path)
-
 @app.post("/ask")
 async def ask_question(
     request: Request,
-    subject: str = Form(...),
-    chapter: str = Form("all"),
+    subject: str = Form("General"),
     question: str = Form(...),
     allow_web: bool = Form(True),
+    force_web: bool = Form(False),
+    short_answer: bool = Form(False),
     force_diagram: bool = Form(False),
     image: Optional[UploadFile] = File(None)
 ):
     has_img = bool(image and image.filename)
-    logger.info(f"=== API POST /ask | Subject: {subject} | Chapter: {chapter} | Web: {allow_web} | Image: {has_img} ===")
-
+    logger.info(
+        f"=== API POST /ask | Short: {short_answer} | Web: {allow_web} | "
+        f"ForceWeb: {force_web} | Diagram: {force_diagram} | Image: {has_img} ==="
+    )
     temp_image_path = None
     if has_img:
         ext = os.path.splitext(image.filename)[1] or ".jpg"
@@ -136,14 +146,14 @@ async def ask_question(
         try:
             async for chunk in stream_tutor_pipeline(
                 subject=subject,
-                chapter=chapter,
                 raw_question=question,
                 allow_web=allow_web,
+                force_web=force_web,
+                short_answer=short_answer,
                 image_path=temp_image_path,
                 force_diagram=force_diagram
             ):
                 if await request.is_disconnected():
-                    logger.warning("Client disconnected; stopping generation.")
                     break
                 yield chunk
         finally:
@@ -151,3 +161,4 @@ async def ask_question(
                 os.remove(temp_image_path)
 
     return StreamingResponse(event_generator(), media_type="text/event-stream")
+

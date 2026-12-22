@@ -28,6 +28,21 @@
     .msg-user { align-self: flex-end; background: #4f46e5; color: #fff; padding: 12px 16px; border-radius: 14px; max-width: 75%; }
     .msg-bot { align-self: flex-start; background: #fff; border: 1px solid #e2e8f0; padding: 16px; border-radius: 14px; width: 100%; }
     img.preview { max-height: 260px; border-radius: 8px; border: 1px solid #cbd5e1; margin-top: 8px; display: block; }
+
+    /* Option 2: Dedicated Scrollable File Library + Highlighted Ask Workspace */
+    #screenAsk { padding: 12px 16px; gap: 10px; overflow: hidden; }
+    .top-half { flex: 1; min-height: 200px; display: flex; flex-direction: column; gap: 8px; background: #fff; border: 1px solid #cbd5e1; border-radius: 14px; padding: 12px; }
+    .bottom-half { flex: 1; min-height: 0; display: flex; flex-direction: column; background: #fff; border: 2px solid #818cf8; border-radius: 14px; padding: 12px; box-shadow: 0 4px 14px rgba(79,70,229,0.12); }
+    .drop-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; flex-shrink: 0; }
+    .drop-tile { border: 2px dashed #94a3b8; border-radius: 10px; padding: 8px 10px; text-align: center; background: #f8fafc; cursor: pointer; transition: 0.15s; }
+    .drop-tile:hover, .drop-tile.dragover { border-color: #4f46e5; background: #eef2ff; }
+    .files-scroll-box { flex: 1; min-height: 95px; overflow-y: auto; border: 1px solid #cbd5e1; border-radius: 10px; padding: 8px; background: #f8fafc; display: flex; flex-direction: column; gap: 6px; }
+    .file-pill { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; padding: 7px 10px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 13px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }
+    .lbl-tag { background: #e0e7ff; color: #3730a3; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 700; margin-left: 4px; }
+    .highlighted-ask-bar { background: #eef2ff; border: 2px solid #6366f1; border-radius: 12px; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 6px; }
+    .highlighted-ask-bar input[type="text"] { background: #ffffff; border: 1.5px solid #818cf8; font-size: 14.5px; padding: 10px 12px; font-weight: 500; }
+    .highlighted-ask-bar input[type="text"]:focus { outline: none; border-color: #4338ca; box-shadow: 0 0 0 3px rgba(99,102,241,0.2); }
+
   </style>
 </head>
 <body>
@@ -96,53 +111,81 @@
     <div id="mcqResultCard" class="card" style="display: none;"></div>
   </section>
   <section id="screenAsk" class="screen">
-    <div class="card" style="padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
-      <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
-        <select id="askSubject">
-          <option value="Science">Science</option>
-          <option value="Maths">Maths</option>
-          <option value="English">English</option>
-          <option value="SST">SST</option>
-        </select>
-        <select id="askChapter">
-          <option value="Chapter 1">Chapter 1</option>
-          <option value="Chapter 2">Chapter 2</option>
-          <option value="Chapter 10">Chapter 10</option>
-          <option value="all">All Chapters</option>
-        </select>
-        <label style="font-size: 13px;"><input id="webToggle" type="checkbox" checked /> Web Fallback</label>
-        <label style="font-size: 13px;"><input id="diagramToggle" type="checkbox" /> Diagram</label>
+    <!-- TOP SECTION: LABELS, COMPACT DROP TILES & DEDICATED SCROLLABLE FILE LIST -->
+    <div class="top-half">
+      <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; flex-shrink: 0;">
+        <span style="font-size: 12px; font-weight: 700; color: #334155;">🏷️ Labels:</span>
+        <div id="labelChipsContainer" style="display: flex; flex-wrap: wrap; gap: 5px;"></div>
+        <input id="newLabelInput" type="text" placeholder="+ New label" style="font-size: 12px; padding: 4px 8px; width: 115px;" />
+        <button type="button" class="secondary" style="padding: 4px 8px; font-size: 12px;" onclick="addNewLabelChip()">Add</button>
       </div>
-      <button type="button" class="secondary" onclick="document.getElementById('pdfModal').showModal()">➕ Extra: Upload Textbook PDF</button>
+
+      <!-- Compact Drag & Drop Tiles -->
+      <div class="drop-grid">
+        <div id="pdfDropTile" class="drop-tile" onclick="document.getElementById('tilePdfInput').click()">
+          <input type="file" id="tilePdfInput" accept=".pdf" style="display: none;" onchange="handleTileUpload(this.files[0])" />
+          <div style="font-weight: 700; font-size: 13px; color: #1e293b;">📄 Drop / Browse PDF Book</div>
+        </div>
+
+        <div id="imgDropTile" class="drop-tile" onclick="document.getElementById('tileImgInput').click()">
+          <input type="file" id="tileImgInput" accept="image/*" style="display: none;" onchange="handleTileUpload(this.files[0])" />
+          <div style="font-weight: 700; font-size: 13px; color: #1e293b;">🖼️ Drop / Browse Image Notes</div>
+        </div>
+      </div>
+
+      <div id="tileUploadStatus" style="font-size: 12px; font-weight: 600; color: #4338ca; display: none; flex-shrink: 0;"></div>
+
+      <!-- Dedicated Scrollable Indexed Files View -->
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
+        <span style="font-size: 12.5px; font-weight: 700; color: #1e293b;">📚 Indexed Files &amp; Books (Scrollable):</span>
+        <button type="button" class="secondary" style="padding: 2px 8px; font-size: 11px;" onclick="loadIngestedFiles()">↻ Refresh</button>
+      </div>
+      <div id="ingestedFilesList" class="files-scroll-box">
+        <span style="font-size: 12.5px; color: #64748b;">Loading indexed files...</span>
+      </div>
     </div>
 
-    <div id="chatFeed"></div>
+    <!-- BOTTOM 54%: CHAT RESPONSE FEED + HIGHLIGHTED QUESTION INPUT -->
+    <!-- BOTTOM SECTION: CHAT RESPONSE FEED (Hidden until first question) + HIGHLIGHTED QUESTION INPUT -->
+    <div id="bottomWorkspace" class="bottom-half" style="flex: 0 0 auto;">
+      <div id="chatFeed" style="display: none; flex: 1; overflow-y: auto; flex-direction: column; gap: 10px; padding-bottom: 8px; margin-bottom: 6px;"></div>
 
-    <form id="askForm" style="background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
-      <input id="imgFile" type="file" accept="image/*" style="font-size: 12px; width: 170px;" />
-      <input id="qInput" type="text" required placeholder="Ask from selected Subject & Chapter..." style="flex: 1; min-width: 180px;" />
-      <button type="submit" id="sendBtn" class="primary">Ask</button>
-    </form>
+      <form id="askForm" class="highlighted-ask-bar" style="margin-top: 0;">
+        <input id="imgFile" type="file" accept="image/*" title="Attach question photo" style="font-size: 12px; width: 165px; background: #fff; padding: 5px; border-radius: 8px;" />
+        <input id="qInput" type="text" required placeholder="✨ Type your question here from any indexed book or image..." style="flex: 1; min-width: 190px;" />
+        <label style="font-size: 12.5px; font-weight: 600; color: #312e81;" title="Limit answer to ~30 words for faster response"><input id="shortToggle" type="checkbox" checked/> Short</label>
+        <label style="font-size: 12.5px; font-weight: 600; color: #312e81;"><input id="webToggle" type="checkbox" checked /> Web</label>
+        <label style="font-size: 12.5px; font-weight: 600; color: #312e81;"><input id="diagramToggle" type="checkbox" /> Diagram</label>
+        <button type="submit" id="sendBtn" class="primary" style="padding: 10px 18px; font-size: 14.5px;">Ask 🚀</button>
+      </form>
+    </div>
+
   </section>
 
-  <dialog id="pdfModal" style="border: none; border-radius: 12px; padding: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); max-width: 420px; width: 92%;">
+
+
+  <dialog id="pdfModal" style="border: none; border-radius: 12px; padding: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); max-width: 450px; width: 92%;">
     <form id="pdfForm" style="display: flex; flex-direction: column; gap: 12px;">
-      <h3 style="margin: 0;">📚 Ingest Textbook Chapter (Extra)</h3>
-      <select id="pdfSubject">
-        <option value="Science">Science</option>
-        <option value="Maths">Maths</option>
-        <option value="English">English</option>
-        <option value="SST">SST</option>
-      </select>
-      <input id="pdfChapter" type="text" value="Chapter 1" required placeholder="e.g., Chapter 1" />
+      <h3 style="margin: 0;">📚 Ingest Book / Paper PDF</h3>
+
+      <div>
+        <div style="font-size: 12.5px; font-weight: 700; color: #334155; margin-bottom: 6px;">🏷️ Select Labels (Click to toggle):</div>
+        <div id="labelChipsContainer" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px;"></div>
+        <div style="display: flex; gap: 6px;">
+          <input id="newLabelInput" type="text" placeholder="Add new label (e.g., History Notes)..." style="flex: 1; font-size: 13px; padding: 6px 10px;" />
+          <button type="button" class="secondary" onclick="addNewLabelChip()">+ Add</button>
+        </div>
+      </div>
+
       <input id="pdfFile" type="file" accept=".pdf" required />
       <div id="pdfMsg" style="font-size: 13px; color: #4338ca;"></div>
       <div style="display: flex; justify-content: flex-end; gap: 8px;">
         <button type="button" class="secondary" onclick="document.getElementById('pdfModal').close()">Close</button>
-        <button type="submit" id="indexBtn" class="primary" style="background: #10b981;">Index Chapter PDF</button>
+        <button type="submit" id="indexBtn" class="primary" style="background: #10b981;">Index PDF</button>
       </div>
     </form>
   </dialog>
+
 
   <script>
     const API = "http://localhost:8000";
@@ -328,12 +371,16 @@
             const ev = JSON.parse(line.slice(6));
 
             if (ev.type === "textbook") {
-              const src = ev.data.source ? ' <small style="color:#059669;">[' + ev.data.source + ']</small>' : "";
+              const lblBadge = (ev.data.labels && ev.data.labels !== "Unlabeled")
+                ? '<span style="background:#e0e7ff;color:#3730a3;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:700;margin-left:6px;">🏷️ ' + ev.data.labels + '</span>'
+                : "";
+              const src = ev.data.source ? ' <small style="color:#059669;font-weight:600;">[' + ev.data.source + ']</small>' : "";
               tbEl.innerHTML =
-                '<strong>📖 Exact Textbook Context:</strong>' + src +
-                '<div style="margin-top:4px;color:#334155;background:#fff;padding:8px 10px;border-radius:6px;border:1px solid #e2e8f0;">' +
+                '<strong>📖 Exact Textbook Context:</strong>' + lblBadge + src +
+                '<div style="margin-top:6px;color:#334155;background:#fff;padding:8px 10px;border-radius:6px;border:1px solid #e2e8f0;">' +
                 ev.data.text + '</div>';
-            } else if (ev.type === "web_status") {
+            }
+            else if (ev.type === "web_status") {
               webEl.innerHTML = '<strong>🌐 Web Insight (30–40 words):</strong> <small style="color:#4338ca;">' + ev.message + '</small><div id="miWebText" style="margin-top:4px;color:#334155;"></div>';
               webTextEl = document.getElementById("miWebText");
             } else if (ev.type === "web_token") {
@@ -352,6 +399,68 @@
       } finally {
         btn.disabled = false;
       }
+    }
+
+    let selectedLabels = new Set(["Class 8", "Science Textbook"]);
+
+    async function loadLabels() {
+      try {
+        const res = await fetch(API + "/labels");
+        const data = await res.json();
+        renderLabelChips(data.labels || []);
+      } catch (err) {
+        renderLabelChips(["Class 8", "Class 9", "Science Textbook", "Science Previous Paper", "Geography Book"]);
+      }
+    }
+
+    const FALLBACK_LABELS  = [
+        "Class 8",
+        "Class 9",
+        "Science Textbook",
+        "Science Previous Paper",
+        "Geography Book",
+        "History & Civics Book",
+        "Mathematics Book",
+        "English Book",
+    ]
+
+    function openUploadModal() {
+      renderLabelChips(FALLBACK_LABELS); // Show chips immediately
+      loadLabels();                      // Sync any custom labels from backend
+      document.getElementById("pdfModal").showModal();
+    }
+
+    function renderLabelChips(allLabels) {
+      const box = document.getElementById("labelChipsContainer");
+      box.innerHTML = "";
+      allLabels.forEach(lbl => {
+        const active = selectedLabels.has(lbl);
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.textContent = (active ? "✓ " : "+ ") + lbl;
+        chip.style.cssText = active
+          ? "background:#4f46e5;color:#fff;border:1px solid #4338ca;padding:5px 10px;border-radius:16px;font-size:12px;font-weight:600;cursor:pointer;"
+          : "background:#f1f5f9;color:#334155;border:1px solid #cbd5e1;padding:5px 10px;border-radius:16px;font-size:12px;cursor:pointer;";
+        chip.onclick = () => {
+          if (selectedLabels.has(lbl)) selectedLabels.delete(lbl);
+          else selectedLabels.add(lbl);
+          renderLabelChips(allLabels);
+        };
+        box.appendChild(chip);
+      });
+    }
+
+    function addNewLabelChip() {
+      const inp = document.getElementById("newLabelInput");
+      const val = inp.value.trim();
+      if (!val) return;
+      selectedLabels.add(val);
+      inp.value = "";
+      // Gather existing chip names + new one
+      const existing = Array.from(document.getElementById("labelChipsContainer").children)
+        .map(b => b.textContent.replace(/^[✓+]\s/, ""));
+      const merged = Array.from(new Set([...existing, val]));
+      renderLabelChips(merged);
     }
 
     function selectOption(chosenNum, clickedBtn) {
@@ -426,19 +535,23 @@
       const msg = document.getElementById("pdfMsg");
       const btn = document.getElementById("indexBtn");
       btn.disabled = true;
-      msg.textContent = "⏳ Indexing chapter PDF...";
+      msg.textContent = "⏳ Indexing PDF...";
 
       const fd = new FormData();
-      fd.append("subject", document.getElementById("pdfSubject").value);
-      fd.append("chapter", document.getElementById("pdfChapter").value);
+      fd.append("labels", Array.from(selectedLabels).join(", "));
       fd.append("file", document.getElementById("pdfFile").files[0]);
 
       try {
         const res = await fetch(API + "/upload", { method: "POST", body: fd });
         const data = await res.json();
-        msg.textContent = res.ok
-          ? "✅ Indexed " + data.chunks_indexed + " chunks into " + data.subject + " (" + data.chapter + ") in " + data.processing_time_sec + "s"
-          : "❌ " + (data.detail || "Upload failed");
+        if (res.ok) {
+          const applied = (data.labels && data.labels.length) ? data.labels.join(", ") : "Unlabeled";
+          msg.textContent = "✅ Indexed " + data.chunks_indexed + " chunks [" + applied + "] in " + data.processing_time_sec + "s";
+          document.getElementById("pdfFile").value = "";
+          await loadLabels();
+        } else {
+          msg.textContent = "❌ " + (data.detail || "Upload failed");
+        }
       } catch (err) {
         msg.textContent = "❌ Error: " + err.message;
       } finally {
@@ -446,18 +559,23 @@
       }
     };
 
+
+
     document.getElementById("askForm").onsubmit = async (e) => {
       e.preventDefault();
       const chatFeed = document.getElementById("chatFeed");
+      chatFeed.style.display = "flex";
+      document.getElementById("bottomWorkspace").style.flex = "1";
+
       const q = document.getElementById("qInput").value.trim();
-      const subj = document.getElementById("askSubject").value;
-      const chap = document.getElementById("askChapter").value;
       const img = document.getElementById("imgFile").files[0];
       const sendBtn = document.getElementById("sendBtn");
 
+      if (!q) return;
+
+      // Render User Message Bubble
       const uBox = document.createElement("div");
       uBox.className = "msg-user";
-      uBox.innerHTML = '<div style="font-size:11px;opacity:0.8;margin-bottom:4px;font-weight:700;">' + subj + ' • ' + chap + '</div>';
       const uText = document.createElement("div");
       uText.textContent = q;
       uBox.appendChild(uText);
@@ -469,10 +587,12 @@
       }
       chatFeed.appendChild(uBox);
 
+      // Prepare FormData (no subject or chapter dropdowns needed)
       const fd = new FormData();
-      fd.append("subject", subj);
-      fd.append("chapter", chap);
       fd.append("question", q);
+      const isShort = document.getElementById("shortToggle")?.checked || false;
+      console.log("Sending short_answer:", isShort);
+      fd.append("short_answer", isShort);
       fd.append("allow_web", document.getElementById("webToggle").checked);
       fd.append("force_diagram", document.getElementById("diagramToggle").checked);
       if (img) fd.append("image", img);
@@ -481,6 +601,7 @@
       document.getElementById("imgFile").value = "";
       sendBtn.disabled = true;
 
+      // Render Streaming Tutor Card
       const bBox = document.createElement("div");
       bBox.className = "msg-bot";
       const statusEl = document.createElement("div");
@@ -539,6 +660,79 @@
         chatFeed.scrollTop = chatFeed.scrollHeight;
       }
     };
+
+
+        // Load & render list of ingested files and their labels
+        async function loadIngestedFiles() {
+      const listEl = document.getElementById("ingestedFilesList");
+      try {
+        const res = await fetch(API + "/files");
+        const data = await res.json();
+        const files = data.files || [];
+        if (files.length === 0) {
+          listEl.innerHTML = '<span style="font-size:12px;color:#94a3b8;">No files indexed yet. Drop a PDF or Image above!</span>';
+          return;
+        }
+        listEl.innerHTML = "";
+        files.forEach(f => {
+          const row = document.createElement("div");
+          row.className = "file-pill";
+          const icon = f.type === "Image" ? "🖼️" : "📄";
+          const badges = (f.labels || []).map(l => `<span class="lbl-tag">${l}</span>`).join("");
+          row.innerHTML = `<span>${icon} <strong>${f.filename}</strong> <small style="color:#64748b;">(${f.chunks} chunks)</small></span><div>${badges}</div>`;
+          listEl.appendChild(row);
+        });
+      } catch (err) {
+        listEl.innerHTML = '<span style="font-size:12px;color:#dc2626;">Could not load file list.</span>';
+      }
+    }
+
+    // Handle file drop or browse selection on either tile
+    async function handleTileUpload(file) {
+      if (!file) return;
+      const statusEl = document.getElementById("tileUploadStatus");
+      statusEl.style.display = "block";
+      statusEl.style.color = "#4338ca";
+      statusEl.textContent = `⏳ Indexing "${file.name}" with labels [${Array.from(selectedLabels).join(", ")}]...`;
+
+      const fd = new FormData();
+      fd.append("labels", Array.from(selectedLabels).join(", "));
+      fd.append("file", file);
+
+      try {
+        const res = await fetch(API + "/upload", { method: "POST", body: fd });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Upload failed");
+        statusEl.style.color = "#059669";
+        statusEl.textContent = `✅ Indexed "${data.filename}" (${data.chunks_indexed} chunks in ${data.processing_time_sec}s)`;
+        await loadLabels();
+        await loadIngestedFiles();
+      } catch (err) {
+        statusEl.style.color = "#dc2626";
+        statusEl.textContent = `❌ Error: ${err.message}`;
+      }
+    }
+
+    // Wire up HTML5 Drag & Drop events on both tiles
+    ["pdfDropTile", "imgDropTile"].forEach(id => {
+      const tile = document.getElementById(id);
+      tile.addEventListener("dragover", e => { e.preventDefault(); tile.classList.add("dragover"); });
+      tile.addEventListener("dragleave", () => tile.classList.remove("dragover"));
+      tile.addEventListener("drop", e => {
+        e.preventDefault();
+        tile.classList.remove("dragover");
+        if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+          handleTileUpload(e.dataTransfer.files[0]);
+        }
+      });
+    });
+
+    // Initialize labels and file library on load
+    renderLabelChips(["Class 8", "Class 9", "Science Textbook", "Science Previous Paper", "Geography Book"]);
+    loadLabels();
+    loadIngestedFiles();
+
+
   </script>
 </body>
 </html>

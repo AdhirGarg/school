@@ -27,6 +27,15 @@ os.makedirs(IMAGE_OUTPUT_DIR, exist_ok=True)
 # Keep main LLM pinned in memory; unload vision model immediately after use (keep_alive=0)
 main_llm = ChatOllama(model=LLM_MODEL, temperature=0.1, num_ctx=2048, keep_alive="30m")
 fast_llm = ChatOllama(model=LLM_MODEL, temperature=0, num_ctx=1024, num_predict=40, keep_alive="30m", repeat_penalty=1.15)
+short_llm = ChatOllama(
+    model=LLM_MODEL,
+    temperature=0.1,
+    num_ctx=768,
+    num_predict=45,
+    repeat_penalty=1.15,
+    keep_alive="30m"
+)
+
 vision_llm = ChatOllama(
     model=VISION_MODEL,
     temperature=0.1,
@@ -46,26 +55,46 @@ def _check_internet(timeout: float = 1.5) -> bool:
         return False
 
 def _fetch_textbook_excerpt(subject: str, chapter: str, question_text: str) -> dict:
-    """Retrieves the top matching textbook passage and page citation from ChromaDB."""
+    """Retrieves the top matching passage strictly from the subject's textbook (e.g., 'Science Textbook')."""
     try:
         vectorstore = get_vectorstore()
-        chroma_filter = {"subject": subject.strip().lower()}
-        if chapter and chapter.strip().lower() != "all":
-            chroma_filter = {
-                "$and": [
-                    {"subject": subject.strip().lower()},
-                    {"chapter": chapter.strip().lower()}
-                ]
-            }
-        docs = vectorstore.similarity_search(question_text, k=1, filter=chroma_filter)
-        if not docs:
-            return {"found": False, "text": "No matching passage found in uploaded textbook.", "source": ""}
+        target_label = f"{subject.strip()} Textbook".lower()
 
-        doc = docs[0]
-        source = f"{doc.metadata.get('source_file', 'Textbook')} (Page {doc.metadata.get('page_num', '?')})"
-        return {"found": True, "text": doc.page_content.strip(), "source": source}
+        # Fetch top 6 candidates and filter strictly to documents labeled '<Subject> Textbook'
+        raw_docs = vectorstore.similarity_search(question_text, k=6)
+        matched_docs = [
+            d for d in raw_docs
+            if target_label in d.metadata.get("labels", "").lower()
+        ]
+
+        # Fallback: match any document containing the subject name if no '<Subject> Textbook' label was used
+        if not matched_docs:
+            matched_docs = [
+                d for d in raw_docs
+                if subject.strip().lower() in d.metadata.get("labels", "").lower()
+            ]
+
+        if not matched_docs:
+            return {
+                "found": False,
+                "text": f"No matching passage found in '{subject} Textbook'.",
+                "source": "",
+                "labels": ""
+            }
+
+        doc = matched_docs[0]
+        fname = doc.metadata.get("source_file", "Textbook")
+        page = doc.metadata.get("page_num", "?")
+        lbls = doc.metadata.get("labels", "")
+        return {
+            "found": True,
+            "text": doc.page_content.strip(),
+            "source": f"{fname} (Page {page})",
+            "labels": lbls
+        }
     except Exception as e:
-        return {"found": False, "text": f"Textbook lookup error: {e}", "source": ""}
+        return {"found": False, "text": f"Textbook lookup error: {e}", "source": "", "labels": ""}
+
 
 def _fetch_web_summary(subject: str, question_text: str, correct_answer: str) -> dict:
     """Checks online status, searches DuckDuckGo, and summarizes into 30-40 words."""
@@ -216,17 +245,18 @@ def analyze_uploaded_image(image_path: str, user_question: str) -> str:
     if ocr_text:
         return f"OCR Text: {ocr_text} | Visual Description: {vlm_desc}"
     return vlm_desc
-
 async def stream_tutor_pipeline(
-    subject: str,
-    raw_question: str,
+    subject: str = "General",
+    raw_question: str = "",
     allow_web: bool = True,
+    force_web: bool = False,
+    short_answer: bool = False,
     image_path: Optional[str] = None,
-    force_diagram: bool = False,
-    chapter: str = "all"
+    force_diagram: bool = False
 ):
     req_start = time.perf_counter()
     sources = []
+    referred_books = []
 
     def sse(payload: dict) -> str:
         return f"data: {json.dumps(payload)}\n\n"
@@ -236,111 +266,113 @@ async def stream_tutor_pipeline(
         vision_context = ""
         if image_path and os.path.exists(image_path):
             t0 = time.perf_counter()
-            logger.info("▶ START: Node 1 - Fast Vision / OCR Analysis")
             yield sse({"type": "status", "message": "👁️ Reading uploaded image..."})
-
             vision_context = analyze_uploaded_image(image_path, raw_question)
-            logger.info(f"✔ DONE : Vision Analysis ({time.perf_counter() - t0:.2f}s)")
             yield sse({"type": "vision", "vision_extracted": vision_context})
             await asyncio.sleep(0)
 
-        # 2. Fast Query Rewriting
-        t1 = time.perf_counter()
-        logger.info("▶ START: Node 2 - Query Rewrite")
-        yield sse({"type": "status", "message": "🔍 Optimizing search query..."})
+        # 2. Fast Query Rewriting (Skip LLM call in Short mode for instant retrieval!)
+        if short_answer:
+            optimized_query = (raw_question + " " + vision_context).strip()
+            logger.info(f"⚡ FAST : Skipped LLM Query Rewrite in Short mode -> '{optimized_query[:60]}'")
+            yield sse({"type": "query", "rewritten_query": optimized_query})
+        else:
+            t1 = time.perf_counter()
+            logger.info("▶ START: Node 2 - Query Rewrite")
+            yield sse({"type": "status", "message": "🔍 Optimizing search query..."})
+            combined_input = raw_question + (f"\n[Image: {vision_context}]" if vision_context else "")
+            rewrite_prompt = (
+                f"Convert this Class 8 question into a 3-to-6 word textbook search query. "
+                f"Output ONLY the keywords:\n{combined_input}"
+            )
+            optimized_query = fast_llm.invoke(rewrite_prompt).content.strip().strip('"')
+            logger.info(f"✔ DONE : Query Rewrite -> '{optimized_query}' ({time.perf_counter() - t1:.2f}s)")
+            yield sse({"type": "query", "rewritten_query": optimized_query})
 
-        combined_input = raw_question + (f"\n[Image: {vision_context}]" if vision_context else "")
-        rewrite_prompt = (
-            f"Convert this Class 8 {subject} question into a 3-to-6 word textbook search query. "
-            f"Output ONLY the keywords:\n{combined_input}"
-        )
-        optimized_query = fast_llm.invoke(rewrite_prompt).content.strip().strip('"')
-        logger.info(f"✔ DONE : Query Rewrite -> '{optimized_query}' ({time.perf_counter() - t1:.2f}s)")
-        yield sse({"type": "query", "rewritten_query": optimized_query})
 
-        # 3. ChromaDB Retrieval (Local CPU embeddings - zero Ollama swap)
-        t2 = time.perf_counter()
-        logger.info("▶ START: Node 3 - ChromaDB Retrieval")
-        yield sse({"type": "status", "message": f"📖 Searching {subject} textbook..."})
-
-        vectorstore = get_vectorstore()
-        chroma_filter = {"subject": subject.strip().lower()}
-
-        if chapter and chapter.strip().lower() != "all":
-            chroma_filter = {
-                "$and": [
-                    {"subject": subject.strip().lower()},
-                    {"chapter": chapter.strip().lower()}
-                ]
-            }
-
-        results_with_scores = vectorstore.similarity_search_with_score(
-            optimized_query,
-            k=3,
-            filter=chroma_filter
-        )
-
+        # 3. ChromaDB Retrieval (Skip if user clicked 'Search on Web' follow-up)
         retrieved_context = ""
-        sources = []
         best_score = 999.0
 
-        if results_with_scores:
-            best_score = results_with_scores[0][1]
-            blocks = []
-            for doc, score in results_with_scores:
-                tag = f"{doc.metadata.get('source_file', 'Textbook')} (Page {doc.metadata.get('page_num', '?')})"
-                sources.append(tag)
-                blocks.append(f"[Source: {tag}]\n{doc.page_content}")
-            retrieved_context = "\n\n---\n\n".join(blocks)
-            sources = list(dict.fromkeys(sources))
+        if not force_web:
+            yield sse({"type": "status", "message": "📖 Searching indexed books..."})
+            vectorstore = get_vectorstore()
+            results_with_scores = vectorstore.similarity_search_with_score(optimized_query, k=3)
 
-        logger.info(f"✔ DONE : Retrieval ({len(results_with_scores)} chunks, best_dist={best_score:.3f}, {time.perf_counter() - t2:.2f}s)")
+            if results_with_scores:
+                best_score = results_with_scores[0][1]
+                blocks = []
+                for doc, score in results_with_scores:
+                    fname = doc.metadata.get("source_file", "Textbook")
+                    page = doc.metadata.get("page_num", "?")
+                    lbls = doc.metadata.get("labels", "")
+                    label_prefix = f"[{lbls}] " if lbls and lbls != "Unlabeled" else ""
+                    tag = f"{label_prefix}{fname} (Page {page})"
+                    sources.append(tag)
+                    referred_books.append(f"{fname} ({lbls})" if lbls else fname)
+                    blocks.append(f"[Source: {tag}]\n{doc.page_content}")
+                retrieved_context = "\n\n---\n\n".join(blocks)
+                sources = list(dict.fromkeys(sources))
+                referred_books = list(dict.fromkeys(referred_books))
 
-        # 4. Fast Distance-Based Routing (Skips extra LLM grader call)
-        needs_web = (not retrieved_context.strip()) or (best_score > 0.90)
-        logger.info(f"   └─ Route Decision -> needs_web={needs_web} (dist={best_score:.3f})")
+        # 4. Route Decision
+        needs_web = force_web or (not retrieved_context.strip()) or (best_score > 0.90)
 
         # 5. Conditional Web Search
         if needs_web:
-            if not allow_web:
-                msg = "I could not find this in your uploaded Class 8 textbook, and **Web Search** is currently turned off."
+            if not allow_web and not force_web:
+                msg = "I could not find this in your indexed books, and **Web Search** is turned off."
                 yield sse({"type": "token", "text": msg})
-                yield sse({"type": "done", "sources": [], "total_time_sec": round(time.perf_counter() - req_start, 2)})
+                yield sse({
+                    "type": "done",
+                    "sources": [],
+                    "referred_books": [],
+                    "used_web": False,
+                    "original_question": raw_question,
+                    "total_time_sec": round(time.perf_counter() - req_start, 2)
+                })
                 return
 
-            t4 = time.perf_counter()
-            logger.info("▶ START: Node 5 - DuckDuckGo Web Search")
             yield sse({"type": "status", "message": "🌐 Searching the web..."})
             try:
-                retrieved_context = web_search_tool.invoke(f"Class 8 {subject} {optimized_query}")
+                retrieved_context = web_search_tool.invoke(f"Class 8 {optimized_query}")
                 sources = ["DuckDuckGo Web Search"]
+                referred_books = ["Web Search (DuckDuckGo)"]
             except Exception as e:
                 retrieved_context = f"Web search error: {e}"
                 sources = ["Web Search Error"]
-            logger.info(f"✔ DONE : Web Search ({time.perf_counter() - t4:.2f}s)")
 
-        # 6. Token-by-Token Answer Streaming
-        t5 = time.perf_counter()
-        logger.info("▶ START: Node 6 - Streaming Final Answer")
+        # 6. Token-by-Token Answer Streaming (With Optional 30-Word Cap)
         yield sse({"type": "status", "message": "✍️ Writing answer..."})
-
         vision_note = f"\nImage Content: {vision_context}" if vision_context else ""
-        answer_prompt = (
-            f"You are a helpful Class 8 {subject} tutor. Explain clearly step-by-step using ONLY the provided context.\n\n"
-            f"Question: {raw_question}{vision_note}\n\nContext:\n{retrieved_context}"
-        )
 
-        for chunk in main_llm.stream(answer_prompt):
-            if chunk.content:
+        if short_answer:
+            answer_prompt = (
+                f"Answer in ONE short paragraph of 25 to 30 words maximum. Do not use bullet points or lists.\n"
+                f"Question: {raw_question}{vision_note}\nContext:\n{retrieved_context[:1000]}"
+            )
+            # 45 tokens is roughly 30-33 words, forcing Ollama to stop generating early
+            active_llm = short_llm
+        else:
+            answer_prompt = (
+                f"You are a helpful Class 8 tutor. Explain clearly step-by-step suitable for a Class 8 student. "
+                f"Base your answer strictly on the provided context.\n\n"
+                f"Question: {raw_question}{vision_note}\n\nContext:\n{retrieved_context}"
+            )
+            active_llm = main_llm
+
+        word_count = 0
+        for chunk in active_llm.stream(answer_prompt):
+             if chunk.content:
                 yield sse({"type": "token", "text": chunk.content})
-
-        logger.info(f"✔ DONE : Answer Streamed ({time.perf_counter() - t5:.2f}s)")
+                if short_answer:
+                    word_count += len(chunk.content.split())
+                    if word_count >= 35:
+                        break
 
         # 7. Keyword / Checkbox-Gated Visual Generation
         wants_visual = force_diagram or any(k in raw_question.lower() for k in VISUAL_KEYWORDS)
         if wants_visual:
-            t6 = time.perf_counter()
-            logger.info("▶ START: Node 7 - Generating Visual PNG")
             yield sse({"type": "status", "message": "📊 Drawing diagram..."})
             try:
                 vis_prompt = (
@@ -360,18 +392,22 @@ async def stream_tutor_pipeline(
 
                 if os.path.exists(out_path):
                     yield sse({"type": "image", "image_url": f"http://localhost:8000/images/{fname}"})
-                logger.info(f"✔ DONE : Visual Check ({time.perf_counter() - t6:.2f}s)")
             except Exception as e:
                 logger.warning(f"   └─ Visual generation skipped: {e}")
 
         total_time = round(time.perf_counter() - req_start, 2)
-        logger.info(f"=== END /ask | Total Request Time: {total_time}s ===\n")
-        yield sse({"type": "done", "sources": sources, "total_time_sec": total_time})
+        yield sse({
+            "type": "done",
+            "sources": sources,
+            "referred_books": referred_books,
+            "used_web": needs_web,
+            "original_question": raw_question,
+            "total_time_sec": total_time
+        })
 
     except GeneratorExit:
-        logger.warning("⚠ Client disconnected from stream early (browser closed or timed out).")
         return
     except Exception as e:
         logger.exception(f"✖ CRITICAL ERROR inside stream_tutor_pipeline: {e}")
         yield sse({"type": "token", "text": f"\n\n**Backend Error:** {str(e)}"})
-        yield sse({"type": "done", "sources": [], "total_time_sec": round(time.perf_counter() - req_start, 2)})
+        yield sse({"type": "done", "sources": [], "referred_books": [], "used_web": False, "original_question": raw_question, "total_time_sec": round(time.perf_counter() - req_start, 2)})
