@@ -2,8 +2,8 @@
 
 An interactive, zero-cost **Agentic RAG & Quiz Desktop Application** built for Class 8 students using **FastAPI**, **Ollama**, **ChromaDB**, and a self-contained **HTML/JavaScript** frontend. It runs completely locally on Windows 11 with no API fees or token limits—supporting textbook Q&A, photo/diagram analysis, programmatic PNG diagram generation, and chapter-wise MCQ quizzes with badges.
 
-![App Overview Banner](docs/images/app-overview-placeholder.png)
-![App Overview Banner](docs/images/app-overview-placeholder2.png)
+![App Overview Banner](code/docs/images/app-overview-placeholder.png)
+![App Overview Banner](code/docs/images/app-overview-placeholder1.png)
 ---
 
 ## ✨ Key Features
@@ -14,8 +14,8 @@ An interactive, zero-cost **Agentic RAG & Quiz Desktop Application** built for C
 * **Streaming "More Info" Race:** Clicking **🔍 More Info** runs two tasks concurrently—fetching the exact passage from the subject's textbook while streaming a 30–40 word web insight when online.
 * **Final Score & Badges:** Automatically calculates percentage accuracy and awards achievement badges (*Grandmaster Scholar*, *Gold*, *Silver*, *Bronze*).
 
-![MCQ Quiz & Badge Screenshot](docs/images/mcq-quiz-placeholder.png)
-![MCQ Quiz & Badge Screenshot](docs/images/mcq-quiz-placeholder1.png)
+![MCQ Quiz & Badge Screenshot](code/docs/images/mcq-quiz-placeholder.png)
+![MCQ Quiz & Badge Screenshot](code/docs/images/mcq-quiz-placeholder1.png)
 
 ### 2️⃣ Ask Textbook (Agentic RAG + Multimodal)
 * **Drag-and-Drop Library Ingestion:** Upload **PDF books/papers** or **Image notes/diagrams** via two dedicated drag-and-drop tiles.
@@ -29,8 +29,8 @@ An interactive, zero-cost **Agentic RAG & Quiz Desktop Application** built for C
   * **Diagram & Photo Labeling (`Matplotlib` / `Pillow`):** Generates clean PNG charts, geometry figures, or labeled diagrams when requested.
   * **Transparent Citations & Next-Step Prompts:** Displays exact book/page sources and offers one-click follow-up actions (*Search on Web*, *Show in Bullet Points*, *Ask Another Query*).
 
-![Ask Textbook & Diagram Screenshot](docs/images/ask-textbook-placeholder.png)
-![Ask Textbook & Diagram Screenshot](docs/images/ask-textbook-placeholder1.png)
+![Ask Textbook & Diagram Screenshot](code/docs/images/ask-textbook-placeholder.png)
+![Ask Textbook & Diagram Screenshot](code/docs/images/ask-textbook-placeholder1.png)
 ---
 
 ## 🛠️ Prerequisites
