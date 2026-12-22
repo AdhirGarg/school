@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pypdf
+chromadb
+langchain-core
+langchain-community
+langchain-ollama
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+duckduckgo-search
+rapidocr-onnxruntime
+pillow
+matplotlib
