@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Ecosystems",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Which British ecologist first coined and brought the term 'Ecosystem' into use in 1935?",
+        "Question_image": "",
+        "Options": {
+          "1": "Robert Whittaker",
+          "2": "Charles Darwin",
+          "3": "A. G. Tansley",
+          "4": "Ernst Haeckel"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because Arthur George Tansley introduced the term 'ecosystem' in 1935 to describe the interacting system of biotic and abiotic components. Options 1, 2, and 4 are known for five-kingdom classification, natural selection, and coining 'ecology' respectively."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Air, water, minerals, and soil belong to which category of factors in an ecosystem?",
+        "Question_image": "",
+        "Options": {
+          "1": "Inorganic (abiotic) factors",
+          "2": "Organic factors",
+          "3": "Primary consumers",
+          "4": "Decomposers"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because air, water, minerals, and soil are non-living inorganic abiotic components of an ecosystem. Option 2 includes proteins, carbohydrates, and fats, while Options 3 and 4 are living biotic components."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Why are green plants called 'producers' (autotrophs) in an ecosystem?",
+        "Question_image": "",
+        "Options": {
+          "1": "They break down dead animals into soil minerals.",
+          "2": "They hunt and eat herbivorous insects.",
+          "3": "They absorb oxygen and release carbon dioxide during the day.",
+          "4": "They synthesize their own food using sunlight, water, and carbon dioxide through photosynthesis."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because green plants contain chlorophyll and manufacture organic food from simple inorganic substances using solar energy, supporting all other organisms. Option 1 describes decomposers, Option 2 describes consumers, and Option 3 reverses photosynthesis."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which ecological role does a human being (Man) occupy in an ecosystem?",
+        "Question_image": "",
+        "Options": {
+          "1": "Producer",
+          "2": "Consumer",
+          "3": "Decomposer",
+          "4": "Abiotic physical factor"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because humans cannot make food via photosynthesis and instead obtain energy by eating plants and animals, making them consumers. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 5,
+        "Question_text": "In a grassland ecosystem, which group of organisms acts as primary consumers (herbivores)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cow, deer, rabbit, and grasshopper",
+          "2": "Lion, tiger, and hyena",
+          "3": "Vulture and kite",
+          "4": "Fusarium and Aspergillus fungi"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because cows, deer, rabbits, and grasshoppers feed directly on grasses and plants (producers). Options 2 and 3 are carnivores/scavengers (secondary/tertiary consumers), and Option 4 lists decomposers."
+      },
+      {
+        "Num": 6,
+        "Question_text": "What is the vital function of decomposers such as bacteria and fungi (e.g., Fusarium, Aspergillus) in an ecosystem?",
+        "Question_image": "",
+        "Options": {
+          "1": "They trap sunlight to produce glucose for herbivores.",
+          "2": "They hunt live top predators in forests.",
+          "3": "They break down dead plants, animals, and organic waste back into simple inorganic nutrients that return to the soil and air.",
+          "4": "They convert freshwater rivers into salty oceans."
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because decomposers recycle dead organic matter into minerals and gases, maintaining nutrient cycles and keeping the environment clean. Options 1, 2, and 4 are false."
+      },
+      {
+        "Num": 7,
+        "Question_text": "What is an interconnected network of many food chains operating together in an ecosystem called?",
+        "Question_image": "",
+        "Options": {
+          "1": "A biome",
+          "2": "A food web",
+          "3": "A habitat",
+          "4": "A biosphere"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because a single organism often eats or is eaten by multiple species, linking several linear food chains into a complex food web. Options 1, 3, and 4 describe geographic regions or living spaces."
+      },
+      {
+        "Num": 8,
+        "Question_text": "What is a 'Biome'?",
+        "Question_image": "",
+        "Options": {
+          "1": "A tiny drop of pond water observed under a microscope",
+          "2": "A single green leaf on a banyan tree",
+          "3": "A man-made glass aquarium kept indoors",
+          "4": "A large ecosystem developed over a vast geographical area having a specific climate and similar living organisms (such as a desert, tundra, or tropical rainforest)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because a biome is an aggregation of many smaller ecosystems sharing similar climate, soil, and communities across a wide region. Options 1, 2, and 3 are small or artificial systems."
+      },
+      {
+        "Num": 9,
+        "Question_text": "Which of the following is an example of a man-made (artificial) ecosystem?",
+        "Question_image": "",
+        "Options": {
+          "1": "A paddy farm or aquarium",
+          "2": "A natural tropical evergreen forest",
+          "3": "The Arabian Sea",
+          "4": "The Thar Desert"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because farms, gardens, dams, and aquariums are created and maintained by humans. Options 2, 3, and 4 are natural ecosystems."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Approximately what percentage of the Earth's surface is covered by aquatic ecosystems?",
+        "Question_image": "",
+        "Options": {
+          "1": "29%",
+          "2": "50%",
+          "3": "71%",
+          "4": "90%"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because water covers about 71% of Earth's surface (freshwater, marine, and brackish ecosystems), while land makes up the remaining 29%. Options 1, 2, and 4 are inaccurate figures."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "In which type of terrestrial biome are cacti, acacia, date palms, camels, and rattlesnakes typically found?",
+        "Question_image": "",
+        "Options": {
+          "1": "Tropical evergreen forest",
+          "2": "Tundra region",
+          "3": "Mangrove creek",
+          "4": "Desert ecosystem"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because desert ecosystems receive very little rainfall and feature drought-adapted thorny plants like cacti and animals like camels and desert snakes. Options 1, 2, and 3 represent wet, polar, or coastal ecosystems."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Which characteristic trees are found in coniferous forest biomes in cold, snowy regions like the Himalayas?",
+        "Question_image": "",
+        "Options": {
+          "1": "Pine, deodar, and fir",
+          "2": "Cactus and aloe vera",
+          "3": "Mangroves (rhizophora)",
+          "4": "Lotus and hydrilla"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because needle-leaved coniferous trees like pine, deodar, and fir are adapted to cold mountain climates and snow. Option 2 grows in deserts, Option 3 grows in coastal creeks, and Option 4 grows in freshwater ponds."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Which specialized salt-tolerant trees grow as producers in coastal creek and estuarine ecosystems (such as the Sundarbans or Konkan creeks)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Banyan and peepal",
+          "2": "Apple and walnut",
+          "3": "Mangroves",
+          "4": "Date palms"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because mangroves thrive in brackish coastal creeks where freshwater rivers meet salty seawater, protecting coastlines and breeding fish/crabs. Options 1, 2, and 4 are land trees."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Why do grassland ecosystems develop in regions where rainfall is insufficient to support dense tall forests, yet too high for a barren desert?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because grasses can survive extreme freezing temperatures under ocean water",
+          "2": "Because moderate seasonal rainfall supports extensive grass cover that sustains large herds of grazing herbivores like deer, zebras, and bison",
+          "3": "Because soil in grasslands contains zero minerals",
+          "4": "Because sunlight never reaches the ground in grasslands"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because intermediate rainfall prevents dense forest canopy growth while encouraging rich grass growth that feeds herbivores and predators. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Which endangered animal species was successfully restored in Dudhwa National Park (Uttar Pradesh) by recreating a suitable grassland-swamp habitat?",
+        "Question_image": "",
+        "Options": {
+          "1": "Polar bear",
+          "2": "Kangaroo",
+          "3": "Emperor penguin",
+          "4": "One-horned rhinoceros"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because the textbook highlights how one-horned rhinos—once hunted nearly to extinction in the 20th century—were conserved and reintroduced in Dudhwa National Park by protecting their grassland and waterhole habitat. Options 1, 2, and 3 are not native to Dudhwa."
+      },
+      {
+        "Num": 16,
+        "Question_text": "How does rapid, unplanned urbanization affect natural ecosystems around cities?",
+        "Question_image": "",
+        "Options": {
+          "1": "Forests, grasslands, and wetlands are cleared for housing, roads, and industries, destroying wildlife habitats and reducing biodiversity.",
+          "2": "It doubles the natural forest area inside city centers.",
+          "3": "It eliminates all air and water pollution automatically.",
+          "4": "It increases the population of wild tigers in apartment buildings."
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because expanding cities replace natural ecosystems with concrete structures and generate sewage and garbage that pollute nearby rivers and land. Options 2, 3, and 4 are false."
+      },
+      {
+        "Num": 17,
+        "Question_text": "What is a major ecological impact of constructing large dams across rivers?",
+        "Question_image": "",
+        "Options": {
+          "1": "It turns ocean water into dry desert sand.",
+          "2": "It increases the altitude of nearby mountains.",
+          "3": "Vast areas of fertile land and natural forests are submerged underwater, while downstream water flow changes affect aquatic life.",
+          "4": "It stops rainfall permanently across the entire country."
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because large reservoirs flood terrestrial forest ecosystems upstream and alter river flow and fish migration downstream. Options 1, 2, and 4 are inaccurate."
+      },
+      {
+        "Num": 18,
+        "Question_text": "How do wars, military explosions, and mining activities damage ecosystems?",
+        "Question_image": "",
+        "Options": {
+          "1": "They enrich topsoil with organic humus.",
+          "2": "They destroy vegetation, pollute air, water, and soil with toxic chemicals and heavy metals, and wipe out local animal populations.",
+          "3": "They help delicate coral reefs grow faster.",
+          "4": "They convert non-degradable plastics into pure oxygen."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because bombs, landmines, and open-pit mining strip away forests, contaminate soil and groundwater, and disrupt food chains for decades. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 19,
+        "Question_text": "In a freshwater pond ecosystem, which organisms act as the primary producers?",
+        "Question_image": "",
+        "Options": {
+          "1": "Large carnivorous fish and cranes",
+          "2": "Frogs and water snakes",
+          "3": "Snails and crabs",
+          "4": "Aquatic plants (like hydrilla and lotus) and microscopic phytoplankton (algae)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because submerged/floating aquatic plants and photosynthetic algae capture sunlight to make food for aquatic insects, tadpoles, and fish. Options 1, 2, and 3 are consumers."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Why does an ecosystem collapse or become unbalanced if all top predators (such as tigers or snakes) are hunted and removed?",
+        "Question_image": "",
+        "Options": {
+          "1": "Herbivore populations (like deer or rats) multiply uncontrollably, overgrazing plants and crops and disrupting the entire food web",
+          "2": "Green plants immediately stop performing photosynthesis",
+          "3": "Decomposers turn into large carnivores",
+          "4": "Rainfall increases by 500% every month"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because top consumers keep herbivore numbers in check; removing predators triggers a population boom of herbivores that depletes producers and destabilizes the whole ecosystem. Options 2, 3, and 4 are false."
+      }
+  
+    ]
+  }
+  

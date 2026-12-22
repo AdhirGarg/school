@@ -1,0 +1,268 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Force and Pressure",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Which of the following is an example of a contact force?",
+        "Question_image": "",
+        "Options": {
+          "1": "Gravitational force",
+          "2": "Magnetic force",
+          "3": "Frictional force",
+          "4": "Electrostatic force"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because frictional force occurs only when two surfaces are in physical contact with each other. Options 1 (Gravitational), 2 (Magnetic), and 4 (Electrostatic) are non-contact forces that act even when objects are separated by a distance."
+      },
+      {
+        "Num": 2,
+        "Question_text": "When a stationary object is not moving despite a force being applied to it, what can be said about the forces acting on it?",
+        "Question_image": "",
+        "Options": {
+          "1": "Unbalanced forces are acting on it.",
+          "2": "Balanced forces are acting on it.",
+          "3": "Only gravitational force is acting on it.",
+          "4": "Zero forces are acting on it."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because equal forces acting in opposite directions cancel each other out (balanced forces), keeping a stationary object at rest. Option 1 causes a change in state of motion, while Options 3 and 4 are false since applied and opposing forces (like friction) are present."
+      },
+      {
+        "Num": 3,
+        "Question_text": "What is the tendency of an object to remain in its existing state of rest or uniform motion in a straight line called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Momentum",
+          "2": "Inertia",
+          "3": "Buoyancy",
+          "4": "Pressure"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because inertia is the inherent property of an object to resist any change in its state of rest or uniform motion. Option 1 is the product of mass and velocity, Option 3 is the upward force exerted by fluids, and Option 4 is force per unit area."
+      },
+      {
+        "Num": 4,
+        "Question_text": "When a rotating electric fan is switched off, it continues to rotate for a short while before stopping. Which type of inertia does this demonstrate?",
+        "Question_image": "",
+        "Options": {
+          "1": "Inertia of rest",
+          "2": "Inertia of motion",
+          "3": "Directional inertia",
+          "4": "Gravitational inertia"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because an object in motion tends to stay in motion until external friction and air resistance bring it to rest. Option 1 applies to stationary objects resisting movement, Option 3 applies to resisting changes in direction, and Option 4 is not a standard type of inertia."
+      },
+      {
+        "Num": 5,
+        "Question_text": "What is the SI unit of pressure?",
+        "Question_image": "",
+        "Options": {
+          "1": "Newton (N)",
+          "2": "Pascal (Pa)",
+          "3": "Joule (J)",
+          "4": "Dyne"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the SI unit of pressure is Newton per square meter (N/m²), which is known as Pascal (Pa). Option 1 (Newton) is the SI unit of force, Option 3 (Joule) is the SI unit of work/energy, and Option 4 (Dyne) is the CGS unit of force."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Why is it easier to cut vegetables with a sharp knife than with a blunt knife?",
+        "Question_image": "",
+        "Options": {
+          "1": "A sharp knife has a larger surface area, increasing pressure.",
+          "2": "A sharp knife has a smaller contact area, producing greater pressure for the same applied force.",
+          "3": "A sharp knife reduces the gravitational force on the vegetable.",
+          "4": "A blunt knife increases friction while reducing force."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Pressure = Force / Area; a smaller contact area on a sharp edge concentrates the force and creates higher pressure. Option 1 reverses the relationship, and Options 3 and 4 are scientifically incorrect."
+      },
+      {
+        "Num": 7,
+        "Question_text": "A force of 200 N is applied perpendicularly on a surface of area 4 m². What is the pressure exerted on the surface?",
+        "Question_image": "",
+        "Options": {
+          "1": "800 Pa",
+          "2": "50 Pa",
+          "3": "204 Pa",
+          "4": "0.02 Pa"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Pressure = Force / Area = 200 N / 4 m² = 50 N/m² = 50 Pa. Option 1 multiplies force and area, Option 3 adds them, and Option 4 divides area by force."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Why do heavy trucks have more than four tyres (often 6, 8, or more) at the rear?",
+        "Question_image": "",
+        "Options": {
+          "1": "To increase the pressure exerted on the road",
+          "2": "To increase the area of contact and reduce the pressure exerted on the road",
+          "3": "To decrease the overall mass of the truck",
+          "4": "To eliminate frictional force with the road"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because distributing the heavy weight over a larger surface area decreases pressure on the road and prevents the tyres from sinking or bursting. Option 1 is the opposite of what happens, while Options 3 and 4 are false."
+      },
+      {
+        "Num": 9,
+        "Question_text": "How does the pressure exerted by a liquid at rest change with depth?",
+        "Question_image": "",
+        "Options": {
+          "1": "It decreases as depth increases.",
+          "2": "It increases as depth increases.",
+          "3": "It remains constant at all depths.",
+          "4": "It acts only in the downward direction."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the weight of the liquid column above a point increases with depth, raising the liquid pressure. Options 1 and 3 are incorrect, and Option 4 is false because liquid pressure acts in all directions (including sideways on container walls)."
+      },
+      {
+        "Num": 10,
+        "Question_text": "At the same depth inside a given liquid, how does the liquid pressure behave?",
+        "Question_image": "",
+        "Options": {
+          "1": "It is greater near the walls than in the center.",
+          "2": "It is the same in all directions.",
+          "3": "It acts only upwards.",
+          "4": "It depends on the shape of the container."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because liquid pressure at any single horizontal level is equal in all directions. Options 1, 3, and 4 contradict the properties of fluid pressure."
+      },
+      {
+        "Num": 11,
+        "Question_text": "What is the approximate value of atmospheric pressure at sea level?",
+        "Question_image": "",
+        "Options": {
+          "1": "101 × 10³ Pa",
+          "2": "10.1 × 10³ Pa",
+          "3": "1.01 × 10³ Pa",
+          "4": "101 × 10⁵ Pa"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because atmospheric pressure at sea level is approximately 101 × 10³ Pa (or 1.01 × 10⁵ Pa = 1 atmosphere). Options 2, 3, and 4 have incorrect powers of ten."
+      },
+      {
+        "Num": 12,
+        "Question_text": "How does atmospheric pressure change as we go higher up a mountain above sea level?",
+        "Question_image": "",
+        "Options": {
+          "1": "It increases steadily.",
+          "2": "It decreases.",
+          "3": "It remains unchanged.",
+          "4": "It first increases and then drops to zero at 100 m."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the height and density of the air column above decrease with altitude, lowering atmospheric pressure. Options 1, 3, and 4 are scientifically inaccurate."
+      },
+      {
+        "Num": 13,
+        "Question_text": "What is the upward force exerted by a fluid (liquid or gas) on an object partially or fully immersed in it called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Gravitational force",
+          "2": "Buoyant force",
+          "3": "Centripetal force",
+          "4": "Electrostatic force"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because buoyant force (upthrust) is the upward force exerted by a fluid that opposes the weight of an immersed object. Option 1 pulls objects downward, Option 3 acts toward the center of a circular path, and Option 4 acts between electric charges."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Under which condition will a solid object float on the surface of a liquid?",
+        "Question_image": "",
+        "Options": {
+          "1": "When the buoyant force is less than the gravitational force acting on the object",
+          "2": "When the buoyant force is greater than or equal to the gravitational force acting on the object",
+          "3": "When the density of the object is greater than the density of the liquid",
+          "4": "When the volume of the object is zero"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because an object floats if the upward buoyant force balances or exceeds its downward weight (or when the object's density is less than or equal to the liquid's density). Options 1 and 3 cause the object to sink, and Option 4 is physically impossible."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Why does an iron nail sink in water, whereas a massive steel ship floats on water?",
+        "Question_image": "",
+        "Options": {
+          "1": "The iron nail has a higher temperature than water.",
+  "2": "The ship is hollow and shaped to displace a large volume of water, making its average density less than that of water.",
+"3": "Water exerts zero buoyant force on small objects like nails.",
+"4": "Steel is lighter than water by nature."
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because the ship's hollow structure encloses air and displaces enough water to generate a buoyant force equal to its weight, reducing its average density below water's density. Option 1 is irrelevant, Option 3 is false, and Option 4 is false because solid steel is denser than water."
+},
+{
+"Num": 16,
+"Question_text": "Which two factors determine the magnitude of the buoyant force acting on an immersed object?",
+"Question_image": "",
+"Options": {
+"1": "Color of the object and shape of the container",
+"2": "Volume of the immersed part of the object and density of the liquid",
+"3": "Mass of the container and atmospheric pressure",
+"4": "Temperature of the object and surface area of the room"
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because buoyant force increases with the volume of the object submerged in the fluid and the density of that fluid (e.g., salty water exerts more buoyant force than fresh water). Options 1, 3, and 4 do not determine buoyant force."
+},
+{
+"Num": 17,
+"Question_text": "According to Archimedes' principle, when an object is partially or fully immersed in a fluid, the upward buoyant force acting on it is equal to:",
+"Question_image": "",
+"Options": {
+"1": "The total weight of the container",
+"2": "The weight of the fluid displaced by the object",
+"3": "The atmospheric pressure at sea level",
+"4": "Half the mass of the object"
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because Archimedes' principle states that the buoyant force on a submerged body equals the weight of the fluid displaced by it. Options 1, 3, and 4 are incorrect statements."
+},
+{
+"Num": 18,
+"Question_text": "Which instrument works on Archimedes' principle to determine the purity of a sample of milk?",
+"Question_image": "",
+"Options": {
+"1": "Barometer",
+"2": "Lactometer",
+"3": "Thermometer",
+"4": "Manometer"
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because a lactometer measures the relative density of milk based on Archimedes' principle. Option 1 measures atmospheric pressure, Option 3 measures temperature, and Option 4 measures fluid pressure."
+},
+{
+"Num": 19,
+"Question_text": "What is the formula for calculating the density of a substance?",
+"Question_image": "",
+"Options": {
+"1": "Density = Mass × Volume",
+"2": "Density = Mass / Volume",
+"3": "Density = Volume / Mass",
+"4": "Density = Force / Area"
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because density is defined as mass per unit volume (kg/m³ or g/cm³). Option 1 multiplies mass and volume, Option 3 inverts the ratio, and Option 4 is the formula for pressure."
+},
+{
+"Num": 20,
+"Question_text": "A metal block has a mass of 500 g and a volume of 200 cm³. What is its relative density (given the density of water is 1 g/cm³)?",
+"Question_image": "",
+"Options": {
+"1": "0.4",
+"2": "2.5",
+"3": "700",
+"4": "2.5 g/cm³"
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because Density = 500 g / 200 cm³ = 2.5 g/cm³, and Relative Density = Density of substance / Density of water = 2.5 / 1 = 2.5 (which is a unitless ratio). Option 1 divides volume by mass, Option 3 adds them, and Option 4 includes units even though relative density has no units."
+}
+]
+}

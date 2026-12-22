@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Chemical Change and Chemical Bond",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Which of the following is a chemical change rather than a physical change?",
+        "Question_image": "",
+        "Options": {
+          "1": "Melting of ice into liquid water",
+          "2": "Dissolving common salt in water",
+          "3": "Tearing a sheet of paper into small pieces",
+          "4": "Ripening of a mango and turning of milk into curd"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because ripening of fruit and curdling of milk alter the chemical composition of the original substances to form new substances with different properties. Options 1, 2, and 3 only change physical state, form, or appearance without forming new chemical substances."
+      },
+      {
+        "Num": 2,
+        "Question_text": "In a chemical reaction, what are the original substances that take part in the reaction and undergo a change in chemical composition called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Reactants",
+          "2": "Products",
+          "3": "Catalysts",
+          "4": "Precipitates"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because reactants are the starting substances written on the left-hand side of a chemical equation that react together. Option 2 refers to the new substances formed on the right-hand side, Option 3 alters reaction speed without being consumed, and Option 4 is an insoluble solid formed in solution."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Which chemical equation accurately represents the process of photosynthesis in green plants?",
+        "Question_image": "",
+        "Options": {
+          "1": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+          "2": "CaCO₃ → CaO + CO₂",
+          "3": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in presence of sunlight and chlorophyll)",
+          "4": "2H₂ + O₂ → 2H₂O"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because green plants use carbon dioxide and water in the presence of sunlight and chlorophyll to synthesize glucose (C₆H₁₂O₆) and release oxygen (O₂). Option 1 represents cellular respiration, Option 2 represents thermal decomposition of limestone, and Option 4 represents formation of water."
+      },
+      {
+        "Num": 4,
+        "Question_text": "During cellular respiration in living organisms, which two substances are produced when glucose is oxidized by inhaled oxygen?",
+        "Question_image": "",
+        "Options": {
+          "1": "Nitrogen and methane",
+          "2": "Carbon dioxide and water (along with energy)",
+          "3": "Hydrogen and ozone",
+          "4": "Calcium oxide and carbon monoxide"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because respiration oxidizes glucose (C₆H₁₂O₆ + 6O₂) into carbon dioxide (CO₂) and water (H₂O) while releasing energy for bodily functions. Options 1, 3, and 4 are not products of respiration."
+      },
+      {
+        "Num": 5,
+        "Question_text": "What happens when dilute hydrochloric acid is added to baking soda (sodium bicarbonate) in a test tube, and the evolved gas is passed through freshly prepared limewater?",
+        "Question_image": "",
+        "Options": {
+          "1": "Oxygen gas is released, which relights a glowing splint.",
+          "2": "Hydrogen gas is released, which burns with a pop sound.",
+          "3": "Nitrogen gas is released, which turns limewater pink.",
+          "4": "Carbon dioxide gas is released, which turns limewater milky due to the formation of insoluble calcium carbonate."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because NaHCO₃ reacts with HCl to release CO₂ gas, which reacts with limewater [Ca(OH)₂] to form a white precipitate of CaCO₃. Options 1, 2, and 3 list incorrect gases and test results."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Why does freshly cut or peeled apple turn reddish-brown after being exposed to air for a short time?",
+        "Question_image": "",
+        "Options": {
+          "1": "Enzymes in the apple react with atmospheric oxygen (oxidation), changing its chemical composition and colour.",
+          "2": "Water evaporates completely from the apple slice.",
+          "3": "The apple absorbs nitrogen gas from the atmosphere.",
+          "4": "Sunlight melts the sugar crystals on the apple surface."
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because natural polyphenol oxidase enzymes in the cut fruit react with oxygen in the air, causing an irreversible chemical browning reaction. Options 2, 3, and 4 are scientifically false."
+      },
+      {
+        "Num": 7,
+        "Question_text": "Which chemical change occurs when limestone (calcium carbonate, CaCO₃) is strongly heated in a kiln?",
+        "Question_image": "",
+        "Options": {
+          "1": "It combines with oxygen to form calcium sulphate.",
+          "2": "It dissolves into pure liquid calcium metal.",
+          "3": "It decomposes into calcium oxide (quicklime) and carbon dioxide gas.",
+          "4": "It turns into sodium bicarbonate and water."
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because thermal decomposition of calcium carbonate (CaCO₃ → CaO + CO₂↑) produces calcium oxide (quicklime) and carbon dioxide gas. Options 1, 2, and 4 are incorrect."
+      },
+      {
+        "Num": 8,
+        "Question_text": "What is observed when a clean iron nail is dipped into a blue aqueous solution of copper sulphate (CuSO₄)?",
+        "Question_image": "",
+        "Options": {
+          "1": "The solution turns bright pink and the iron nail dissolves into gas.",
+          "2": "The blue solution turns pale green (ferrous sulphate) and a reddish-brown coating of copper deposits on the iron nail.",
+          "3": "No reaction takes place at all.",
+          "4": "Pure gold settles at the bottom of the beaker."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because iron is more reactive than copper and displaces copper from copper sulphate (Fe + CuSO₄ → FeSO₄ + Cu), turning the solution green and coating the nail with copper. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 9,
+        "Question_text": "Why is the burning of wood, coal, or LPG classified as a chemical change?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because the ash and smoke can be easily cooled back into wood.",
+          "2": "Because only the shape of the fuel changes.",
+          "3": "Because no heat or light is produced during combustion.",
+          "4": "Because carbon compounds in the fuel react with oxygen to form completely new substances like carbon dioxide, water vapour, and ash."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because combustion is an irreversible chemical reaction with oxygen that produces new substances (CO₂, H₂O, ash) along with heat and light. Options 1, 2, and 3 are incorrect."
+      },
+      {
+        "Num": 10,
+        "Question_text": "What is the primary driving force that causes atoms of elements (other than noble gases) to form chemical bonds with other atoms?",
+        "Question_image": "",
+        "Options": {
+          "1": "To attain a stable electronic configuration with a complete duplet or octet in their outermost shell",
+          "2": "To increase the number of protons in their nucleus",
+          "3": "To lose all their inner electron shells completely",
+          "4": "To convert into radioactive isotopes"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because atoms form chemical bonds by losing, gaining, or sharing valence electrons so that their outermost orbit achieves a stable noble-gas configuration (2 electrons for K-shell or 8 electrons for outer shells). Options 2, 3, and 4 are false."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "How is an ionic bond formed between two atoms?",
+        "Question_image": "",
+        "Options": {
+          "1": "By equal sharing of two pairs of neutrons between nuclei",
+          "2": "By overlapping of inner K-shells without any electron transfer",
+          "3": "By sharing of protons between two nonmetal atoms",
+          "4": "By complete transfer of one or more valence electrons from a metal atom to a nonmetal atom, creating oppositely charged ions that attract each other"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because an ionic (electrovalent) bond forms when a metal atom loses electrons to become a positively charged cation and a nonmetal atom gains those electrons to become a negatively charged anion, held together by electrostatic attraction. Options 1, 2, and 3 are scientifically false."
+      },
+      {
+        "Num": 12,
+        "Question_text": "During the formation of Sodium Chloride (NaCl) from Sodium (2, 8, 1) and Chlorine (2, 8, 7), what happens to the valence electron of Sodium?",
+        "Question_image": "",
+        "Options": {
+          "1": "Sodium donates 1 valence electron to Chlorine, forming a Na⁺ cation (2, 8) and a Cl⁻ anion (2, 8, 8).",
+          "2": "Chlorine donates 7 electrons to Sodium.",
+          "3": "Both Sodium and Chlorine share 4 pairs of electrons equally.",
+          "4": "Sodium loses all 11 of its electrons to become neutral."
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because Sodium loses its single outer electron to achieve a stable octet (2, 8) as Na⁺, while Chlorine gains that electron to complete its octet (2, 8, 8) as Cl⁻, forming an ionic bond. Options 2, 3, and 4 are incorrect."
+      },
+      {
+        "Num": 13,
+        "Question_text": "How many chlorine atoms combine with one magnesium atom (electronic configuration 2, 8, 2) to form the ionic compound Magnesium Chloride (MgCl₂)?",
+        "Question_image": "",
+        "Options": {
+          "1": "One chlorine atom",
+          "2": "Three chlorine atoms",
+          "3": "Two chlorine atoms (each accepting 1 electron from Magnesium to form Mg²⁺ and two Cl⁻ ions)",
+          "4": "Four chlorine atoms"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because Magnesium (2, 8, 2) needs to lose 2 valence electrons to attain an octet, and since each Chlorine atom (2, 8, 7) can accept only 1 electron, two Chlorine atoms are required to form MgCl₂. Options 1, 2, and 4 do not balance the electron transfer."
+      },
+      {
+        "Num": 14,
+        "Question_text": "What is a covalent bond?",
+        "Question_image": "",
+        "Options": {
+          "1": "A bond formed by complete loss and gain of electrons between a metal and a nonmetal",
+          "2": "A chemical bond formed when two atoms share one or more pairs of valence electrons to achieve stable electronic configurations",
+          "3": "A magnetic attraction between neutrons in two different molecules",
+          "4": "A bond formed only when atoms dissolve in strong acids"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because covalent bonds occur primarily between nonmetal atoms that share valence electron pairs so both atoms reach a stable duplet or octet state without forming ions. Option 1 describes an ionic bond, and Options 3 and 4 are false."
+      },
+      {
+        "Num": 15,
+        "Question_text": "In a Hydrogen molecule (H₂), how many pairs of electrons are shared between the two hydrogen atoms (Z = 1) to complete their K-shell duplet?",
+        "Question_image": "",
+        "Options": {
+          "1": "Two pairs of electrons (double covalent bond)",
+          "2": "Three pairs of electrons (triple covalent bond)",
+          "3": "Four pairs of electrons",
+          "4": "One pair of electrons (single covalent bond, H–H)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because each hydrogen atom has 1 electron in its K-shell and shares 1 electron with the other hydrogen atom, forming a single covalent bond consisting of 1 shared electron pair. Options 1, 2, and 3 are incorrect."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Which type of covalent bond is formed between two Oxygen atoms (electronic configuration 2, 6) in an Oxygen molecule (O₂)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Double covalent bond (O=O), formed by sharing two pairs of electrons",
+          "2": "Single covalent bond (O–O), formed by sharing one pair of electrons",
+          "3": "Triple covalent bond (O≡O), formed by sharing three pairs of electrons",
+          "4": "Ionic bond formed by transfer of six electrons"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because each Oxygen atom has 6 valence electrons and needs 2 more to complete its octet, so the two atoms share 2 pairs (4 electrons) to form a double covalent bond (O=O). Options 2, 3, and 4 are incorrect."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Which diatomic gas molecule contains a triple covalent bond (N≡N) formed by sharing three pairs of electrons?",
+        "Question_image": "",
+        "Options": {
+          "1": "Hydrogen (H₂)",
+          "2": "Chlorine (Cl₂)",
+          "3": "Nitrogen (N₂)",
+          "4": "Oxygen (O₂)"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because each Nitrogen atom (2, 5) has 5 valence electrons and needs 3 more to complete its octet, so two Nitrogen atoms share 3 electron pairs to form a triple covalent bond (N≡N). Options 1 and 2 have single bonds, and Option 4 has a double bond."
+      },
+      {
+        "Num": 18,
+        "Question_text": "In a single molecule of Water (H₂O), how many single covalent bonds are formed between the central oxygen atom and the two hydrogen atoms?",
+        "Question_image": "",
+        "Options": {
+          "1": "One single covalent bond",
+          "2": "Two single covalent bonds (H–O–H)",
+          "3": "Three double covalent bonds",
+          "4": "Zero covalent bonds because water is purely ionic"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the Oxygen atom (2, 6) shares 1 electron with each of the two Hydrogen atoms (1), forming two separate O–H single covalent bonds so Oxygen attains an octet and each Hydrogen attains a duplet. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 19,
+        "Question_text": "Which of the following compounds is formed entirely by covalent bonding rather than ionic bonding?",
+        "Question_image": "",
+        "Options": {
+          "1": "Sodium chloride (NaCl)",
+          "2": "Magnesium chloride (MgCl₂)",
+          "3": "Potassium fluoride (KF)",
+          "4": "Hydrogen chloride gas (HCl) and Methane (CH₄)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because HCl and CH₄ are formed between nonmetal atoms that share valence electron pairs via covalent bonds. Options 1, 2, and 3 are ionic compounds formed between metals and nonmetals."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Why do ionic compounds like Sodium Chloride generally have high melting and boiling points compared to simple covalent compounds?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because strong electrostatic forces of attraction hold the oppositely charged cations and anions tightly together, requiring large amounts of heat energy to break",
+          "2": "Because ionic compounds contain zero electrons",
+          "3": "Because ionic compounds are gases at room temperature",
+          "4": "Because covalent bonds are stronger than nuclear forces"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the strong electrostatic attraction between positive and negative ions in an ionic crystal lattice takes considerable thermal energy to overcome. Options 2, 3, and 4 are scientifically inaccurate."
+      }
+  
+    ]
+  }
+  

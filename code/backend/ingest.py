@@ -16,7 +16,7 @@ def get_vectorstore():
     )
 
 @log_time("PDF Textbook Ingestion")
-def process_pdf(file_path: str, subject: str, original_filename: str) -> int:
+def process_pdf(file_path: str, subject: str, chapter: str, original_filename: str) -> int:
     t0 = time.perf_counter()
     loader = PyPDFLoader(file_path)
     docs = loader.load()
@@ -24,6 +24,7 @@ def process_pdf(file_path: str, subject: str, original_filename: str) -> int:
 
     for doc in docs:
         doc.metadata["subject"] = subject.strip().lower()
+        doc.metadata["chapter"] = chapter.strip().lower()
         doc.metadata["source_file"] = original_filename
         doc.metadata["page_num"] = doc.metadata.get("page", 0) + 1
 

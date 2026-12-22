@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Human Body and Organ System",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Which muscular partition is located between the thoracic (chest) cavity and the abdominal cavity and plays a vital role in breathing?",
+        "Question_image": "",
+        "Options": {
+          "1": "Pharynx",
+          "2": "Diaphragm",
+          "3": "Larynx",
+          "4": "Trachea"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the diaphragm is a dome-shaped muscular partition separating the thoracic cavity from the abdominal cavity whose upward and downward movement enables inhalation and exhalation. Option 1 is the throat passage, Option 3 is the voice box, and Option 4 is the windpipe."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Where does the actual exchange of gases (oxygen entering the blood and carbon dioxide leaving the blood) take place inside the lungs?",
+        "Question_image": "",
+        "Options": {
+          "1": "Trachea",
+          "2": "Alveoli",
+          "3": "Nasal cavity",
+          "4": "Epiglottis"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because alveoli are tiny, thin-walled air sacs surrounded by a dense network of blood capillaries where oxygen diffuses into the blood and carbon dioxide diffuses out. Options 1 and 3 are air-conducting passages, and Option 4 is a flap preventing food from entering the windpipe."
+      },
+      {
+        "Num": 3,
+        "Question_text": "What happens to the ribcage and diaphragm during inhalation (inspiration)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Ribs move downward and inward, while the diaphragm moves upward.",
+          "2": "Ribs move upward and outward, while the diaphragm contracts and moves downward.",
+          "3": "Both ribs and diaphragm remain completely stationary.",
+          "4": "Ribs move inward, while the diaphragm moves downward."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because upward and outward movement of the ribs along with downward flattening of the diaphragm increases the volume of the thoracic cavity, decreasing air pressure inside the lungs so outside air rushes in. Option 1 describes exhalation, while Options 3 and 4 are incorrect."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which iron-containing protein compound present in Red Blood Cells (RBCs) gives blood its red colour and transports oxygen?",
+        "Question_image": "",
+        "Options": {
+          "1": "Albumin",
+          "2": "Haemoglobin",
+          "3": "Fibrinogen",
+          "4": "Globulin"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because haemoglobin is an iron-rich pigment in RBCs that binds with oxygen to form oxyhaemoglobin and imparts red colour to blood. Options 1, 3, and 4 are proteins dissolved in blood plasma."
+      },
+      {
+        "Num": 5,
+        "Question_text": "What is the approximate lifespan of human Red Blood Cells (RBCs) produced in the red bone marrow?",
+        "Question_image": "",
+        "Options": {
+          "1": "10 to 15 days",
+          "2": "100 to 127 days",
+          "3": "1 to 2 years",
+          "4": "24 hours"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because RBCs are small, circular, enucleated cells produced in the red bone marrow with a lifespan of about 100 to 127 days. Options 1, 3, and 4 are incorrect durations."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Which blood cells act as 'soldiers' of the body by attacking invading pathogens and producing antibodies?",
+        "Question_image": "",
+        "Options": {
+          "1": "Red Blood Cells (RBCs)",
+          "2": "White Blood Cells (WBCs)",
+          "3": "Platelets",
+          "4": "Blood plasma"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because WBCs (leucocytes) are large, nucleated, colourless cells that defend the body against infections and disease-causing microbes. Option 1 carries oxygen, Option 3 helps in blood clotting, and Option 4 is the liquid matrix."
+      },
+      {
+        "Num": 7,
+        "Question_text": "What is the primary function of blood platelets in the human body?",
+        "Question_image": "",
+        "Options": {
+          "1": "Transporting oxygen from the lungs to tissues",
+          "2": "Participating in the blood clotting process to stop bleeding at injury sites",
+          "3": "Producing digestive enzymes in the stomach",
+          "4": "Regulating body temperature directly"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because platelets (2.5 to 4 lakh per mm³ of blood) initiate blood clotting when a blood vessel is injured, preventing excessive blood loss. Options 1, 3, and 4 are not functions of platelets."
+      },
+      {
+        "Num": 8,
+        "Question_text": "What is the normal pH of oxygenated human blood?",
+        "Question_image": "",
+        "Options": {
+          "1": "5.5 (acidic)",
+          "2": "7.4 (slightly alkaline)",
+          "3": "7.0 (strictly neutral)",
+          "4": "9.2 (strongly alkaline)"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because oxygenated human blood is slightly alkaline with a pH of 7.4. Options 1, 3, and 4 are incorrect pH values."
+      },
+      {
+        "Num": 9,
+        "Question_text": "Which type of involuntary muscles form the walls of the human heart and contract and relax rhythmically without fatigue?",
+        "Question_image": "",
+        "Options": {
+          "1": "Skeletal muscles",
+          "2": "Cardiac muscles",
+          "3": "Smooth digestive muscles",
+          "4": "Voluntary biceps muscles"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the heart is made of specialized involuntary cardiac muscles that work continuously throughout life with a definite rhythm. Options 1 and 4 are voluntary muscles, and Option 3 lines internal organs like the stomach."
+      },
+      {
+        "Num": 10,
+        "Question_text": "How many heartbeats per minute occur in a normal, healthy adult human at rest?",
+        "Question_image": "",
+        "Options": {
+          "1": "35 beats per minute",
+          "2": "72 beats per minute",
+          "3": "120 beats per minute",
+          "4": "180 beats per minute"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because a healthy adult heart beats approximately 72 times per minute at rest. Options 1, 3, and 4 are abnormal resting heart rates."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "Which blood vessels carry blood away from the heart to various parts of the body and have thick, elastic walls without internal valves?",
+        "Question_image": "",
+        "Options": {
+          "1": "Veins",
+          "2": "Arteries",
+          "3": "Capillaries",
+          "4": "Lymph vessels"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because arteries carry blood away from the heart under high pressure, requiring thick, elastic walls, and do not need valves (except at the base of the aorta and pulmonary artery). Option 1 (Veins) carry blood toward the heart and have valves, Option 3 (Capillaries) are microscopic single-cell-thick exchange vessels, and Option 4 carry lymph."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Which specific artery carries deoxygenated blood from the right ventricle of the heart to the lungs?",
+        "Question_image": "",
+        "Options": {
+          "1": "Aorta",
+          "2": "Pulmonary artery",
+          "3": "Coronary artery",
+          "4": "Renal artery"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the pulmonary artery is the only artery in the human body that carries deoxygenated blood from the heart to the lungs for oxygenation. Option 1 carries oxygenated blood to the body, Option 3 supplies the heart muscle, and Option 4 supplies the kidneys."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Which upper chamber of the human heart receives oxygenated blood from the lungs through the pulmonary veins?",
+        "Question_image": "",
+        "Options": {
+          "1": "Right atrium (auricle)",
+          "2": "Left atrium (auricle)",
+          "3": "Right ventricle",
+          "4": "Left ventricle"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the left atrium receives oxygenated blood from the lungs via the pulmonary veins and pumps it into the left ventricle. Option 1 receives deoxygenated blood from the body, Option 3 pumps deoxygenated blood to the lungs, and Option 4 pumps oxygenated blood into the aorta."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Which scientist discovered the human ABO blood group system in 1900?",
+        "Question_image": "",
+        "Options": {
+          "1": "William Harvey",
+          "2": "Dr. Karl Landsteiner",
+          "3": "Louis Pasteur",
+          "4": "Robert Koch"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Dr. Karl Landsteiner discovered the A, B, and O blood groups in 1900 (and won the Nobel Prize in 1930; Decastello and Sturli discovered AB in 1902). Option 1 discovered blood circulation, Option 3 developed pasteurization/vaccines, and Option 4 identified the TB bacterium."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Which blood group is known as the 'Universal Donor' because its red blood cells lack both A and B antigens and can be given to recipients of any ABO blood group in emergencies?",
+        "Question_image": "",
+        "Options": {
+          "1": "Blood group A",
+          "2": "Blood group O",
+          "3": "Blood group AB",
+          "4": "Blood group B"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because people with blood group O have neither A nor B antigens on their RBCs, preventing agglutination in recipients. Option 3 (Blood group AB) is the universal recipient, while Options 1 and 4 carry A or B antigens."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Which blood group is known as the 'Universal Recipient' because individuals with this blood group can receive blood from donors of all ABO groups?",
+        "Question_image": "",
+        "Options": {
+          "1": "Blood group O",
+          "2": "Blood group AB",
+          "3": "Blood group A",
+          "4": "Blood group B"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because blood group AB lacks anti-A and anti-B antibodies in its plasma, allowing it to accept blood from A, B, AB, and O donors. Option 1 is the universal donor, while Options 3 and 4 contain antibodies against other groups."
+      },
+      {
+        "Num": 17,
+        "Question_text": "What is the normal blood pressure reading (systolic / diastolic) of a healthy adult human?",
+        "Question_image": "",
+        "Options": {
+          "1": "90/60 mm of Hg",
+          "2": "120/80 mm of Hg",
+          "3": "150/100 mm of Hg",
+          "4": "80/120 mm of Hg"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because normal systolic pressure (during heart contraction) is 120 mm of Hg and normal diastolic pressure (during heart relaxation) is 80 mm of Hg. Option 1 indicates low blood pressure, Option 3 indicates hypertension, and Option 4 reverses systolic and diastolic values."
+      },
+      {
+        "Num": 18,
+        "Question_text": "Which medical instrument is used to measure human blood pressure?",
+        "Question_image": "",
+        "Options": {
+          "1": "Stethoscope",
+          "2": "Sphygmomanometer",
+          "3": "Thermometer",
+          "4": "Seismograph"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because a sphygmomanometer measures systolic and diastolic arterial blood pressure in millimeters of mercury (mm Hg). Option 1 listens to heartbeat and lung sounds, Option 3 measures body temperature, and Option 4 records earthquakes."
+      },
+      {
+        "Num": 19,
+        "Question_text": "Which condition occurs when arterial blood pressure remains consistently higher than normal (e.g., 140/90 mm Hg or above), forcing the heart to work harder?",
+        "Question_image": "",
+        "Options": {
+          "1": "Anaemia",
+          "2": "Hypertension",
+          "3": "Hypothermia",
+          "4": "Leukemia"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because hypertension (high blood pressure) puts excessive strain on blood vessel walls and the heart, increasing the risk of stroke or heart attack. Option 1 is haemoglobin/RBC deficiency, Option 3 is abnormally low body temperature, and Option 4 is blood cancer."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Approximately how much blood is collected from a healthy adult donor during one standard blood donation session, and how quickly does the body restore its fluid volume?",
+        "Question_image": "",
+        "Options": {
+          "1": "350 ml of blood, and the body restores the fluid volume within 24 hours",
+          "2": "2000 ml of blood, taking 2 years to recover",
+          "3": "50 ml of blood, causing permanent weakness",
+          "4": "1500 ml of blood, which the body never replaces"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the textbook notes that about 350 ml of blood is collected during donation and the human body naturally replenishes the fluid volume within 24 hours without harming the donor. Options 2, 3, and 4 are medically false."
+      }
+  
+    ]
+  }
+  

@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Cell and Cell Organelles",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Which outermost covering is present around plant cells, fungi, and bacteria, but is completely absent in animal cells?",
+        "Question_image": "",
+        "Options": {
+          "1": "Plasma membrane",
+          "2": "Cell wall",
+          "3": "Nuclear membrane",
+          "4": "Cytoplasm"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the cell wall is an elastic, strong outer coat made mainly of cellulose and pectic substances found around plant cells (and fungi/bacteria) to support and protect the cell, whereas animal cells lack it. Options 1, 3, and 4 are present in both plant and animal cells."
+      },
+      {
+        "Num": 2,
+        "Question_text": "What is the main structural composition of the plasma membrane (cell membrane)?",
+        "Question_image": "",
+        "Options": {
+          "1": "A rigid wall of pure cellulose and lignin",
+          "2": "Protein molecules embedded in two layers of phospholipids",
+          "3": "A single layer of chitin and starch",
+          "4": "Solid calcium carbonate crystals"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the plasma membrane consists of protein molecules embedded within a phospholipid bilayer. Options 1, 3, and 4 do not describe the structure of the plasma membrane."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Why is the plasma membrane described as a 'selectively permeable membrane'?",
+        "Question_image": "",
+        "Options": {
+          "1": "It blocks every single substance from entering or leaving the cell.",
+          "2": "It allows certain useful substances to enter the cell while preventing harmful substances from entering, maintaining homeostasis.",
+          "3": "It allows all substances to pass freely without any restriction.",
+          "4": "It dissolves completely in water during respiration."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the plasma membrane regulates the entry and exit of specific molecules like water, oxygen, and carbon dioxide to maintain cellular homeostasis. Options 1, 3, and 4 are incorrect."
+      },
+      {
+        "Num": 4,
+        "Question_text": "What is the movement of water from a region of higher water concentration to a region of lower water concentration across a selectively permeable membrane called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Endocytosis",
+          "2": "Osmosis",
+          "3": "Exocytosis",
+          "4": "Photosynthesis"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because osmosis is the physical diffusion of water molecules across a selectively permeable membrane depending on water concentration. Options 1 and 3 involve engulfing or expelling bulk substances via vesicles, and Option 4 is food synthesis in plants."
+      },
+      {
+        "Num": 5,
+        "Question_text": "What happens to an animal cell or a plant cell when it is placed in a hypertonic solution (a medium with lower water concentration than inside the cell)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Water enters the cell and it swells up (endosmosis).",
+          "2": "Water comes out of the cell and the cell shrinks (exosmosis).",
+          "3": "There is no net movement of water at all.",
+          "4": "The cell immediately divides into four daughter cells."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because water moves out from the higher water concentration inside the cell to the lower water concentration outside (exosmosis), causing the cell to shrink. Option 1 occurs in a hypotonic solution, Option 3 occurs in an isotonic solution, and Option 4 is false."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Which cellular process enables unicellular organisms like Amoeba to engulf food particles from the outer environment?",
+        "Question_image": "",
+        "Options": {
+          "1": "Exocytosis",
+          "2": "Endocytosis",
+          "3": "Transpiration",
+          "4": "Fermentation"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because endocytosis is the process of taking in food and other substances from the outer environment by folding of the plasma membrane. Option 1 is expelling waste out of the cell, while Options 3 and 4 are unrelated processes."
+      },
+      {
+        "Num": 7,
+        "Question_text": "What is the fluid part between the plasma membrane and the nucleus that contains various scattered cell organelles called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Nucleoplasm",
+          "2": "Cytoplasm",
+          "3": "Cell sap",
+          "4": "Stroma"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because cytoplasm is the sticky, moving liquid medium between the plasma membrane and nucleus where chemical reactions occur and organelles are suspended. Option 1 is inside the nucleus, Option 3 is inside vacuoles, and Option 4 is inside chloroplasts."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Which organelle is known as the 'controller' or 'brain' of the cell because it regulates all metabolic activities and cell division?",
+        "Question_image": "",
+        "Options": {
+          "1": "Vacuole",
+          "2": "Nucleus",
+          "3": "Golgi complex",
+          "4": "Lysosome"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the nucleus controls all metabolic processes, growth, and cell division, and carries hereditary genes on its chromosomes. Options 1, 3, and 4 perform storage, packaging, and digestion functions."
+      },
+      {
+        "Num": 9,
+        "Question_text": "What are the functional segments on chromosomes that transmit hereditary characteristics from parents to offspring called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cristae",
+          "2": "Genes",
+          "3": "Thylakoids",
+          "4": "Cisternae"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because genes are functional segments of DNA on chromosomes responsible for passing hereditary traits from one generation to the next. Option 1 refers to mitochondrial folds, Option 3 refers to chloroplast discs, and Option 4 refers to Golgi/ER sacs."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Which net-like organelle conducts various substances inside the cell and exists in two forms: Rough (with ribosomes) and Smooth (without ribosomes)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Mitochondria",
+          "2": "Endoplasmic Reticulum (ER)",
+          "3": "Plastids",
+          "4": "Vacuoles"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the Endoplasmic Reticulum (ER) forms a sprawling network of tubules and sheets that supports the cell internally and transports proteins and lipids. Options 1, 3, and 4 do not have Rough and Smooth ribosome-studded forms."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "Which cell organelle is made of 5 to 8 hollow, flat sacs called cisternae and functions as the 'secretory organ' that modifies, sorts, and packages proteins?",
+        "Question_image": "",
+        "Options": {
+          "1": "Mitochondrion",
+          "2": "Golgi complex (Golgi body)",
+          "3": "Chloroplast",
+          "4": "Ribosome"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the Golgi complex consists of stacked flat sacs (cisternae) that modify, sort, and pack materials synthesized in the endoplasmic reticulum for secretion or intracellular use. Options 1, 3, and 4 perform energy production, photosynthesis, and protein synthesis respectively."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Why are lysosomes often referred to as the 'suicide bags' or 'demolition squads' of the cell?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because they produce ATP energy for cell division",
+          "2": "Because they contain digestive enzymes that can burst and digest the cell itself when the cell becomes old or damaged",
+          "3": "Because they store excess water and salts in plant cells",
+          "4": "Because they manufacture green chlorophyll pigment"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because lysosomes are single-membrane sacs filled with hydrolytic enzymes that destroy worn-out organelles, foreign microbes, and even digest the entire cell during autolysis if the cell is damaged. Options 1, 3, and 4 describe mitochondria, vacuoles, and chloroplasts."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Which organelle is known as the 'powerhouse of the cell' because it oxidizes carbohydrates and fats to produce energy-rich ATP molecules?",
+        "Question_image": "",
+        "Options": {
+          "1": "Golgi body",
+          "2": "Mitochondrion",
+          "3": "Lysosome",
+          "4": "Leucoplast"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because mitochondria generate cellular energy in the form of Adenosine Triphosphate (ATP) using enzymes on their folded inner membrane (cristae). Options 1, 3, and 4 do not generate ATP."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Why are mitochondria and plastids considered unique (semi-autonomous) compared to other cytoplasmic organelles?",
+        "Question_image": "",
+        "Options": {
+          "1": "They have no membranes surrounding them.",
+          "2": "They possess their own DNA and ribosomes, enabling them to synthesize some of their own proteins.",
+          "3": "They are found only in prokaryotic bacteria.",
+          "4": "They are made entirely of cellulose."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because both mitochondria and plastids contain their own circular DNA and ribosomes, allowing them to produce a portion of their own proteins independently. Options 1, 3, and 4 are scientifically false."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Which type of plastid is colourless and functions primarily in the synthesis and storage of food materials like starch, oils, and proteins?",
+        "Question_image": "",
+        "Options": {
+          "1": "Chloroplast",
+          "2": "Leucoplast",
+          "3": "Chromoplast",
+          "4": "Lysosome"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because leucoplasts are white or colourless plastids found in roots, seeds, and tubers that store starch, lipids, and proteins. Option 1 carries out photosynthesis, Option 3 imparts colours to flowers and fruits, and Option 4 is a digestive organelle."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Which plant pigment is responsible for giving the bright red colour to ripe tomatoes?",
+        "Question_image": "",
+        "Options": {
+          "1": "Chlorophyll",
+          "2": "Lycopene",
+          "3": "Carotene",
+          "4": "Xanthophyll"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the textbook specifically lists Lycopene as the red pigment in tomatoes (whereas Carotene gives orange colour to carrots, Xanthophyll gives yellow colour, and Chlorophyll gives green colour). Options 1, 3, and 4 are different plant pigments."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Which pigment gives dark purple or blue-red colour to leaves, flowers, and fruits like beetroot or jamun?",
+        "Question_image": "",
+        "Options": {
+          "1": "Anthocyanin",
+          "2": "Chlorophyll",
+          "3": "Xanthophyll",
+          "4": "Betalains only"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the Balbharati Class 8 textbook explicitly identifies Anthocyanin as the pigment imparting purple/blue colour to plant parts. Option 2 is green, Option 3 is yellow, and Option 4 is not the textbook answer."
+      },
+      {
+        "Num": 18,
+        "Question_text": "In chloroplasts, what is the primary function of the green pigment chlorophyll?",
+        "Question_image": "",
+        "Options": {
+          "1": "To break down worn-out cell organelles",
+          "2": "To trap solar energy and convert it into chemical energy (glucose) during photosynthesis",
+          "3": "To transport oxygen from the lungs to tissues",
+          "4": "To maintain turgidity by storing water"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because chlorophyll absorbs sunlight so chloroplasts can synthesize glucose from carbon dioxide and water. Option 1 describes lysosomes, Option 3 describes haemoglobin, and Option 4 describes vacuoles."
+      },
+      {
+        "Num": 19,
+        "Question_text": "How do vacuoles differ between a mature plant cell and an animal cell?",
+        "Question_image": "",
+        "Options": {
+          "1": "Animal cells have a single massive central vacuole, while plant cells have none.",
+          "2": "Mature plant cells usually have a large permanent central vacuole providing turgidity and rigidity, whereas animal cells have small, temporary vacuoles.",
+          "3": "Vacuoles in plant cells contain DNA and produce ATP.",
+          "4": "Vacuoles are surrounded by a double cell wall."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because a large central vacuole filled with cell sap maintains osmotic pressure, turgidity, and rigidity in plant cells, while animal cells contain much smaller temporary vacuoles. Options 1, 3, and 4 are incorrect."
+      },
+      {
+        "Num": 20,
+        "Question_text": "In unicellular organisms like Amoeba, which specialized vacuole helps expel excess water and waste products to maintain water balance?",
+        "Question_image": "",
+        "Options": {
+          "1": "Food vacuole",
+          "2": "Contractile vacuole",
+          "3": "Gas vacuole",
+          "4": "Chloroplast"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the contractile vacuole collects excess water entering Amoeba by osmosis and pumps it out before digestion/excretion. Option 1 digests engulfed food, Option 3 provides buoyancy in aquatic bacteria/algae, and Option 4 performs photosynthesis."
+      }
+  
+    ]
+  }
+  

@@ -4,6 +4,7 @@ import re
 import json
 import time
 import uuid
+import socket
 import asyncio
 
 import base64
@@ -35,6 +36,125 @@ vision_llm = ChatOllama(
 )
 ocr_engine = RapidOCR()
 web_search_tool = DuckDuckGoSearchRun()
+
+
+def _check_internet(timeout: float = 1.5) -> bool:
+    try:
+        socket.create_connection(("8.8.8.8", 53), timeout=timeout).close()
+        return True
+    except OSError:
+        return False
+
+def _fetch_textbook_excerpt(subject: str, chapter: str, question_text: str) -> dict:
+    """Retrieves the top matching textbook passage and page citation from ChromaDB."""
+    try:
+        vectorstore = get_vectorstore()
+        chroma_filter = {"subject": subject.strip().lower()}
+        if chapter and chapter.strip().lower() != "all":
+            chroma_filter = {
+                "$and": [
+                    {"subject": subject.strip().lower()},
+                    {"chapter": chapter.strip().lower()}
+                ]
+            }
+        docs = vectorstore.similarity_search(question_text, k=1, filter=chroma_filter)
+        if not docs:
+            return {"found": False, "text": "No matching passage found in uploaded textbook.", "source": ""}
+
+        doc = docs[0]
+        source = f"{doc.metadata.get('source_file', 'Textbook')} (Page {doc.metadata.get('page_num', '?')})"
+        return {"found": True, "text": doc.page_content.strip(), "source": source}
+    except Exception as e:
+        return {"found": False, "text": f"Textbook lookup error: {e}", "source": ""}
+
+def _fetch_web_summary(subject: str, question_text: str, correct_answer: str) -> dict:
+    """Checks online status, searches DuckDuckGo, and summarizes into 30-40 words."""
+    if not _check_internet():
+        return {"online": False, "summary": "Offline mode: Connect to the internet for extra web insights."}
+    try:
+        query = f"Class 8 {subject} {question_text} {correct_answer}"
+        raw_web = web_search_tool.invoke(query)
+        prompt = (
+            f"Summarize the key scientific/academic fact from these web results in strictly 30 to 40 words "
+            f"for a Class 8 student:\nQuestion: {question_text} (Answer: {correct_answer})\nWeb Info: {raw_web[:1200]}"
+        )
+        summary = main_llm.invoke(prompt).content.strip()
+        return {"online": True, "summary": summary}
+    except Exception as e:
+        return {"online": True, "summary": f"Web search unavailable: {e}"}
+
+async def get_mcq_more_info_parallel(subject: str, chapter: str, question_text: str, correct_answer: str) -> dict:
+    """Runs textbook RAG lookup and 30-40 word web summary in parallel."""
+    t0 = time.perf_counter()
+    logger.info(f"▶ START: Parallel MCQ More Info | Subject: {subject} | Chapter: {chapter}")
+
+    textbook_task = asyncio.to_thread(_fetch_textbook_excerpt, subject, chapter, question_text)
+    web_task = asyncio.to_thread(_fetch_web_summary, subject, question_text, correct_answer)
+
+    textbook_res, web_res = await asyncio.gather(textbook_task, web_task)
+    elapsed = round(time.perf_counter() - t0, 2)
+    logger.info(f"✔ DONE : Parallel MCQ More Info ({elapsed}s)")
+
+    return {
+        "textbook": textbook_res,
+        "web": web_res,
+        "elapsed_sec": elapsed
+    }
+async def stream_mcq_more_info(subject: str, chapter: str, question_text: str, correct_answer: str):
+    """Races textbook retrieval and web search, streaming each result to the UI as soon as ready."""
+    t0 = time.perf_counter()
+    logger.info(f"▶ START: Streaming MCQ More Info | Subject: {subject} | Chapter: {chapter}")
+
+    def sse(payload: dict) -> str:
+        return f"data: {json.dumps(payload)}\n\n"
+
+    def _web_search_only() -> dict:
+        if not _check_internet():
+            return {"online": False, "raw": ""}
+        try:
+            query = f"Class 8 {subject} {question_text} {correct_answer}"
+            return {"online": True, "raw": web_search_tool.invoke(query)}
+        except Exception as e:
+            return {"online": True, "error": str(e)}
+
+    # Launch both tasks simultaneously
+    tb_task = asyncio.create_task(asyncio.to_thread(_fetch_textbook_excerpt, subject, chapter, question_text))
+    tb_task.set_name("textbook")
+
+    web_task = asyncio.create_task(asyncio.to_thread(_web_search_only))
+    web_task.set_name("web")
+
+    web_raw_data = None
+
+    # Yield whichever finishes first (Textbook usually finishes in <0.1s!)
+    for finished in asyncio.as_completed([tb_task, web_task]):
+        res = await finished
+        if "found" in res:
+            logger.info(f"   ├─ Textbook excerpt ready ({time.perf_counter() - t0:.2f}s)")
+            yield sse({"type": "textbook", "data": res, "elapsed": round(time.perf_counter() - t0, 2)})
+        else:
+            logger.info(f"   ├─ Web search results ready ({time.perf_counter() - t0:.2f}s)")
+            web_raw_data = res
+
+    # Stream the 30-40 word web summary token-by-token
+    if not web_raw_data or not web_raw_data.get("online"):
+        yield sse({"type": "web_token", "text": "Offline mode: Connect to the internet for extra web insights."})
+    elif web_raw_data.get("error"):
+        yield sse({"type": "web_token", "text": f"Web search unavailable: {web_raw_data['error']}"})
+    else:
+        yield sse({"type": "web_status", "message": "✍️ Summarizing web insight..."})
+        prompt = (
+            f"Summarize the key scientific/academic fact from these web results in strictly 30 to 40 words "
+            f"for a Class 8 student:\nQuestion: {question_text} (Answer: {correct_answer})\nWeb Info: {web_raw_data['raw'][:1200]}"
+        )
+        for chunk in main_llm.stream(prompt):
+            if chunk.content:
+                yield sse({"type": "web_token", "text": chunk.content})
+
+    total = round(time.perf_counter() - t0, 2)
+    logger.info(f"✔ DONE : Streaming MCQ More Info ({total}s)")
+    yield sse({"type": "done", "elapsed_sec": total})
+
 
 VISUAL_KEYWORDS = ("draw", "plot", "graph", "diagram", "label", "chart", "sketch", "figure")
 
@@ -102,7 +222,8 @@ async def stream_tutor_pipeline(
     raw_question: str,
     allow_web: bool = True,
     image_path: Optional[str] = None,
-    force_diagram: bool = False
+    force_diagram: bool = False,
+    chapter: str = "all"
 ):
     req_start = time.perf_counter()
     sources = []
@@ -143,10 +264,20 @@ async def stream_tutor_pipeline(
         yield sse({"type": "status", "message": f"📖 Searching {subject} textbook..."})
 
         vectorstore = get_vectorstore()
+        chroma_filter = {"subject": subject.strip().lower()}
+
+        if chapter and chapter.strip().lower() != "all":
+            chroma_filter = {
+                "$and": [
+                    {"subject": subject.strip().lower()},
+                    {"chapter": chapter.strip().lower()}
+                ]
+            }
+
         results_with_scores = vectorstore.similarity_search_with_score(
             optimized_query,
             k=3,
-            filter={"subject": subject.strip().lower()}
+            filter=chroma_filter
         )
 
         retrieved_context = ""

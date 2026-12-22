@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Metals and Nonmetals",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Which of the following metals exists in a liquid state at normal room temperature?",
+        "Question_image": "",
+        "Options": {
+          "1": "Sodium",
+          "2": "Mercury",
+          "3": "Aluminium",
+          "4": "Iron"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Mercury (along with Gallium) is an exception among metals and exists as a liquid at room temperature. Options 1, 3, and 4 are solid metals at room temperature."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Which property of metals allows them to be hammered into thin sheets without breaking?",
+        "Question_image": "",
+        "Options": {
+          "1": "Ductility",
+          "2": "Malleability",
+          "3": "Sonority",
+          "4": "Brittleness"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because malleability is the ability of metals to be beaten into thin sheets (such as aluminium foil or silver varkha). Option 1 is the ability to be drawn into wires, Option 3 is producing a ringing sound when struck, and Option 4 is the tendency of nonmetals to break easily."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Which two soft metals can be easily cut with a knife?",
+        "Question_image": "",
+        "Options": {
+          "1": "Iron and Copper",
+          "2": "Sodium and Potassium",
+          "3": "Gold and Silver",
+          "4": "Zinc and Aluminium"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Sodium and Potassium are exceptionally soft alkali metals that can be cut easily with a knife. Options 1, 3, and 4 are hard metals."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which of the following nonmetals is an exception because it is a good conductor of electricity?",
+        "Question_image": "",
+        "Options": {
+          "1": "Sulphur",
+          "2": "Graphite",
+          "3": "Phosphorus",
+          "4": "Bromine"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Graphite (an allotrope of carbon) conducts electricity despite being a nonmetal. Options 1, 3, and 4 are poor conductors (insulators)."
+      },
+      {
+        "Num": 5,
+        "Question_text": "Identify the only nonmetal that exists in a liquid state at room temperature.",
+        "Question_image": "",
+        "Options": {
+          "1": "Chlorine",
+          "2": "Bromine",
+          "3": "Iodine",
+          "4": "Carbon"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Bromine is the only nonmetal found in a liquid state at normal room temperature. Option 1 is a gas, while Options 3 and 4 are solids."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Which of the following nonmetals possess a characteristic shiny lustre despite being nonmetals?",
+        "Question_image": "",
+        "Options": {
+          "1": "Sulphur and Phosphorus",
+          "2": "Iodine and Diamond",
+          "3": "Oxygen and Nitrogen",
+          "4": "Hydrogen and Chlorine"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Iodine crystals and Diamond (an allotrope of carbon) are shiny and lustrous, unlike most dull nonmetals. Options 1, 3, and 4 are non-lustrous."
+      },
+      {
+        "Num": 7,
+        "Question_text": "Why do stainless steel cooking vessels often have a copper coating at the bottom?",
+        "Question_image": "",
+        "Options": {
+          "1": "To make the vessel heavier so it does not slide on the stove",
+          "2": "Because copper is a better conductor of heat than stainless steel, ensuring faster and uniform heating",
+          "3": "To prevent the steel from melting at room temperature",
+          "4": "Because copper reacts with food to add vitamins"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because copper conducts heat much faster and more evenly than stainless steel, saving fuel and preventing food from burning. Options 1, 3, and 4 are scientifically incorrect."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Which elements are classified as metalloids?",
+        "Question_image": "",
+        "Options": {
+          "1": "Gold, Silver, and Platinum",
+          "2": "Arsenic, Silicon, and Germanium",
+          "3": "Carbon, Sulphur, and Phosphorus",
+          "4": "Sodium, Magnesium, and Calcium"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Arsenic (As), Silicon (Si), and Germanium (Ge) exhibit intermediate properties of both metals and nonmetals. Option 1 lists noble metals, Option 3 lists nonmetals, and Option 4 lists reactive metals."
+      },
+      {
+        "Num": 9,
+        "Question_text": "What is the general chemical nature of metal oxides formed when metals react with oxygen?",
+        "Question_image": "",
+        "Options": {
+          "1": "Acidic in nature",
+          "2": "Basic (alkaline) in nature",
+          "3": "Always neutral",
+          "4": "Radioactive"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because metal oxides (like magnesium oxide or sodium oxide) dissolve in water to form bases/alkalis that turn red litmus paper blue. Option 1 applies to nonmetal oxides, while Options 3 and 4 are incorrect."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Why is sodium metal stored immersed in kerosene?",
+        "Question_image": "",
+        "Options": {
+          "1": "To make it shiny and hard",
+          "2": "Because sodium reacts vigorously with oxygen and moisture in the air and catches fire",
+          "3": "Because sodium dissolves in kerosene to form a useful fuel",
+          "4": "To keep its temperature below freezing point"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because sodium is an extremely reactive metal that reacts violently with atmospheric oxygen and water vapor, catching fire; kerosene cuts off contact with air and moisture. Options 1, 3, and 4 are false."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "What is the general chemical nature of nonmetal oxides such as carbon dioxide (CO₂) and sulphur dioxide (SO₂) when dissolved in water?",
+        "Question_image": "",
+        "Options": {
+          "1": "Basic (alkaline) in nature",
+          "2": "Acidic in nature",
+          "3": "Neutral in nature",
+          "4": "Amphoteric in nature"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because nonmetal oxides react with water to form acids (such as carbonic acid or sulphurous acid) that turn blue litmus paper red. Option 1 applies to metal oxides, while Options 3 and 4 are incorrect."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Which gas is liberated when most reactive metals (such as magnesium or zinc) react with dilute hydrochloric acid?",
+        "Question_image": "",
+        "Options": {
+          "1": "Oxygen (O₂)",
+          "2": "Hydrogen (H₂)",
+          "3": "Nitrogen (N₂)",
+          "4": "Carbon dioxide (CO₂)"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because reactive metals displace hydrogen from dilute acids to form a metal salt and release hydrogen gas, which burns with a characteristic 'pop' sound. Options 1, 3, and 4 are not produced in this reaction."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Why does copper not react with dilute hydrochloric acid (HCl) under normal conditions?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because copper is a nonmetal",
+          "2": "Because copper is less reactive than hydrogen and cannot displace it from dilute acids",
+          "3": "Because copper is stored in kerosene",
+          "4": "Because dilute HCl is a solid"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because copper sits below hydrogen in the reactivity series, meaning it cannot displace hydrogen from dilute hydrochloric acid. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 14,
+        "Question_text": "What is the chemical formula of the reddish-brown rust formed on iron surfaces exposed to moist air?",
+        "Question_image": "",
+        "Options": {
+          "1": "FeO",
+          "2": "Fe₂O₃·H₂O",
+          "3": "CuCO₃",
+          "4": "Ag₂S"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because rust is hydrated ferric oxide (Fe₂O₃·H₂O), formed when iron reacts with both oxygen and water/moisture. Option 1 is simple ferrous oxide, Option 3 is the green patina formed on corroded copper, and Option 4 is the black tarnish on silver."
+      },
+      {
+        "Num": 15,
+        "Question_text": "In the textbook experiment on rusting of iron nails using four test tubes, why is a layer of oil poured over boiled water in one of the test tubes?",
+        "Question_image": "",
+        "Options": {
+          "1": "To supply extra oxygen to the iron nail",
+          "2": "To prevent atmospheric oxygen (air) from dissolving into the boiled water",
+          "3": "To absorb all water from the test tube",
+          "4": "To increase the temperature of the nail"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because boiling removes dissolved air from the water, and the oil layer acts as a barrier preventing fresh air from entering, proving that water alone without oxygen does not cause rusting. Options 1, 3, and 4 are incorrect."
+      },
+      {
+        "Num": 16,
+        "Question_text": "What is the function of anhydrous calcium chloride (CaCl₂) placed in one of the test tubes in the rusting experiment?",
+        "Question_image": "",
+        "Options": {
+          "1": "It releases water vapor into the air.",
+          "2": "It absorbs moisture to keep the air inside the test tube completely dry.",
+          "3": "It coats the iron nail with zinc.",
+          "4": "It produces carbon dioxide gas."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because anhydrous calcium chloride is a drying agent that absorbs moisture, demonstrating that dry air without water vapor does not cause iron to rust. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Which metals are classified as 'noble metals' because they do not easily react with air, water, or acids?",
+        "Question_image": "",
+        "Options": {
+          "1": "Sodium, Potassium, and Calcium",
+          "2": "Gold, Silver, Platinum, Palladium, and Rhodium",
+          "3": "Iron, Zinc, and Magnesium",
+          "4": "Copper, Tin, and Lead"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Gold, Silver, Platinum, Palladium, and Rhodium occur in the free state in nature and resist corrosion and chemical attack. Options 1, 3, and 4 list reactive or moderately reactive metals."
+      },
+      {
+        "Num": 18,
+        "Question_text": "What is the percentage purity of 22-carat gold commonly used for making ornaments?",
+        "Question_image": "",
+        "Options": {
+          "1": "100%",
+          "2": "91.66%",
+          "3": "75.00%",
+          "4": "58.50%"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because 24-carat gold is 100% pure, so 22-carat gold contains (22 / 24) × 100 = 91.66% pure gold alloyed with 8.34% copper or silver for strength. Option 1 is 24-carat, Option 3 is 18-carat, and Option 4 is 14-carat."
+      },
+      {
+        "Num": 19,
+        "Question_text": "Which two metals are combined to make the alloy 'Bronze'?",
+        "Question_image": "",
+        "Options": {
+          "1": "Copper and Zinc",
+          "2": "Copper and Tin",
+          "3": "Iron and Carbon",
+          "4": "Aluminium and Magnesium"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Bronze is an alloy of Copper and Tin used for statues, medals, and bells. Option 1 (Copper and Zinc) forms Brass, Option 3 forms Steel, and Option 4 forms Magnalium."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Which constituent metals are alloyed with iron to make stain-resistant Stainless Steel?",
+        "Question_image": "",
+        "Options": {
+          "1": "Copper and Tin",
+          "2": "Chromium and Nickel (along with a small amount of Carbon)",
+          "3": "Zinc and Mercury",
+          "4": "Sodium and Potassium"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Stainless Steel is made by alloying Iron with Chromium and Nickel (and Carbon), preventing rust and corrosion. Options 1, 3, and 4 do not form stainless steel."
+      }
+  
+    ]
+  }
+  

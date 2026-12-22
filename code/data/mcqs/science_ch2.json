@@ -1,0 +1,269 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Health and Diseases",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "According to the textbook definition, what does 'health' mean?",
+        "Question_image": "",
+        "Options": {
+          "1": "Only the absence of physical disease or injury",
+          "2": "A state of complete physical, mental, and social well-beingness and not merely the absence of any disease",
+          "3": "Having high physical stamina and body weight",
+          "4": "Taking regular vitamin supplements and antibiotics"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because health encompasses complete physical, mental, and social well-being, not just being disease-free. Option 1 ignores mental and social aspects, while Options 3 and 4 describe specific habits or physical traits rather than the definition of health."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Which of the following is a chronic disease?",
+        "Question_image": "",
+        "Options": {
+          "1": "Common cold",
+          "2": "Tuberculosis",
+          "3": "Food poisoning",
+          "4": "Viral fever"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Tuberculosis lasts for a long duration and is classified as a chronic disease. Options 1, 3, and 4 are acute diseases that appear suddenly and last for a short period."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Which bacterium causes Tuberculosis (TB)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Vibrio cholerae",
+          "2": "Mycobacterium tuberculae",
+          "3": "Salmonella typhi",
+          "4": "Clostridium tetani"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Mycobacterium tuberculae is the causative pathogen of Tuberculosis. Option 1 causes cholera, Option 3 causes typhoid, and Option 4 causes tetanus."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which vaccine is administered to prevent Tuberculosis?",
+        "Question_image": "",
+        "Options": {
+          "1": "OPV",
+          "2": "BCG",
+          "3": "MMR",
+          "4": "TT"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the BCG (Bacillus Calmette-Guérin) vaccine protects against Tuberculosis. Option 1 (OPV) is for Polio, Option 3 (MMR) is for Measles, Mumps, and Rubella, and Option 4 (TT) is for Tetanus."
+      },
+      {
+        "Num": 5,
+        "Question_text": "Which of the following is NOT a mode of transmission for Hepatitis (Jaundice)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Contaminated water",
+          "2": "Sharing of needles",
+          "3": "Bite of an Aedes aegypti mosquito",
+          "4": "Blood transfusion from an infected donor"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because Hepatitis is not spread by mosquitoes (Aedes aegypti spreads Dengue). Options 1, 2, and 4 are established transmission routes for Hepatitis viruses (A, B, C, D, and E)."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Which pathogen causes Typhoid?",
+        "Question_image": "",
+        "Options": {
+          "1": "Salmonella typhi",
+          "2": "Shigella",
+          "3": "Entamoeba histolytica",
+          "4": "Vibrio cholerae"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because Salmonella typhi is the bacterium responsible for Typhoid. Option 2 (Shigella) and Option 3 (Entamoeba histolytica) cause dysentery, while Option 4 (Vibrio cholerae) causes cholera."
+      },
+      {
+        "Num": 7,
+        "Question_text": "Dengue is spread by which species of mosquito?",
+        "Question_image": "",
+        "Options": {
+          "1": "Female Anopheles",
+          "2": "Aedes aegypti",
+          "3": "Culex",
+          "4": "Aedes albopictus only"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the Aedes aegypti mosquito, which breeds in clean stagnant water, transmits the DEN-1-4 virus causing Dengue. Option 1 (Female Anopheles) spreads Malaria, and Option 3 (Culex) spreads Filariasis/Elephantiasis."
+      },
+      {
+        "Num": 8,
+        "Question_text": "A sharp drop in blood platelet count leading to internal hemorrhage is a characteristic symptom of which disease?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cholera",
+          "2": "Dengue",
+          "3": "Tuberculosis",
+          "4": "Rabies"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Dengue causes a decrease in platelet count, which can result in internal bleeding. Option 1 causes severe diarrhea and vomiting, Option 3 affects the lungs with chronic cough, and Option 4 causes hydrophobia."
+      },
+      {
+        "Num": 9,
+        "Question_text": "Which virus is responsible for causing Swine Flu?",
+        "Question_image": "",
+        "Options": {
+          "1": "HIV",
+          "2": "Influenza A (H1N1)",
+          "3": "DEN-1-4",
+          "4": "Rhabdovirus"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Swine Flu is caused by the Influenza A (H1N1) virus. Option 1 (HIV) causes AIDS, Option 3 (DEN-1-4) causes Dengue, and Option 4 causes Rabies."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Which diagnostic test is primarily used to confirm HIV infection in humans?",
+        "Question_image": "",
+        "Options": {
+          "1": "Widal test",
+          "2": "ELISA test",
+          "3": "Biopsy",
+          "4": "ECG"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because ELISA (Enzyme-Linked Immunosorbent Assay) is used for the diagnosis of HIV/AIDS. Option 1 (Widal test) detects Typhoid, Option 3 (Biopsy) detects Cancer, and Option 4 (ECG) checks heart activity."
+      },
+      {
+        "Num": 11,
+        "Question_text": "Which of the following is a misconception regarding the spread of AIDS?",
+        "Question_image": "",
+        "Options": {
+          "1": "It spreads through infected blood transfusion.",
+          "2": "It spreads by touching or sharing food with an HIV-positive person.",
+          "3": "It spreads by sharing unsterilized needles and syringes.",
+          "4": "It can pass from an infected mother to her baby during pregnancy or breastfeeding."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because AIDS does NOT spread through casual contact like touching, shaking hands, or sharing food. Options 1, 3, and 4 are actual scientifically proven modes of HIV transmission."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Hydrophobia (extreme fear of water) is a hallmark symptom of which viral disease?",
+        "Question_image": "",
+        "Options": {
+          "1": "Swine Flu",
+          "2": "Rabies",
+          "3": "Hepatitis",
+          "4": "Typhoid"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Rabies, transmitted through the bite of an infected dog, rabbit, monkey, or cat, causes inflammation of the brain and extreme fear of water (hydrophobia). Options 1, 3, and 4 do not cause hydrophobia."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Which of the following is classified as a non-infectious disease?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cholera",
+          "2": "Diabetes",
+          "3": "Dysentery",
+          "4": "Dengue"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Diabetes is a metabolic disorder that does not spread from one person to another through pathogens. Options 1, 3, and 4 are infectious diseases caused by bacteria, protozoa, or viruses."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Uncontrolled and abnormal cell growth resulting in a lump or tumor is characteristic of which disease?",
+        "Question_image": "",
+        "Options": {
+          "1": "Tuberculosis",
+          "2": "Cancer",
+          "3": "Diabetes",
+          "4": "Hepatitis"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Cancer occurs when cells divide uncontrollably and form a malignant tumor. Option 1 is a bacterial lung infection, Option 3 is a blood sugar disorder, and Option 4 is liver inflammation."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Which hormone produced by the pancreas controls the level of glucose sugar in the blood?",
+        "Question_image": "",
+        "Options": {
+          "1": "Thyroxine",
+          "2": "Insulin",
+          "3": "Adrenaline",
+          "4": "Estrogen"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Insulin regulates blood glucose levels, and its deficiency or ineffective action causes Diabetes. Option 1 regulates metabolism, Option 3 controls the fight-or-flight response, and Option 4 is a female reproductive hormone."
+      },
+      {
+        "Num": 16,
+        "Question_text": "What is the main cause of a heart attack?",
+        "Question_image": "",
+        "Options": {
+          "1": "Infection of the lungs by bacteria",
+          "2": "Decreased blood supply (and oxygen/nutrients) to the heart muscles due to blockage in coronary arteries",
+          "3": "Excessive production of insulin by the pancreas",
+          "4": "Bite of an infected mosquito"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because narrowing or blockage of heart blood vessels reduces oxygen and nutrient supply to heart muscles, forcing the heart to work harder and leading to a heart attack. Options 1, 3, and 4 are unrelated to heart attacks."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Which emergency surgical procedure replaces a damaged heart in severe cases of heart disease?",
+        "Question_image": "",
+        "Options": {
+          "1": "Angioplasty",
+          "2": "Heart transplant",
+          "3": "Bypass surgery",
+"4": "Installation of a pacemaker"
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because a heart transplant involves replacing a failing heart with a healthy donor heart. Option 1 widens blocked arteries using a balloon/stent, Option 3 reroutes blood around blocked arteries, and Option 4 regulates heartbeat rhythm."
+},
+{
+"Num": 18,
+"Question_text": "Why is the misuse or overuse of antibiotics without a doctor's prescription dangerous?",
+"Question_image": "",
+"Options": {
+"1": "It immediately cures viral infections like the common cold.",
+"2": "It can destroy useful microbes in the body and cause bacteria to develop antibiotic resistance.",
+"3": "It permanently increases blood sugar levels.",
+"4": "It makes vaccines work faster."
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because unnecessary antibiotic use harms beneficial gut bacteria and leads to drug-resistant pathogens. Option 1 is false because antibiotics do not kill viruses, and Options 3 and 4 are scientifically inaccurate."
+},
+{
+"Num": 19,
+"Question_text": "What are generic medicines?",
+"Question_image": "",
+"Options": {
+"1": "Medicines sold only under expensive international brand names",
+"2": "Medicines manufactured and distributed without any patent, having the same active composition and efficacy as branded medicines at a much lower cost",
+"3": "Herbal remedies that require no quality testing",
+"4": "Expired medicines repackaged for rural clinics"
+},
+"Correct Option": 2,
+"Reason_for Correct": "Option 2 is correct because generic medicines contain the exact same active ingredients and quality standards as branded drugs but are cheaper due to the absence of patent and marketing expenses. Options 1, 3, and 4 are false."
+},
+{
+"Num": 20,
+"Question_text": "On which date is World Health Day celebrated every year?",
+"Question_image": "",
+"Options": {
+"1": "7th April",
+"2": "14th June",
+"3": "29th September",
+"4": "14th November"
+},
+"Correct Option": 1,
+"Reason_for Correct": "Option 1 is correct because World Health Day is observed annually on 7th April. Option 2 (14th June) is World Blood Donation Day, Option 3 (29th September) is World Heart Day, and Option 4 (14th November) is World Diabetes Day."
+}
+]
+}
+  

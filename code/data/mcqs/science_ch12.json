@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Introduction to Acid and Base",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "What is the characteristic taste of substances that contain acids, such as lemon juice and tamarind?",
+        "Question_image": "",
+        "Options": {
+          "1": "Bitter",
+          "2": "Sweet",
+          "3": "Salty",
+          "4": "Sour"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because acids impart a sour taste to foodstuffs (the word acid comes from the Latin 'Acidus', meaning sour). Option 1 describes bases, Option 2 describes sugars, and Option 3 describes neutral salts like NaCl."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Which ion is formed in higher concentration when an acid dissolves in water?",
+        "Question_image": "",
+        "Options": {
+          "1": "Hydrogen ion (H⁺)",
+          "2": "Hydroxide ion (OH⁻)",
+          "3": "Sodium ion (Na⁺)",
+          "4": "Chloride ion (Cl⁻)"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because an acid is a substance that dissociates in water to produce hydrogen ions (H⁺) as the main cation. Option 2 (OH⁻) is produced by bases, while Options 3 and 4 are salt ions."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Which natural acid is present in curd (yogurt) and buttermilk?",
+        "Question_image": "",
+        "Options": {
+          "1": "Citric acid",
+          "2": "Tartaric acid",
+          "3": "Lactic acid",
+          "4": "Oxalic acid"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because Lactobacilli bacteria convert lactose sugar in milk into lactic acid. Option 1 is found in citrus fruits like lemon, Option 2 is found in tamarind, and Option 4 is found in tomatoes and spinach."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which natural acid is present in vinegar used for preserving pickles and food?",
+        "Question_image": "",
+        "Options": {
+          "1": "Carbonic acid",
+          "2": "Acetic acid",
+          "3": "Malic acid",
+          "4": "Sulphuric acid"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because vinegar is a dilute aqueous solution of acetic acid (CH₃COOH). Option 1 is found in aerated cold drinks, Option 3 is found in apples, and Option 4 is a strong mineral acid."
+      },
+      {
+        "Num": 5,
+        "Question_text": "How do bases feel when touched between the fingers, and what is their characteristic taste?",
+        "Question_image": "",
+        "Options": {
+          "1": "Rough to touch and sour in taste",
+          "2": "Gritty to touch and sweet in taste",
+          "3": "Dry to touch and salty in taste",
+          "4": "Slippery (soapy) to touch and bitter in taste"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because bases (such as baking soda solution, soap, and limewater) are slippery to the touch and bitter in taste. Options 1, 2, and 3 incorrectly describe bases."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Which ion is formed in higher concentration when a base dissolves in water?",
+        "Question_image": "",
+        "Options": {
+          "1": "Hydroxide ion (OH⁻)",
+          "2": "Hydrogen ion (H⁺)",
+          "3": "Carbonate ion (CO₃²⁻)",
+          "4": "Sulphate ion (SO₄²⁻)"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because a base dissociates in aqueous solution to release hydroxide ions (OH⁻). Option 2 (H⁺) is released by acids, while Options 3 and 4 are polyatomic anions found in salts."
+      },
+      {
+        "Num": 7,
+        "Question_text": "What colour change occurs when blue litmus paper is dipped into an acidic solution?",
+        "Question_image": "",
+        "Options": {
+          "1": "Blue litmus turns green",
+          "2": "Blue litmus remains blue",
+          "3": "Blue litmus turns red",
+          "4": "Blue litmus turns colourless"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because acids turn blue litmus paper red (while leaving red litmus unchanged). Options 1, 2, and 4 do not occur with litmus in acidic media."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Which synthetic indicator remains colourless in acidic and neutral solutions, but turns pink in a basic (alkaline) solution?",
+        "Question_image": "",
+        "Options": {
+          "1": "Methyl orange",
+          "2": "Phenolphthalein",
+          "3": "Blue litmus",
+          "4": "Turmeric"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because phenolphthalein is colourless in acids and neutral water, turning bright pink in basic solutions. Option 1 turns pink/red in acids and yellow in bases, Option 3 is a natural indicator, and Option 4 turns reddish-brown in bases."
+      },
+      {
+        "Num": 9,
+        "Question_text": "What happens to the yellow stain of turmeric on a white shirt when washed with soap (a basic substance)?",
+        "Question_image": "",
+        "Options": {
+          "1": "It turns bright blue",
+          "2": "It turns dark green",
+          "3": "It disappears completely without any colour change",
+          "4": "It turns reddish-brown"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because turmeric is a natural acid-base indicator that stays yellow in acidic or neutral solutions and turns reddish-brown in basic soap solutions. Options 1, 2, and 3 are incorrect."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Which colour change does methyl orange indicator show in an acidic solution versus a basic solution?",
+        "Question_image": "",
+        "Options": {
+          "1": "Pink/red in acid and yellow in base",
+          "2": "Yellow in acid and pink in base",
+          "3": "Colourless in acid and green in base",
+          "4": "Blue in acid and red in base"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because methyl orange is orange in neutral water, turns pink/red in acidic solutions, and turns yellow in basic solutions. Options 2, 3, and 4 reverse or misstate the indicator colours."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "What colour change does a natural indicator prepared from red hibiscus (Jaswand) petals show in acidic and basic solutions?",
+        "Question_image": "",
+        "Options": {
+          "1": "Yellow in acid and colourless in base",
+          "2": "Blue in acid and red in base",
+          "3": "Green in acid and orange in base",
+          "4": "Dark pink (magenta) in acid and green in base"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because hibiscus petal extract acts as a natural indicator that turns dark pink/magenta in acidic media and green in basic media. Options 1, 2, and 3 list incorrect colour changes."
+      },
+      {
+        "Num": 12,
+        "Question_text": "From which natural organism is litmus dye extracted to make litmus paper?",
+        "Question_image": "",
+        "Options": {
+          "1": "Lichen (a symbiotic plant)",
+          "2": "Spirogyra algae",
+          "3": "Mucor fungus",
+          "4": "Paramoecium"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because litmus is a natural indicator extracted from lichens (which is purple in distilled water). Options 2, 3, and 4 are unrelated microbes."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Which of the following is a strong mineral (inorganic) acid widely used in laboratories and car batteries?",
+        "Question_image": "",
+        "Options": {
+          "1": "Citric acid",
+          "2": "Lactic acid",
+          "3": "Sulphuric acid (H₂SO₄)",
+          "4": "Tartaric acid"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because sulphuric acid (along with hydrochloric acid and nitric acid) is a strong mineral acid. Options 1, 2, and 4 are weak organic acids found in food items."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Which weak acid is dissolved under pressure in aerated soft drinks and soda water?",
+        "Question_image": "",
+        "Options": {
+          "1": "Nitric acid",
+          "2": "Carbonic acid (H₂CO₃)",
+          "3": "Hydrochloric acid",
+          "4": "Oxalic acid"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because carbon dioxide gas dissolved in water forms weak carbonic acid (H₂CO₃), giving aerated drinks their tangy fizz. Options 1 and 3 are corrosive mineral acids, and Option 4 is found in plants like spinach."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Which alkali (water-soluble base) is commonly known as caustic soda and is used in soap manufacturing?",
+        "Question_image": "",
+        "Options": {
+          "1": "Calcium hydroxide",
+          "2": "Ammonium hydroxide",
+          "3": "Magnesium hydroxide",
+          "4": "Sodium hydroxide (NaOH)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because sodium hydroxide (NaOH) is a strong alkali commonly called caustic soda, widely used in making soaps and detergents. Option 1 is slaked lime, Option 2 is used in fertilizers/cleaners, and Option 3 is milk of magnesia."
+      },
+      {
+        "Num": 16,
+        "Question_text": "What are the two products formed during a neutralization reaction between an acid and a base?",
+        "Question_image": "",
+        "Options": {
+          "1": "Salt and water",
+          "2": "Hydrogen gas and oxygen gas",
+          "3": "Carbon dioxide and metal oxide",
+          "4": "Only pure acid"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because in a neutralization reaction, H⁺ ions from the acid combine with OH⁻ ions from the base to form water, while the remaining ions form a salt (Acid + Base → Salt + Water). Options 2, 3, and 4 are incorrect products."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Which chemical equation correctly represents the neutralization reaction between hydrochloric acid and sodium hydroxide?",
+        "Question_image": "",
+        "Options": {
+          "1": "HCl + NaOH → NaH + ClOH",
+          "2": "HCl + NaOH → Na₂O + H₂",
+          "3": "HCl + NaOH → NaCl + H₂O",
+          "4": "HCl + NaOH → NaCl₂ + O₂"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because hydrochloric acid (HCl) reacts with sodium hydroxide (NaOH) to produce sodium chloride salt (NaCl) and water (H₂O). Options 1, 2, and 4 show chemically invalid formulas and products."
+      },
+      {
+        "Num": 18,
+        "Question_text": "Which mild base is present in 'Milk of Magnesia' and used as an antacid to relieve excess stomach acidity?",
+        "Question_image": "",
+        "Options": {
+          "1": "Potassium hydroxide (KOH)",
+          "2": "Magnesium hydroxide [Mg(OH)₂]",
+          "3": "Sulphuric acid (H₂SO₄)",
+          "4": "Sodium chloride (NaCl)"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because magnesium hydroxide is a gentle, safe base that neutralizes excess hydrochloric acid in the stomach during indigestion. Option 1 is a strong caustic alkali, Option 3 is a strong acid, and Option 4 is neutral table salt."
+      },
+      {
+        "Num": 19,
+        "Question_text": "What is the role of hydrochloric acid (HCl) naturally secreted inside the human stomach?",
+        "Question_image": "",
+        "Options": {
+          "1": "It turns red litmus blue inside the stomach.",
+          "2": "It cools down food below freezing point.",
+          "3": "It stores excess sugar as starch.",
+          "4": "It aids in the digestion of food and kills harmful microbes entering with food."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because gastric hydrochloric acid creates an acidic medium necessary for digestive enzymes to work and destroys disease-causing bacteria swallowed with food. Options 1, 2, and 3 are scientifically false."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Why should you always add concentrated acid slowly to water with constant stirring—and NEVER pour water into concentrated acid—when diluting an acid?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because dilution is highly exothermic; pouring water into concentrated acid generates sudden intense heat that can splash boiling acid onto your skin and face.",
+          "2": "Because adding water to acid freezes the entire beaker instantly.",
+          "3": "Because water turns into flammable hydrogen gas on contact with glass.",
+          "4": "Because the acid loses all its sourness if added to water."
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because mixing water and concentrated acid releases a large amount of heat; adding acid slowly to a larger volume of water allows the water to absorb the heat safely without splashing. Options 2, 3, and 4 are false."
+      }
+  
+    ]
+  }
+  

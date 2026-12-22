@@ -1,0 +1,269 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Living World and Classification of Microbes",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Who proposed the Five Kingdom system of classification in 1969?",
+        "Question_image": "",
+        "Options": {
+          "1": "Carl Linnaeus",
+          "2": "Robert Harding Whittaker",
+          "3": "Ernst Haeckel",
+          "4": "Chatton"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because American ecologist Robert Harding Whittaker divided living organisms into 5 groups in 1969. Option 1 (Carl Linnaeus) introduced binomial nomenclature and a two-kingdom system, Option 3 (Ernst Haeckel) proposed a three-kingdom system, and Option 4 (Chatton) classified organisms into prokaryotes and eukaryotes."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Which of the following is the primary criterion used by Whittaker to separate Kingdom Monera from all other kingdoms?",
+        "Question_image": "",
+        "Options": {
+          "1": "Mode of nutrition",
+          "2": "Complexity of cell structure (Prokaryotic vs. Eukaryotic)",
+          "3": "Complexity of organisms (Unicellular vs. Multicellular)",
+          "4": "Phylogenetic relationship"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Monera consists exclusively of prokaryotic organisms lacking a distinct nucleus, whereas Protista, Fungi, Plantae, and Animalia are all eukaryotic. Options 1, 3, and 4 are used to further divide the eukaryotic kingdoms."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Which of the following organisms belongs to Kingdom Monera?",
+        "Question_image": "",
+        "Options": {
+          "1": "Amoeba",
+          "2": "Lactobacilli",
+          "3": "Euglena",
+          "4": "Baker's yeast"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Lactobacilli are prokaryotic bacteria belonging to Kingdom Monera. Options 1 (Amoeba) and 3 (Euglena) are unicellular eukaryotes in Kingdom Protista, while Option 4 (Baker's yeast) belongs to Kingdom Fungi."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Identify the kingdom that consists of single-celled organisms with a well-defined nucleus enclosed in a nuclear membrane.",
+        "Question_image": "",
+        "Options": {
+          "1": "Monera",
+          "2": "Protista",
+          "3": "Fungi",
+          "4": "Plantae"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Protista includes all unicellular eukaryotic organisms. Option 1 (Monera) lacks a nuclear membrane, while Options 3 (Fungi) and 4 (Plantae) consist primarily of multicellular eukaryotes."
+      },
+      {
+        "Num": 5,
+        "Question_text": "Which of the following are autotrophic members of Kingdom Protista?",
+        "Question_image": "",
+        "Options": {
+          "1": "Amoeba and Paramoecium",
+          "2": "Euglena and Volvox",
+          "3": "Plasmodium and Amoeba",
+          "4": "Paramoecium and Plasmodium"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Euglena and Volvox contain chloroplasts and perform photosynthesis. Amoeba, Paramoecium, and Plasmodium (found in Options 1, 3, and 4) are heterotrophic protists."
+      },
+      {
+        "Num": 6,
+        "Question_text": "What is the cell wall of fungi made up of?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cellulose",
+          "2": "Chitin",
+          "3": "Peptidoglycan",
+          "4": "Pectin"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because fungal cell walls are composed of a tough, complex sugar called chitin. Option 1 (Cellulose) and Option 4 (Pectin) are found in plant cell walls, while Option 3 (Peptidoglycan) is found in bacterial cell walls."
+      },
+      {
+        "Num": 7,
+        "Question_text": "Most fungi are saprotrophs. What does this mean?",
+        "Question_image": "",
+        "Options": {
+          "1": "They manufacture their own food using sunlight.",
+          "2": "They absorb nutrients from decaying organic matter.",
+          "3": "They live exclusively inside human blood cells.",
+          "4": "They ingest solid food particles through a mouth-like opening."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because saprotrophs feed upon dead and decaying carbon compounds. Option 1 describes autotrophs (like plants), Option 3 describes blood parasites (like Plasmodium), and Option 4 describes holozoic nutrition (like animals)."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Arrange the following microbes in ascending order of their size: Bacteria, Fungi, Viruses, Algae.",
+        "Question_image": "",
+        "Options": {
+          "1": "Viruses, Bacteria, Fungi, Algae",
+          "2": "Bacteria, Viruses, Algae, Fungi",
+          "3": "Viruses, Fungi, Bacteria, Algae",
+          "4": "Algae, Fungi, Bacteria, Viruses"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because Viruses (10 nm to 100 nm) are the smallest, followed by Bacteria (1 μm to 10 μm), Fungi (approx. 10 μm to 100 μm), and Algae (approx. 10 μm to 100 μm, generally larger than common unicellular fungi). Options 2, 3, and 4 misplace the size hierarchy."
+      },
+      {
+        "Num": 9,
+        "Question_text": "What is the approximate size range of bacteria?",
+        "Question_image": "",
+        "Options": {
+          "1": "10 nm to 100 nm",
+          "2": "1 μm to 10 μm",
+          "3": "100 μm to 200 μm",
+          "4": "1 mm to 5 mm"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because bacteria measure between 1 micrometer (μm) and 10 micrometers. Option 1 is the size range of viruses, Option 3 corresponds closer to protozoa like Paramoecium (~200 μm), and Option 4 is visible to the naked eye."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Which of the following bacteria is comma-shaped?",
+        "Question_image": "",
+        "Options": {
+          "1": "Coccus",
+          "2": "Bacillus",
+          "3": "Vibrio",
+          "4": "Spirillum"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because Vibrio bacteria (such as Vibrio cholerae) are comma-shaped. Option 1 (Coccus) is spherical, Option 2 (Bacillus) is rod-shaped, and Option 4 (Spirillum) is spiral-shaped."
+      },
+      {
+        "Num": 11,
+        "Question_text": "How do bacteria primarily reproduce under favourable conditions?",
+        "Question_image": "",
+        "Options": {
+          "1": "Budding",
+          "2": "Simple binary fission",
+          "3": "Spore formation",
+          "4": "Fragmentation"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because bacteria divide into two equal parts via simple binary fission, doubling their number roughly every 20 minutes. Option 1 (Budding) is typical of yeast, Option 3 (Spore formation) occurs in fungi like Mucor, and Option 4 (Fragmentation) is common in filamentous algae like Spirogyra."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Which protozoan is responsible for causing malaria in humans?",
+        "Question_image": "",
+        "Options": {
+          "1": "Entamoeba histolytica",
+          "2": "Plasmodium vivax",
+          "3": "Paramoecium",
+          "4": "Euglena"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Plasmodium vivax is a parasitic protozoan that causes malaria. Option 1 (Entamoeba histolytica) causes amoebiasis, Option 3 (Paramoecium) is a free-living ciliate, and Option 4 (Euglena) is a free-living autotrophic flagellate."
+      },
+      {
+        "Num": 13,
+        "Question_text": "What is the organ of locomotion in Amoeba?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cilia",
+          "2": "Flagella",
+          "3": "Pseudopodia",
+          "4": "Tentacles"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because Amoeba moves and captures food using temporary cytoplasmic projections called pseudopodia (false feet). Option 1 (Cilia) is used by Paramoecium, Option 2 (Flagella) is used by Euglena, and Option 4 (Tentacles) is found in multicellular animals like Hydra."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Identify the fungus commonly found growing on stale bread or bhakri.",
+        "Question_image": "",
+        "Options": {
+          "1": "Chlorella",
+          "2": "Mucor",
+          "3": "Chlamydomonas",
+          "4": "Treponema"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Mucor is a saprophytic fungus whose cotton-like threads grow on moist bread or bhakri. Options 1 (Chlorella) and 3 (Chlamydomonas) are unicellular algae, while Option 4 (Treponema) is a bacterium."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Why are algae able to carry out photosynthesis?",
+        "Question_image": "",
+        "Options": {
+          "1": "They have well-developed roots and leaves.",
+          "2": "They contain chloroplasts in their cells.",
+          "3": "They absorb food from dead organisms.",
+          "4": "They possess a chitinous cell wall."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because algae are aquatic eukaryotic autotrophs containing chloroplasts to perform photosynthesis. Option 1 is false because algae lack true roots, stems, or leaves; Option 3 describes fungi; and Option 4 is a feature of fungi."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Which of the following is an example of a unicellular alga?",
+        "Question_image": "",
+        "Options": {
+          "1": "Chlorella",
+          "2": "Spirogyra",
+          "3": "Aspergillus",
+          "4": "Candida"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because Chlorella (along with Chlamydomonas) is a unicellular alga. Option 2 (Spirogyra) is a multicellular filamentous alga, while Options 3 (Aspergillus) and 4 (Candida) are fungi."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Why are viruses considered to be on the borderline of living and non-living?",
+        "Question_image": "",
+        "Options": {
+          "1": "They have a cell wall made of cellulose.",
+          "2": "They behave like non-living molecules outside a host cell, but replicate inside a living host cell.",
+          "3": "They possess a well-defined nucleus without cytoplasm.",
+          "4": "They can perform photosynthesis only in the dark."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because viruses exist as independent DNA or RNA particles covered by a protein coat outside a host, showing life processes only after infecting a host cell. Options 1, 3, and 4 are scientifically inaccurate descriptions of viruses."
+      },
+      {
+        "Num": 18,
+        "Question_text": "Which virus infects bacterial cells?",
+        "Question_image": "",
+        "Options": {
+          "1": "Picornavirus",
+          "2": "Bacteriophage",
+          "3": "Tobacco mosaic virus",
+          "4": "Influenza virus"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because bacteriophages are viruses that specifically attack and replicate inside bacteria. Option 1 (Picornavirus) infects cattle, Option 3 (Tobacco mosaic virus) infects plants, and Option 4 (Influenza virus) infects humans and animals."
+      },
+      {
+        "Num": 19,
+        "Question_text": "According to the 2011 census, approximately how many species of living organisms are found on Earth (land and sea)?",
+        "Question_image": "",
+        "Options": {
+          "1": "8.7 million",
+          "2": "87 million",
+          "3": "1.5 million",
+          "4": "50 million"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the Class 8 Balbharati textbook explicitly states on page 1 that around 87 million species of living organisms are found on Earth according to the 2011 census. Options 1, 3, and 4 are incorrect figures."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Which of the following is a viral disease that affects plants?",
+        "Question_image": "",
+        "Options": {
+          "1": "Polio",
+          "2": "Tomato wilt",
+          "3": "Amoebiasis",
+          "4": "Cholera"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Tomato wilt is caused by a plant virus. Option 1 (Polio) is a viral disease in humans, Option 3 (Amoebiasis) is a protozoan disease in humans, and Option 4 (Cholera) is a bacterial disease in humans."
+      }
+    ]
+  }
+  

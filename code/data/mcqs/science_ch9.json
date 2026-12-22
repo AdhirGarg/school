@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Disaster Management",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "What is the sudden vibration on the Earth's surface caused by movements inside the Earth's crust called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cyclone",
+          "2": "Earthquake",
+          "3": "Landslide",
+          "4": "Tsunami"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because an earthquake is defined as the sudden shaking or vibration of the Earth's crust due to internal seismic disturbances. Option 1 is an atmospheric storm, Option 3 is the downward sliding of soil and rocks on a slope, and Option 4 is a giant ocean wave caused by an undersea earthquake."
+      },
+      {
+        "Num": 2,
+        "Question_text": "What is the exact point on the Earth's surface directly above the origin (focus) of an earthquake called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Seismograph",
+          "2": "Epicenter",
+          "3": "Crater",
+          "4": "Fault line"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the epicenter is the point on Earth's surface vertically above the underground focus where seismic waves first reach and cause maximum damage. Option 1 is the recording instrument, Option 3 is the opening of a volcano, and Option 4 is a fracture in Earth's crust."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Which instrument is used to record seismic waves and measure the intensity/magnitude of an earthquake?",
+        "Question_image": "",
+        "Options": {
+          "1": "Barometer",
+          "2": "Seismometer (Seismograph)",
+          "3": "Lactometer",
+          "4": "Anemometer"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because a seismometer or seismograph detects and records ground vibrations caused by seismic waves (often measured on the Richter scale). Option 1 measures atmospheric pressure, Option 3 measures milk purity, and Option 4 measures wind speed."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which of the following human activities can trigger reservoir-induced earthquakes?",
+        "Question_image": "",
+        "Options": {
+          "1": "Planting trees on hillsides",
+          "2": "Construction of large dams and deep mining",
+          "3": "Using solar panels on rooftops",
+          "4": "Drip irrigation in farms"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the immense water pressure stored in large dams (like the Koyna dam) and underground mining can disturb tectonic plates and trigger earthquakes. Options 1, 3, and 4 do not exert seismic stress on the Earth's crust."
+      },
+      {
+        "Num": 5,
+        "Question_text": "Why should you NOT use an elevator (lift) during an earthquake?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because elevators move too slowly during daytime",
+          "2": "Because electricity supply may fail or the lift shaft may get damaged, trapping you inside",
+          "3": "Because elevators increase the magnitude of the earthquake",
+          "4": "Because elevators attract lightning"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because power outages and structural damage during tremors can jam the elevator and trap people inside; using stairs is always safer. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 6,
+        "Question_text": "If you are indoors during an earthquake and cannot immediately exit the building, what is the safest action to take?",
+        "Question_image": "",
+        "Options": {
+          "1": "Stand right next to large glass windows",
+          "2": "Take shelter under a sturdy table or bed and protect your head and face with your hands",
+          "3": "Light a matchstick or candle to check the room",
+          "4": "Run helter-skelter in panic"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because taking cover under sturdy furniture protects you from falling ceiling plaster and objects. Option 1 is dangerous due to shattering glass, Option 3 can ignite leaking gas, and Option 4 increases the risk of injury."
+      },
+      {
+        "Num": 7,
+        "Question_text": "According to the Indian Standards Institute (ISI), which code specifies the criteria for earthquake-resistant design of structures?",
+        "Question_image": "",
+        "Options": {
+          "1": "IS 1893",
+          "2": "IS 456",
+          "3": "IS 13920",
+          "4": "IS 10500"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the textbook specifically notes that earthquake-resistant constructions are performed as per IS 1893 (while IS 456 covers general concrete construction and IS 13920 covers ductile detailing of reinforced concrete structures)."
+      },
+      {
+        "Num": 8,
+        "Question_text": "What is the primary cause of fires resulting from short circuits in homes and offices?",
+        "Question_image": "",
+        "Options": {
+          "1": "Using LED bulbs instead of tube lights",
+          "2": "Faulty electrical wiring, damaged insulation, or overloading of electrical sockets",
+          "3": "Switching off the main power supply before leaving home",
+          "4": "Keeping a fire extinguisher nearby"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because worn-out insulation or overloaded circuits cause live and neutral wires to touch, generating sparks and heat that ignite nearby materials. Options 1, 3, and 4 are safe practices."
+      },
+      {
+        "Num": 9,
+        "Question_text": "Why should water NEVER be used to extinguish a fire caused by an electrical short circuit or burning oil/petrol?",
+        "Question_image": "",
+        "Options": {
+          "1": "Water freezes immediately on contact with fire",
+          "2": "Water conducts electricity (causing electric shock) and is denser than oil (causing burning oil to float and spread)",
+          "3": "Water turns into oxygen gas and feeds the fire",
+          "4": "Water damages the fire brigade sirens"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because tap water conducts electricity and sinks below lighter oils/petrol, spreading the flames; sand, soil, or CO₂/foam extinguishers must be used instead. Options 1, 3, and 4 are scientifically false."
+      },
+      {
+        "Num": 10,
+        "Question_text": "What is the emergency telephone number to call the Fire Brigade in India?",
+        "Question_image": "",
+        "Options": {
+          "1": "100",
+          "2": "101",
+          "3": "102",
+          "4": "108"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because 101 is the dedicated emergency number for the Fire Brigade. Option 1 (100) is for Police, while Options 3 (102) and 4 (108) are Ambulance/medical emergency numbers."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "What are the three basic methods of extinguishing a fire?",
+        "Question_image": "",
+        "Options": {
+          "1": "Adding fuel, fanning the flames, and increasing heat",
+          "2": "Cool out (removing heat), Smothering (cutting off oxygen supply), and Starvation (removing flammable material)",
+          "3": "Spraying petrol, opening all windows, and using elevators",
+          "4": "Painting the walls, ringing alarms, and waiting for rain"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because fire requires heat, oxygen, and fuel; removing any one—by cooling with water, cutting off air with sand/CO₂, or removing combustible fuel—extinguishes the fire. Options 1, 3, and 4 either worsen the fire or do not extinguish it."
+      },
+      {
+        "Num": 12,
+        "Question_text": "What is a landslide?",
+        "Question_image": "",
+        "Options": {
+          "1": "The sudden rise of ocean waves onto coastal cities",
+          "2": "The natural or human-induced collapse and downward sliding of large masses of rock, soil, and debris along a hill slope",
+          "3": "A severe shortage of rainfall over several years",
+          "4": "The eruption of molten lava from a mountain peak"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because a landslide occurs when rocks, soil, and debris on steep slopes loosen—often due to heavy rain, earthquakes, or deforestation—and slide downward rapidly. Option 1 describes a tsunami, Option 3 describes drought, and Option 4 describes a volcanic eruption."
+      },
+      {
+        "Num": 13,
+        "Question_text": "In which district of Maharashtra did the devastating Malin village landslide occur on 30 July 2014?",
+        "Question_image": "",
+        "Options": {
+          "1": "Ratnagiri",
+          "2": "Pune (Ambegaon taluka)",
+          "3": "Nagpur",
+          "4": "Satara"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the massive landslide at Malin village took place in Ambegaon taluka of Pune district following heavy monsoon rainfall. Options 1, 3, and 4 are different districts in Maharashtra."
+      },
+      {
+        "Num": 14,
+        "Question_text": "How does large-scale deforestation on mountain slopes increase the risk of landslides?",
+        "Question_image": "",
+        "Options": {
+          "1": "Trees attract lightning strikes that split mountains.",
+          "2": "Without tree roots to bind the soil tightly together, rainwater easily erodes and loosens the topsoil.",
+          "3": "Deforestation increases the gravitational pull of the Earth.",
+          "4": "Fallen leaves make the mountain heavier."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because plant roots hold soil particles firmly in place; cutting down trees leaves slopes unstable and prone to slipping during heavy rains. Options 1, 3, and 4 are scientifically false."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Which of the following is an effective preventive measure against landslides in hilly regions?",
+        "Question_image": "",
+        "Options": {
+          "1": "Blasting rocks indiscriminately for road widening",
+          "2": "Constructing retaining walls and planting deep-rooted trees (afforestation) on slopes",
+          "3": "Building multi-storey concrete hotels on steep, unstable cliffs",
+          "4": "Blocking natural rainwater drainage channels on hills"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because retaining walls physically support slopes and tree roots stabilize the soil while improving water absorption. Options 1, 3, and 4 destabilize slopes and increase landslide hazards."
+      },
+      {
+        "Num": 16,
+        "Question_text": "What should you do if a person's clothes catch fire?",
+        "Question_image": "",
+        "Options": {
+          "1": "Tell the person to run outdoors as fast as possible.",
+          "2": "Wrap the person tightly in a thick blanket or rug and make them roll on the ground to cut off air supply.",
+          "3": "Throw kerosene on the clothes to cool them down.",
+          "4": "Fan the flames with a cardboard sheet."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because rolling on the ground and covering with a thick blanket smothers the fire by cutting off oxygen. Options 1 and 4 supply more oxygen and fan the flames, while Option 3 is extremely flammable."
+      },
+      {
+        "Num": 17,
+        "Question_text": "What does the acronym NDRF stand for in India's disaster management framework?",
+        "Question_image": "",
+        "Options": {
+          "1": "National Drought Relief Federation",
+          "2": "National Disaster Response Force",
+          "3": "National Development and Research Forum",
+          "4": "Natural Disease Recovery Foundation"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the National Disaster Response Force (NDRF) is the specialized force established under the Disaster Management Act, 2005 for rapid rescue and relief during natural and man-made disasters. Options 1, 3, and 4 are incorrect expansions."
+      },
+      {
+        "Num": 18,
+        "Question_text": "Which national authority in India is headed by the Prime Minister to lay down policies, plans, and guidelines for disaster management?",
+        "Question_image": "",
+        "Options": {
+          "1": "National Disaster Management Authority (NDMA)",
+          "2": "Central Board of Secondary Education (CBSE)",
+          "3": "Reserve Bank of India (RBI)",
+          "4": "Food Safety and Standards Authority of India (FSSAI)"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the National Disaster Management Authority (NDMA) is the apex body for disaster management in India, chaired by the Prime Minister. Options 2, 3, and 4 govern education, banking, and food safety."
+      },
+      {
+        "Num": 19,
+        "Question_text": "If you are trapped under debris after an earthquake or landslide, which action helps rescue teams locate you while conserving your energy?",
+        "Question_image": "",
+        "Options": {
+          "1": "Shouting continuously at the top of your lungs until you lose your voice",
+          "2": "Tapping regularly on a pipe or wall and blowing a whistle if available",
+          "3": "Lighting a lighter repeatedly to create smoke",
+          "4": "Kicking support pillars violently"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because tapping on pipes/walls or using a whistle makes distinct sounds that rescue teams and sniffer dogs can detect without exhausting your oxygen and energy (or inhaling dust from shouting). Options 1, 3, and 4 are hazardous."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Why is it important to keep a 'Disaster Emergency Kit' ready at home in disaster-prone areas?",
+        "Question_image": "",
+        "Options": {
+          "1": "To decorate the living room during festivals",
+          "2": "To ensure immediate access to essentials like a torch, extra batteries, first-aid box, drinking water, dry food, and important documents during an evacuation",
+          "3": "To replace regular grocery shopping every week",
+          "4": "To prevent earthquakes from happening in the neighborhood"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because basic utilities (electricity, clean water, shops, and medical stores) are often disrupted after disasters, so a grab-and-go emergency kit supports survival for the first 48–72 hours. Options 1, 3, and 4 are false."
+      }
+  
+    ]
+  }
+  

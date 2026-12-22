@@ -1,0 +1,270 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Current Electricity and Magnetism",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "What is the SI unit of electric current?",
+        "Question_image": "",
+        "Options": {
+          "1": "Volt (V)",
+          "2": "Ampere (A)",
+          "3": "Coulomb (C)",
+          "4": "Ohm (Ω)"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Ampere (A) is the SI unit of electric current (1 A = 1 C / 1 s). Option 1 (Volt) is the unit of potential difference, Option 3 (Coulomb) is the unit of electric charge, and Option 4 (Ohm) is the unit of electrical resistance."
+      },
+      {
+        "Num": 2,
+        "Question_text": "What is the charge on a single electron?",
+        "Question_image": "",
+        "Options": {
+          "1": "+1.6 × 10⁻¹⁹ C",
+          "2": "-1.6 × 10⁻¹⁹ C",
+          "3": "1.6 × 10¹⁹ C",
+          "4": "0 C"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because an electron carries a negative elementary charge of -1.6 × 10⁻¹⁹ Coulomb. Option 1 represents the positive charge of a proton, Option 3 has a positive exponent, and Option 4 represents a neutral neutron."
+      },
+      {
+        "Num": 3,
+        "Question_text": "How does electric current flow through a metallic conducting wire when connected to a cell?",
+        "Question_image": "",
+        "Options": {
+          "1": "Positively charged protons move from the positive terminal to the negative terminal.",
+          "2": "Negatively charged free electrons flow from the negative terminal (lower potential) to the positive terminal (higher potential).",
+          "3": "Neutrons flow back and forth between the two terminals.",
+          "4": "Electrons flow from the positive terminal to the negative terminal."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because negatively charged free electrons move from lower electric potential (negative terminal) to higher electric potential (positive terminal), whereas conventional current is shown in the opposite direction. Options 1 and 3 are false because protons and neutrons remain fixed inside the atomic nuclei, and Option 4 describes conventional current direction rather than electron flow."
+      },
+      {
+        "Num": 4,
+        "Question_text": "What is the potential difference between the positive and negative terminals of a standard dry cell?",
+        "Question_image": "",
+        "Options": {
+          "1": "1.5 V",
+          "2": "2.0 V",
+          "3": "12 V",
+          "4": "220 V"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because a standard dry cell produces a potential difference of 1.5 Volts. Option 2 (2.0 V) is the potential difference of a single lead-acid cell, Option 3 (12 V) is typical of a car battery made of multiple cells, and Option 4 (220 V) is household AC supply."
+      },
+      {
+        "Num": 5,
+        "Question_text": "In a dry cell, which material acts as the negative terminal?",
+        "Question_image": "",
+        "Options": {
+          "1": "Graphite rod",
+          "2": "Zinc (Zn) outer casing",
+          "3": "Manganese dioxide (MnO₂) paste",
+          "4": "Brass cap"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the outer cylindrical zinc layer acts as the negative terminal of a dry cell. Option 1 (Graphite rod) with Option 4 (Brass cap) forms the positive terminal, and Option 3 (MnO₂) acts as a depolarizer."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Why does a dry cell have a limited shelf life even when it is not connected to any circuit?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because the wet paste inside dries up quickly, stopping the chemical reaction.",
+          "2": "Because the graphite rod evaporates into the air.",
+          "3": "Because the brass cap loses its magnetic field.",
+          "4": "Because sunlight recharges it until it overflows."
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the moist electrolyte paste inside a dry cell gradually dries over time, halting the internal chemical reactions needed to generate electricity. Options 2, 3, and 4 are scientifically incorrect."
+      },
+      {
+        "Num": 7,
+        "Question_text": "Which electrolyte is used inside a lead-acid cell?",
+        "Question_image": "",
+        "Options": {
+          "1": "Ammonium chloride (NH₄Cl)",
+          "2": "Dilute sulphuric acid (H₂SO₄)",
+          "3": "Potassium hydroxide (KOH)",
+          "4": "Sodium chloride (NaCl)"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because a lead-acid cell contains a lead (Pb) electrode and a lead dioxide (PbO₂) electrode immersed in dilute sulphuric acid. Option 1 is used in dry cells, Option 3 is used in Ni-Cd cells, and Option 4 is common salt."
+      },
+      {
+        "Num": 8,
+        "Question_text": "What is the primary advantage of a lead-acid cell and a Nickel-Cadmium (Ni-Cd) cell over a dry cell?",
+        "Question_image": "",
+        "Options": {
+          "1": "They are completely weightless.",
+          "2": "They are rechargeable (secondary cells) and can be reused multiple times.",
+          "3": "They do not contain any chemicals.",
+          "4": "They generate electricity without any electrodes."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because lead-acid and Ni-Cd cells undergo reversible chemical reactions, allowing them to be recharged using an external electrical source, unlike single-use dry cells. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 9,
+        "Question_text": "What is the potential difference delivered by a standard Nickel-Cadmium (Ni-Cd) cell?",
+        "Question_image": "",
+        "Options": {
+          "1": "1.2 V",
+          "2": "1.5 V",
+          "3": "2.0 V",
+          "4": "5.0 V"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because a Nickel-Cadmium cell delivers a potential difference of 1.2 Volts. Option 2 (1.5 V) is for a dry cell, Option 3 (2.0 V) is for a lead-acid cell, and Option 4 is incorrect."
+      },
+      {
+        "Num": 10,
+        "Question_text": "If four dry cells of 1.5 V each are connected in series to form a battery, what is the total potential difference of the battery?",
+        "Question_image": "",
+        "Options": {
+          "1": "1.5 V",
+          "2": "3.0 V",
+          "3": "6.0 V",
+          "4": "0.375 V"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because when cells are connected in series, their voltages add up (1.5 V × 4 = 6.0 V). Option 1 gives the voltage of a single cell, Option 2 adds only two cells, and Option 4 divides voltage by the number of cells."
+      },
+      {
+        "Num": 11,
+        "Question_text": "Which scientist discovered in 1820 that an electric current flowing through a wire produces a magnetic field around it?",
+        "Question_image": "",
+        "Options": {
+          "1": "Michael Faraday",
+          "2": "Hans Christian Oersted",
+          "3": "Isaac Newton",
+          "4": "Georg Simon Ohm"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Danish scientist Hans Christian Oersted observed that a magnetic needle deflects when placed near a current-carrying wire. Option 1 discovered electromagnetic induction, Option 3 formulated laws of motion and gravitation, and Option 4 formulated Ohm's law."
+      },
+      {
+        "Num": 12,
+        "Question_text": "What happens to the deflection of a magnetic needle placed near a straight current-carrying wire when the electric current in the circuit is increased?",
+        "Question_image": "",
+        "Options": {
+          "1": "The deflection decreases.",
+          "2": "The deflection increases.",
+          "3": "The needle stops moving completely.",
+          "4": "The needle spins continuously in full circles."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because increasing the current strengthens the magnetic field around the wire, causing a larger deflection in the magnetic needle. Options 1, 3, and 4 contradict Oersted's experimental observations."
+      },
+      {
+        "Num": 13,
+        "Question_text": "What happens to the direction of deflection of a magnetic compass needle when the direction of electric current flowing through the nearby wire is reversed?",
+        "Question_image": "",
+        "Options": {
+          "1": "The needle deflects in the exact same direction.",
+          "2": "The needle deflects in the opposite direction.",
+          "3": "The needle points straight upward.",
+          "4": "There is zero deflection in the needle."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because reversing the current direction reverses the polarity of the magnetic field around the conductor, turning the needle in the opposite direction. Options 1, 3, and 4 are incorrect."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Which material is best suited as the core inside a copper wire coil to make a strong temporary electromagnet?",
+        "Question_image": "",
+        "Options": {
+          "1": "Plastic rod",
+          "2": "Soft iron nail or screw",
+          "3": "Wooden pencil",
+          "4": "Glass rod"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because soft iron is a ferromagnetic material that becomes strongly magnetized when current flows through the coil and loses its magnetism immediately when the current is switched off. Options 1, 3, and 4 are non-magnetic materials."
+      },
+      {
+        "Num": 15,
+        "Question_text": "How does an electromagnet lose its magnetism?",
+        "Question_image": "",
+        "Options": {
+          "1": "By increasing the number of turns in the copper coil",
+          "2": "By switching off the electric current flowing through the coil",
+          "3": "By adding more cells in series",
+          "4": "By dipping it in cold water"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because an electromagnet is a temporary magnet whose magnetic field depends entirely on the flow of electric current; stopping the current removes its magnetism. Options 1 and 3 actually increase its magnetic strength, while Option 4 has no effect."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Which of the following is a practical application of electromagnets?",
+        "Question_image": "",
+        "Options": {
+          "1": "Separating plastic from wood",
+          "2": "Lifting heavy iron scrap in cranes and operating electric bells",
+          "3": "Measuring liquid pressure at sea level",
+          "4": "Heating water in a solar geyser"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because electromagnets are used in heavy cranes to lift and release magnetic scrap metal and inside electric bells to pull the striker. Options 1, 3, and 4 do not use electromagnets."
+      },
+      {
+        "Num": 17,
+        "Question_text": "In an electric bell, what happens immediately after the iron strip (armature) is attracted toward the electromagnet and the striker hits the gong?",
+        "Question_image": "",
+        "Options": {
+          "1": "The iron strip remains permanently stuck to the gong.",
+          "2": "Contact between the contact screw and the iron strip breaks, stopping the current flow.",
+          "3": "The battery explodes due to high current.",
+          "4": "The electromagnet turns into a permanent magnet."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because as the iron strip moves toward the electromagnet, it pulls away from the contact screw, breaking the circuit and cutting off the current. Option 1 is false because the current stops, Option 3 is false, and Option 4 is false because the core loses magnetism once current stops."
+      },
+      {
+        "Num": 18,
+        "Question_text": "Why does the striker in an electric bell repeatedly hit the gong as long as the switch is kept pressed?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because the circuit repeatedly makes and breaks contact, alternately magnetizing and demagnetizing the electromagnet.",
+          "2": "Because air pressure pushes the striker back and forth.",
+          "3": "Because the gong is made of a strong permanent magnet.",
+          "4": "Because the copper coil melts and reforms every second."
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the repeated cycle of circuit completion (magnetizing the core to pull the striker) and circuit break at the contact screw (demagnetizing the core so the spring pulls the strip back) produces continuous ringing. Options 2, 3, and 4 are scientifically inaccurate."
+      },
+      {
+        "Num": 19,
+        "Question_text": "Which of the following ways will INCREASE the magnetic strength of an electromagnet?",
+        "Question_image": "",
+        "Options": {
+          "1": "Decreasing the number of turns of insulated copper wire",
+          "2": "Increasing the number of turns of wire in the coil and increasing the electric current",
+          "3": "Replacing the iron core with a wooden stick",
+          "4": "Using a thinner, broken wire with zero current"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the magnetic field strength of a solenoid/electromagnet increases directly with the number of wire turns and the magnitude of current flowing through it. Options 1, 3, and 4 reduce or eliminate the magnetic field."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Why is insulated copper wire used instead of bare (uninsulated) copper wire when winding a coil around an iron nail to make an electromagnet?",
+        "Question_image": "",
+        "Options": {
+          "1": "To prevent short-circuiting between adjacent turns of the wire and the iron nail",
+          "2": "Because bare copper cannot conduct electricity",
+          "3": "To make the nail heavier",
+          "4": "Because insulation generates extra voltage"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because insulation forces the current to travel through every loop of the coil rather than taking a shortcut across touching wires or through the conductive iron nail. Options 2, 3, and 4 are scientifically false."
+      }
+    ]
+  }
+  

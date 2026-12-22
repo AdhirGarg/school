@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Inside the Atom",
+    "Batch": "1 of 2",
+    "NumQuestions":20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Who proposed the atomic theory in 1803 stating that matter is made of indivisible particles called atoms?",
+        "Question_image": "",
+        "Options": {
+          "1": "J. J. Thomson",
+          "2": "John Dalton",
+          "3": "Ernest Rutherford",
+          "4": "Niels Bohr"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because British scientist John Dalton put forth his atomic theory in 1803 describing atoms as hard, solid, indivisible spheres. Option 1 discovered the electron and proposed the plum pudding model, Option 3 discovered the nucleus, and Option 4 proposed stable electron orbits."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Which atomic model compared an atom to a watermelon or plum pudding, with negatively charged electrons embedded in a positively charged sphere?",
+        "Question_image": "",
+        "Options": {
+          "1": "Bohr's stable orbit model",
+          "2": "Thomson's plum pudding model",
+          "3": "Rutherford's nuclear model",
+          "4": "Dalton's solid sphere model"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because J. J. Thomson proposed that positive charge is distributed throughout the atom and negatively charged electrons are embedded in it like seeds in a watermelon. Option 1 introduced fixed energy shells, Option 3 placed positive charge in a tiny central nucleus, and Option 4 had no subatomic particles."
+      },
+      {
+        "Num": 3,
+        "Question_text": "In Rutherford's alpha-particle scattering experiment, why did most of the alpha particles pass straight through the thin gold foil without any deflection?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because gold atoms are completely solid with no gaps",
+          "2": "Because most of the space inside an atom is empty",
+          "3": "Because alpha particles are negatively charged",
+          "4": "Because electrons repel alpha particles straight forward"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the vast majority of an atom's volume is empty space, allowing almost all alpha particles to pass straight through undeflected. Option 1 is the exact opposite of the conclusion, Option 3 is false since alpha particles are positively charged, and Option 4 is incorrect."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which fundamental observation in Rutherford's scattering experiment proved the existence of a tiny, dense, positively charged nucleus at the center of an atom?",
+        "Question_image": "",
+        "Options": {
+          "1": "All alpha particles stopped inside the gold foil.",
+          "2": "A very small fraction of alpha particles were deflected by large angles or bounced straight back.",
+          "3": "The gold foil melted instantly upon impact.",
+          "4": "Electrons were knocked out of the nucleus."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because positively charged alpha particles only bounce back when they encounter a concentrated, heavy, positively charged core (the nucleus). Options 1, 3, and 4 did not occur in the experiment."
+      },
+      {
+        "Num": 5,
+        "Question_text": "How did Niels Bohr overcome the limitation of Rutherford's nuclear atomic model?",
+        "Question_image": "",
+        "Options": {
+          "1": "By stating that electrons remain completely stationary inside the nucleus",
+          "2": "By proposing that electrons revolve around the nucleus in fixed, discrete energy orbits (shells) without radiating energy",
+          "3": "By proving that atoms do not contain protons",
+          "4": "By showing that neutrons orbit outside the electrons"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Bohr postulated stable circular orbits (K, L, M, N) where electrons do not lose energy while revolving, preventing them from spiraling into the nucleus. Options 1, 3, and 4 are scientifically false."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Which two subatomic particles are collectively called 'nucleons' because they reside inside the atomic nucleus?",
+        "Question_image": "",
+        "Options": {
+          "1": "Electrons and protons",
+          "2": "Protons and neutrons",
+          "3": "Electrons and neutrons",
+          "4": "Electrons and alpha particles"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because protons (positively charged) and neutrons (electrically neutral) make up the central nucleus and are called nucleons. Options 1, 3, and 4 include electrons or alpha particles, which are not part of the atomic nucleus."
+      },
+      {
+        "Num": 7,
+        "Question_text": "Which subatomic particle carries no electrical charge and has a mass nearly equal to that of a proton (approx. 1 u)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Proton",
+          "2": "Neutron",
+          "3": "Electron",
+          "4": "Positron"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because a neutron (discovered by James Chadwick) is electrically neutral (0 charge) with a mass of about 1 Dalton (u). Option 1 has a +1 charge, Option 3 has a -1 charge and negligible mass, and Option 4 is a positively charged anti-electron."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Why is an atom electrically neutral as a whole?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because it contains no charged particles at all",
+          "2": "Because the number of positively charged protons in the nucleus equals the number of negatively charged extranuclear electrons",
+          "3": "Because neutrons cancel out the charge of electrons",
+          "4": "Because protons and electrons have the exact same mass"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the total positive charge of protons (+Z) balances the total negative charge of electrons (-Z), giving a net charge of zero. Option 1 is false, Option 3 is false since neutrons are neutral, and Option 4 is false because protons are ~1836 times heavier than electrons."
+      },
+      {
+        "Num": 9,
+        "Question_text": "What does the Atomic Number (Z) of an element represent?",
+        "Question_image": "",
+        "Options": {
+          "1": "The total number of protons and neutrons in the nucleus",
+          "2": "The number of protons in the nucleus (or electrons in a neutral atom)",
+          "3": "The number of neutrons minus the number of protons",
+          "4": "The number of valence shells in the atom"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because atomic number (Z) is defined as the number of protons present in the nucleus of an atom. Option 1 defines the Atomic Mass Number (A), while Options 3 and 4 are incorrect definitions."
+      },
+      {
+        "Num": 10,
+        "Question_text": "An atom of Sodium (Na) has an atomic number (Z) of 11 and an atomic mass number (A) of 23. How many neutrons are present in its nucleus?",
+        "Question_image": "",
+        "Options": {
+          "1": "11",
+          "2": "12",
+          "3": "23",
+          "4": "34"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Number of Neutrons (N) = Atomic Mass Number (A) - Atomic Number (Z) = 23 - 11 = 12. Option 1 gives the number of protons/electrons, Option 3 gives the mass number, and Option 4 adds A and Z."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "According to the Bohr-Bury formula 2n², what is the maximum number of electrons that can be accommodated in the M-shell (n = 3)?",
+        "Question_image": "",
+        "Options": {
+          "1": "2",
+          "2": "8",
+          "3": "18",
+          "4": "32"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because for the M-shell, n = 3, so 2n² = 2 × (3)² = 2 × 9 = 18 electrons. Option 1 is the capacity of the K-shell (n = 1), Option 2 is the L-shell (n = 2), and Option 4 is the N-shell (n = 4)."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Regardless of the 2n² formula, what is the maximum number of electrons that can exist in the outermost orbit (valence shell) of an atom?",
+        "Question_image": "",
+        "Options": {
+          "1": "2",
+          "2": "8",
+          "3": "18",
+          "4": "32"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because according to the octet rule, the outermost shell of an atom can accommodate a maximum of 8 electrons (except the K-shell, which holds a maximum of 2). Options 1, 3, and 4 do not represent the general outermost shell limit."
+      },
+      {
+        "Num": 13,
+        "Question_text": "What is the electronic configuration of Chlorine (atomic number Z = 17)?",
+        "Question_image": "",
+        "Options": {
+          "1": "2, 8, 7",
+          "2": "2, 7, 8",
+          "3": "2, 8, 8",
+          "4": "2, 8, 1"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because Chlorine has 17 electrons distributed sequentially as 2 in the K-shell, 8 in the L-shell, and 7 in the M-shell (2 + 8 + 7 = 17). Option 2 violates shell filling order, Option 3 represents Argon (Z = 18) or Cl⁻ ion, and Option 4 represents Sodium (Z = 11)."
+      },
+      {
+        "Num": 14,
+        "Question_text": "An atom of Magnesium (Z = 12) has the electronic configuration (2, 8, 2). What is its valency?",
+        "Question_image": "",
+        "Options": {
+          "1": "2",
+          "2": "6",
+          "3": "8",
+          "4": "12"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because Magnesium has 2 valence electrons in its outermost shell and easily loses those 2 electrons to achieve a stable octet, giving it a valency of 2. Options 2, 3, and 4 are incorrect."
+      },
+      {
+        "Num": 15,
+        "Question_text": "An atom of Oxygen (Z = 8) has the electronic configuration (2, 6). How is its valency determined?",
+        "Question_image": "",
+        "Options": {
+          "1": "Its valency is 6 because it has 6 valence electrons.",
+          "2": "Its valency is 2 because it needs to gain 2 electrons (8 - 6 = 2) to complete its octet.",
+          "3": "Its valency is 8 because its L-shell can hold 8 electrons.",
+          "4": "Its valency is 0 because it is a gas."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because when an atom has more than 4 valence electrons, its valency equals (8 minus the number of valence electrons), which is 8 - 6 = 2 for Oxygen. Option 1 confuses valence electrons with valency, and Options 3 and 4 are false."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Why do noble gases like Neon (2, 8) and Argon (2, 8, 8) have zero valency and show virtually no chemical reactivity?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because they have no protons in their nuclei",
+          "2": "Because their outermost electron shells are completely filled (duplet or octet state)",
+          "3": "Because they have more neutrons than electrons",
+          "4": "Because they exist only in liquid form"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because atoms with completely filled valence shells (2 electrons in K-shell for Helium, or 8 electrons in the outermost shell for Neon/Argon) are energetically stable and do not give, take, or share electrons. Options 1, 3, and 4 are scientifically false."
+      },
+      {
+        "Num": 17,
+        "Question_text": "What are isotopes?",
+        "Question_image": "",
+        "Options": {
+          "1": "Atoms of different elements having the same atomic mass number but different atomic numbers",
+          "2": "Atoms of the same element having the same atomic number (Z) but different atomic mass numbers (A)",
+          "3": "Atoms having the same number of neutrons but different numbers of protons",
+          "4": "Atoms that have lost all their electrons"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because isotopes belong to the same element (same proton count Z) but differ in neutron count, giving them different atomic mass numbers (A), such as ¹²C and ¹⁴C. Option 1 defines isobars, Option 3 defines isotones, and Option 4 describes bare nuclei."
+      },
+      {
+        "Num": 18,
+        "Question_text": "Which radioactive isotope is used in the medical treatment of goitre (thyroid disorder)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cobalt-60",
+          "2": "Iodine-131",
+          "3": "Carbon-14",
+          "4": "Uranium-235"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Iodine-131 is specifically used to diagnose and treat goitre and thyroid diseases. Option 1 (Cobalt-60) is used in cancer radiotherapy, Option 3 (Carbon-14) is used for radiocarbon dating, and Option 4 (Uranium-235) is used as fuel in nuclear reactors."
+      },
+      {
+        "Num": 19,
+        "Question_text": "Which radioactive isotope is used for determining the age of archaeological fossils and ancient organic remains?",
+        "Question_image": "",
+        "Options": {
+          "1": "Uranium-235",
+          "2": "Carbon-14",
+          "3": "Iodine-131",
+          "4": "Cobalt-60"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Carbon-14 decays at a known rate and is used in carbon dating of ancient wood, bones, and fossils. Options 1, 3, and 4 are used for power generation and medical treatments."
+      },
+      {
+        "Num": 20,
+        "Question_text": "In a nuclear reactor, what is the role of a 'moderator' such as graphite or heavy water (D₂O)?",
+        "Question_image": "",
+        "Options": {
+          "1": "To absorb all neutrons and completely stop the nuclear chain reaction",
+          "2": "To reduce the speed of fast-moving neutrons released during nuclear fission",
+          "3": "To increase the temperature of the fuel rods above melting point",
+          "4": "To convert Uranium-235 directly into lead"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because moderators like graphite or heavy water slow down fast neutrons so they can effectively sustain controlled fission of Uranium-235. Option 1 describes control rods (boron/cadmium), while Options 3 and 4 are incorrect."
+      }
+  
+    ]
+  }
+  

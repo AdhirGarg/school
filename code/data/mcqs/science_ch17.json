@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Man made Materials",
+    "Batch": "1 of 2",
+    "NumQuestions": 10,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "What property of organic polymers like plastic allows them to be easily moulded into any desired shape when heated or pressed?",
+        "Question_image": "",
+        "Options": {
+          "1": "Elasticity",
+          "2": "Brittleness",
+          "3": "Plasticity",
+          "4": "Sonority"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because plasticity is the property by which a material can be permanently shaped or moulded without breaking. Option 1 returns to original shape after stretching, Option 2 breaks easily, and Option 4 produces a ringing sound."
+      },
+      {
+        "Num": 2,
+        "Question_text": "How do thermoplastics differ from thermosetting plastics when heated?",
+        "Question_image": "",
+        "Options": {
+          "1": "Thermoplastics soften on heating and can be remoulded repeatedly into new shapes, whereas thermosetting plastics cannot be reshaped once moulded.",
+          "2": "Thermoplastics melt only at 2000°C, whereas thermosetting plastics melt in sunlight.",
+          "3": "Thermoplastics conduct electricity, whereas thermosetting plastics conduct heat.",
+          "4": "Thermoplastics are natural wood fibres, whereas thermosetting plastics are pure metals."
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because thermoplastics (like PVC and polythene) soften on heating and harden on cooling repeatedly, while thermosetting plastics (like Bakelite and melamine) keep a fixed rigid shape permanently. Options 2, 3, and 4 are false."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Which of the following is a thermoplastic used to manufacture raincoats, water pipes, handbags, and insulation for electric cables?",
+        "Question_image": "",
+        "Options": {
+          "1": "Bakelite",
+          "2": "Melamine",
+          "3": "Polyurethane",
+          "4": "Polyvinyl chloride (PVC)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because PVC is a versatile thermoplastic used for pipes, raincoats, footwear, and wire coatings. Options 1, 2, and 3 are thermosetting plastics."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Why is the thermosetting plastic 'Bakelite' used to make electric switches and handles of pressure cookers?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because it melts easily into liquid when warmed",
+          "2": "Because it is a poor conductor of heat and electricity and does not soften on heating",
+          "3": "Because it dissolves quickly in boiling water",
+          "4": "Because it is transparent like optical glass"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because Bakelite is an electrical and thermal insulator that stays hard and rigid even when exposed to heat. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 5,
+        "Question_text": "Which thermosetting plastic is widely used to make unbreakable crockery such as cups, saucers, plates, and trays?",
+        "Question_image": "",
+        "Options": {
+          "1": "Melamine",
+          "2": "Polyethylene",
+          "3": "Polystyrene",
+          "4": "Polypropylene"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because Melamine is a durable, heat-resistant thermosetting plastic used for dinnerware and insulating coverings. Options 2, 3, and 4 are thermoplastics."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Which material is used to coat motor cars to protect their outer paint from scratches, heat, and weather damage?",
+        "Question_image": "",
+        "Options": {
+          "1": "Thermocol",
+          "2": "Alkali silicate glass",
+          "3": "Teflon",
+          "4": "Polythene"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because Teflon (polytetrafluoroethylene) is a tough, non-stick, heat- and weather-resistant polymer used to coat motor vehicles and non-stick cookware. Options 1, 2, and 4 are unsuitable for car coatings."
+      },
+      {
+        "Num": 7,
+        "Question_text": "From which complex thermoplastic material is 'Thermocol' produced, and at what temperature does it melt into a liquid?",
+        "Question_image": "",
+        "Options": {
+          "1": "Polyvinyl chloride; melts at 50°C",
+          "2": "Bakelite; melts at 500°C",
+          "3": "Melamine; melts at 0°C",
+          "4": "Polystyrene; turns into liquid when heated above 100°C"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because thermocol is made from expanded polystyrene and melts at over 100°C. Options 1, 2, and 3 list wrong materials and melting points."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Why is serving hot food or reheating food on thermocol plates harmful to human health?",
+        "Question_image": "",
+        "Options": {
+          "1": "Thermocol turns into sharp iron needles when heated.",
+          "2": "Styrene (a carcinogenic substance) present in thermocol can dissolve into hot food and enter the body.",
+          "3": "Thermocol absorbs all water and freezes the food.",
+          "4": "Thermocol releases pure oxygen that burns the stomach."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because styrene in thermocol can leach into hot food or drinks, posing serious health risks including cancer. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 9,
+        "Question_text": "Which of the following is a degradable material that breaks down naturally over time through microbial action?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cotton cloth and vegetable peels",
+          "2": "PVC water pipes",
+          "3": "Thermocol packaging boxes",
+          "4": "Polythene carry bags"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because natural organic materials like cotton, jute, paper, and food waste decompose naturally. Options 2, 3, and 4 are non-degradable synthetic plastics that persist for hundreds of years."
+      },
+      {
+        "Num": 10,
+        "Question_text": "What are the '4R' principles recommended for responsible plastic waste management?",
+        "Question_image": "",
+        "Options": {
+          "1": "Read, Recall, Repeat, Rewrite",
+          "2": "Run, Rest, Relax, Recover",
+          "3": "Reduce, Reuse, Recycle, Recover",
+          "4": "Remove, Replace, Repaint, Repair"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because reducing plastic usage, reusing items, recycling plastic waste, and recovering energy/resources form the 4R strategy to cut plastic pollution. Options 1, 2, and 4 are unrelated phrases."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "What is the main raw material (silica) used along with soda and limestone to manufacture glass?",
+        "Question_image": "",
+        "Options": {
+          "1": "Coal powder",
+          "2": "Sawdust",
+          "3": "Pure clay",
+          "4": "Sand (SiO₂)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because glass is a non-crystalline, hard solid made by heating a mixture of sand (silica), soda, and limestone in a furnace. Options 1, 2, and 3 are not the primary ingredients of glass."
+      },
+      {
+        "Num": 12,
+        "Question_text": "At approximately what temperature is the mixture of sand, soda, limestone, and magnesium oxide heated in a furnace to form liquid glass?",
+        "Question_image": "",
+        "Options": {
+          "1": "1500°C",
+          "2": "100°C",
+          "3": "350°C",
+          "4": "5000°C"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because silica melts at around 1700°C, and adding soda and limestone lowers the melting point of the mixture to about 1500°C (or 850°C depending on proportions, reaching 1500°C in industrial glass furnaces). Options 2, 3, and 4 are wrong temperatures."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Why is glass scientifically described as a 'supercooled liquid' rather than a true crystalline solid?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because it freezes below -100°C",
+          "2": "Because it turns into water vapor in sunlight",
+          "3": "Because it has a non-crystalline (amorphous) structure where molecules lack regular arrangement and flow extremely slowly over decades",
+          "4": "Because it dissolves easily in cold water"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because rapidly cooling molten glass prevents crystals from forming, leaving an amorphous solid whose molecules still retain slow liquid-like mobility. Options 1, 2, and 4 are false."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Which type of glass is produced by melting a mixture of sand, soda, boric acid, and aluminium oxide, and is used to store medicines and laboratory chemicals?",
+        "Question_image": "",
+        "Options": {
+          "1": "Lead glass",
+          "2": "Borosilicate glass",
+          "3": "Alkali silicate glass",
+          "4": "Silica glass"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because borosilicate glass shows almost no chemical reaction with medicines or lab reagents and withstands sudden heating without cracking. Option 1 is used for bulbs/tubes, Option 3 is water-soluble, and Option 4 uses only silica."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Which type of glass is known as 'water glass' because it dissolves in water?",
+        "Question_image": "",
+        "Options": {
+          "1": "Optical glass",
+          "2": "Borosilicate glass",
+          "3": "Lead glass",
+          "4": "Alkali silicate glass"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because alkali silicate glass (made by heating sand and soda) is soluble in water and is therefore called water glass. Options 1, 2, and 3 are insoluble in water."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Which type of glass is manufactured by melting sand, soda, limestone, barium oxide, and boron, and is used to make spectacles, lenses, and microscopes?",
+        "Question_image": "",
+        "Options": {
+          "1": "Optical glass",
+          "2": "Alkali silicate glass",
+          "3": "Fibre glass",
+          "4": "Coloured soda-lime glass"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because pure optical glass is free from air bubbles and distortions, making it ideal for eyeglasses, camera lenses, and microscopes. Options 2, 3, and 4 are unsuitable for precision lenses."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Which metal oxide is added to molten glass to give it a bright bluish-green colour?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cobalt oxide",
+          "2": "Copper oxide",
+          "3": "Ferrous oxide",
+          "4": "Manganese dioxide"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because ferrous oxide imparts a bluish-green tint to soda-lime glass. Option 1 gives deep blue, Option 2 gives red/green depending on oxidation state, and Option 4 gives purple/violet."
+      },
+      {
+        "Num": 18,
+        "Question_text": "Which type of glass is used in the manufacture of electric light bulbs and fluorescent tubes?",
+        "Question_image": "",
+        "Options": {
+          "1": "Alkali silicate glass",
+          "2": "Lead glass",
+          "3": "Water glass",
+          "4": "Silica glass"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because lead glass (produced by melting sand, soda, limestone, and lead oxide) is clear, lustrous, and used for electric bulbs and tubes. Options 1, 3, and 4 are not used for standard bulbs."
+      },
+      {
+        "Num": 19,
+        "Question_text": "What happens to the temperature of a glass furnace if old broken pieces of waste glass (cullet) are mixed with fresh raw materials during glass manufacturing?",
+        "Question_image": "",
+        "Options": {
+          "1": "The furnace explodes immediately.",
+          "2": "The glass turns into solid iron.",
+          "3": "The glass loses all transparency forever.",
+          "4": "The mixture melts at a much lower temperature (around 850°C instead of 1500°C), saving large amounts of fuel and energy."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because recycling broken glass lowers the required melting temperature in the furnace, conserving energy and reducing raw material waste. Options 1, 2, and 3 are false."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Why do burning plastics and PVC release toxic fumes into the atmosphere?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because they emit poisonous gases like carbon monoxide, hydrogen chloride, and dioxins that harm human lungs and pollute the air",
+          "2": "Because burning plastic produces pure oxygen and nitrogen",
+          "3": "Because plastic turns into harmless water vapor when burned",
+          "4": "Because burning plastic cools down the surrounding air"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because synthetic polymers release hazardous, toxic, and carcinogenic gases when burned openly, making recycling and safe disposal essential. Options 2, 3, and 4 are scientifically false."
+      }
+  
+    ]
+  }
+  

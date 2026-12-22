@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Pollution",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "What is the contamination of the natural environment that harms the ecosystem and living organisms called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Conservation",
+          "2": "Pollution",
+          "3": "Afforestation",
+          "4": "Eutrophication"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because pollution is defined as the contamination of the natural environment by harmful substances that adversely affect the ecosystem. Option 1 (Conservation) is the protection of resources, Option 3 (Afforestation) is planting trees, and Option 4 is nutrient enrichment in water bodies."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Which of the following is a natural pollutant that is broken down over time by nature's rule?",
+        "Question_image": "",
+        "Options": {
+          "1": "Plastic waste",
+          "2": "Pollen grains and dry leaves",
+          "3": "Chemical pesticides",
+          "4": "Heavy metals like mercury"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because pollen grains, dry leaves, and animal excreta are natural, degradable pollutants decomposed by microorganisms over time. Options 1, 3, and 4 are man-made, non-degradable pollutants."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Which of the following is a natural reason for air pollution?",
+        "Question_image": "",
+        "Options": {
+          "1": "Vehicular emissions",
+          "2": "Volcanic eruptions and forest fires",
+          "3": "Burning of coal in thermal power plants",
+          "4": "Atomic energy explosions"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because volcanic eruptions, earthquakes, cyclones, and natural forest fires release ash, smoke, and gases into the atmosphere without human intervention. Options 1, 3, and 4 are man-made causes of air pollution."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which toxic gas is released by the incomplete combustion of fuels in vehicles and reduces the oxygen-carrying capacity of blood?",
+        "Question_image": "",
+        "Options": {
+          "1": "Oxygen (O₂)",
+          "2": "Carbon monoxide (CO)",
+          "3": "Nitrogen (N₂)",
+          "4": "Argon (Ar)"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because carbon monoxide (CO) is a poisonous gas produced by incomplete fuel combustion that binds to haemoglobin and lowers the blood's oxygen-carrying capacity. Options 1, 3, and 4 are normal non-toxic atmospheric gases."
+      },
+      {
+        "Num": 5,
+        "Question_text": "Which air pollutants are primarily responsible for causing Acid Rain?",
+        "Question_image": "",
+        "Options": {
+          "1": "Methane and Argon",
+          "2": "Oxides of sulphur (SO₂, SO₃) and oxides of nitrogen (NO₂)",
+          "3": "Oxygen and Hydrogen",
+          "4": "Helium and Neon"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because sulphur dioxide and nitrogen dioxide emitted from burning fossil fuels react with rainwater to form sulphuric and nitric acids, causing acid rain. Options 1, 3, and 4 do not form acid rain."
+      },
+      {
+        "Num": 6,
+        "Question_text": "What happens to historical marble monuments like the Taj Mahal when exposed to acid rain?",
+        "Question_image": "",
+        "Options": {
+          "1": "They become stronger and shinier.",
+          "2": "The acids react with marble, causing corrosion, yellowing, and deterioration.",
+          "3": "They absorb carbon dioxide and turn green.",
+          "4": "They become magnetic."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because sulphuric and nitric acids in acid rain react chemically with calcium carbonate in marble, eroding the surface. Options 1, 3, and 4 are scientifically false."
+      },
+      {
+        "Num": 7,
+        "Question_text": "Which gas is mainly responsible for trapping infrared heat in Earth's atmosphere, leading to the Greenhouse Effect and Global Warming?",
+        "Question_image": "",
+        "Options": {
+          "1": "Nitrogen (N₂)",
+          "2": "Carbon dioxide (CO₂)",
+          "3": "Oxygen (O₂)",
+          "4": "Argon (Ar)"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because carbon dioxide (along with methane, nitrous oxide, and CFCs) traps heat reflected from Earth's surface, raising global temperatures. Options 1, 3, and 4 are not greenhouse gases."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Which pollutants are responsible for the depletion of the stratospheric ozone layer?",
+        "Question_image": "",
+        "Options": {
+          "1": "Chlorofluorocarbons (CFCs) and carbon tetrachloride",
+          "2": "Water vapour and oxygen",
+          "3": "Nitrogen gas and argon",
+          "4": "Pollen grains and dust"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because chlorofluorocarbons (CFCs) used in old refrigerators and air conditioners break down ozone (O₃) molecules in the upper atmosphere, allowing harmful UV rays to reach Earth. Options 2, 3, and 4 do not deplete the ozone layer."
+      },
+      {
+        "Num": 9,
+        "Question_text": "What is 'Smog' commonly observed in heavily polluted cities during winter?",
+        "Question_image": "",
+        "Options": {
+          "1": "Pure water vapour condensed on grass",
+          "2": "A dense mixture of smoke and fog",
+          "3": "Clean mountain air mixed with oxygen",
+          "4": "Rainwater mixed with sea salt"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because smog is formed when smoke and air pollutants combine with fog, reducing visibility and causing respiratory problems. Options 1, 3, and 4 do not describe smog."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Which specific air pollutant causes irritation of the eyes and respiratory tract when inhaled?",
+        "Question_image": "",
+        "Options": {
+          "1": "Sulphur dioxide (SO₂)",
+          "2": "Nitrogen dioxide (NO₂)",
+          "3": "Helium",
+          "4": "Neon"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the textbook states that sulphur dioxide (SO₂) causes irritation of the eyes, respiratory tract, and excess mucus production (while nitrogen dioxide causes irritation of the lungs). Options 3 and 4 are inert noble gases."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "What happens to the level of dissolved oxygen in a river or lake when excessive domestic sewage and chemical fertilizers enter the water body?",
+        "Question_image": "",
+        "Options": {
+          "1": "Dissolved oxygen increases rapidly, helping fish grow faster.",
+          "2": "Excessive algal growth and bacterial decomposition consume dissolved oxygen, causing aquatic animals to suffocate and die.",
+          "3": "Dissolved oxygen remains completely unaffected.",
+          "4": "The water turns into pure distilled water."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because nutrients in sewage and fertilizers trigger overgrowth of algae and decomposing bacteria, which deplete dissolved oxygen and kill aquatic organisms. Options 1, 3, and 4 are scientifically false."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Which of the following diseases is commonly transmitted through polluted, contaminated drinking water?",
+        "Question_image": "",
+        "Options": {
+          "1": "Cholera and Typhoid",
+          "2": "Diabetes and Cancer",
+          "3": "Rickets and Scurvy",
+          "4": "Night blindness"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because waterborne pathogens spread cholera, typhoid, dysentery, and jaundice through contaminated water. Option 2 lists non-infectious disorders, and Options 3 and 4 are vitamin deficiency diseases."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Which heavy metal pollutant released into water bodies is responsible for causing Minamata disease (affecting the nervous system)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Iron",
+          "2": "Mercury",
+          "3": "Calcium",
+          "4": "Sodium"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because mercury contamination in water and fish causes severe neurological damage known as Minamata disease. Options 1, 3, and 4 are essential dietary minerals."
+      },
+      {
+        "Num": 14,
+        "Question_text": "How does excessive use of chemical fertilizers and pesticides affect agricultural soil over time?",
+        "Question_image": "",
+        "Options": {
+          "1": "It permanently increases earthworm populations.",
+          "2": "It alters the natural soil pH, kills beneficial soil microbes, and reduces soil fertility.",
+          "3": "It converts sandy soil into pure gold.",
+          "4": "It eliminates the need for irrigation forever."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because overuse of agrochemicals makes soil overly acidic or alkaline, destroys helpful microorganisms, and degrades long-term fertility. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 15,
+        "Question_text": "Which of the following is a major cause of soil pollution?",
+        "Question_image": "",
+        "Options": {
+          "1": "Composting fallen leaves",
+          "2": "Dumping non-biodegradable plastic waste, industrial sludge, and e-waste onto land",
+          "3": "Crop rotation with leguminous plants",
+          "4": "Using organic vermicompost"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because plastics, heavy-metal industrial waste, and electronic waste do not decompose easily and contaminate soil and groundwater. Options 1, 3, and 4 are eco-friendly farming practices."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Which government body in Maharashtra is responsible for monitoring air and water quality and enforcing pollution control regulations?",
+        "Question_image": "",
+        "Options": {
+          "1": "Maharashtra Pollution Control Board (MPCB)",
+          "2": "Reserve Bank of India (RBI)",
+          "3": "Indian Space Research Organisation (ISRO)",
+          "4": "Election Commission of India (ECI)"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the Maharashtra Pollution Control Board (MPCB), alongside the Central Pollution Control Board (CPCB), implements environmental laws and monitors pollution levels in the state. Options 2, 3, and 4 are unrelated national bodies."
+      },
+      {
+        "Num": 17,
+        "Question_text": "What does the Air Quality Index (AQI) indicate to the public?",
+        "Question_image": "",
+        "Options": {
+          "1": "The exact wind speed in kilometers per hour",
+          "2": "How polluted the air currently is and the associated health effects for citizens",
+          "3": "The amount of rainfall expected in the next month",
+          "4": "The altitude of a city above sea level"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because the Air Quality Index (AQI) communicates daily air pollution levels (from Good to Severe) and warns people about potential health impacts. Options 1, 3, and 4 measure weather or geographic variables."
+      },
+      {
+        "Num": 18,
+        "Question_text": "Which of the following Acts was enacted by the Government of India in 1986 as an umbrella legislation to protect and improve the environment?",
+        "Question_image": "",
+        "Options": {
+          "1": "Environment (Protection) Act, 1986",
+          "2": "Right to Education Act, 2009",
+          "3": "Motor Vehicles Act, 1939",
+          "4": "Companies Act, 2013"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the Environment (Protection) Act, 1986 empowers the central government to regulate industrial emissions, hazardous waste, and environmental quality (alongside the Water Act of 1974 and Air Act of 1981). Options 2, 3, and 4 govern education, transport, and corporate law."
+      },
+      {
+        "Num": 19,
+        "Question_text": "What is the '3R' principle recommended for controlling solid waste and land pollution?",
+        "Question_image": "",
+        "Options": {
+          "1": "Read, Recall, Rewrite",
+          "2": "Reduce, Reuse, Recycle",
+          "3": "Run, Rest, Recover",
+          "4": "Remove, Replace, Repaint"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Reducing waste generation, Reusing items multiple times, and Recycling materials minimize land and water pollution. Options 1, 3, and 4 are unrelated phrases."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Why does spraying pesticides on crops pose a health hazard to humans and birds at the top of the food chain?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because pesticides evaporate into pure oxygen immediately",
+          "2": "Because toxic chemicals enter food grains, fruits, and water, accumulating in higher concentrations across the food chain",
+          "3": "Because pesticides turn soil into solid rock",
+          "4": "Because pesticides increase vitamin content in vegetables"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because chemical pesticides persist in soil and crops and undergo biomagnification, reaching toxic levels in birds and humans who consume those foods. Options 1, 3, and 4 are scientifically false."
+      }
+  
+    ]
+  }
+  

@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Measurement and Effects of Heat",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Which of the following correctly describes the difference between Heat and Temperature at the atomic level?",
+        "Question_image": "",
+        "Options": {
+          "1": "Heat is a measure of average potential energy, while temperature is total kinetic energy.",
+          "2": "Both heat and temperature are measured in Joules.",
+          "3": "Temperature flows from a cold body to a hot body automatically.",
+          "4": "Heat is the sum total of kinetic energies of all atoms in a substance, whereas temperature is a measure of the average kinetic energy of those atoms."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because heat is the total kinetic energy of all constituent atoms/molecules in a substance, while temperature reflects their average kinetic energy. Option 1 reverses the terms, Option 2 is false because temperature is measured in Kelvin/Celsius/Fahrenheit, and Option 3 is false because heat flows from hot to cold."
+      },
+      {
+        "Num": 2,
+        "Question_text": "What is the SI unit of heat?",
+        "Question_image": "",
+        "Options": {
+          "1": "Joule (J)",
+          "2": "Kelvin (K)",
+          "3": "Degree Celsius (°C)",
+          "4": "Degree Fahrenheit (°F)"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because Joule (J) is the SI unit of heat (while Calorie is the CGS unit). Options 2, 3, and 4 are units of temperature."
+      },
+      {
+        "Num": 3,
+        "Question_text": "What is the normal temperature of a healthy human body on the Fahrenheit scale?",
+        "Question_image": "",
+        "Options": {
+          "1": "37°F",
+          "2": "100°F",
+          "3": "98.6°F",
+          "4": "212°F"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because normal human body temperature is 37°C, which equals 98.6°F on the Fahrenheit scale. Option 1 confuses Celsius with Fahrenheit, Option 2 is slightly elevated, and Option 4 is the boiling point of water."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which mathematical formula correctly relates temperature in degrees Celsius (C) and degrees Fahrenheit (F)?",
+        "Question_image": "",
+        "Options": {
+          "1": "(F + 32) / 5 = C / 9",
+          "2": "(F - 32) / 9 = C / 5",
+          "3": "F - 32 = C × 5",
+          "4": "C = F + 273.15"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because (F - 32) / 9 = C / 5 is the exact conversion relation between the Celsius and Fahrenheit scales. Options 1 and 3 are incorrect algebraic formulas, and Option 4 confuses Fahrenheit with Kelvin."
+      },
+      {
+        "Num": 5,
+        "Question_text": "At what temperature does the reading on the Fahrenheit scale equal twice the reading on the Celsius scale?",
+        "Question_image": "",
+        "Options": {
+          "1": "40°F (at 20°C)",
+          "2": "100°F (at 50°C)",
+          "3": "212°F (at 106°C)",
+          "4": "320°F (at 160°C)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because substituting F = 2C into (F - 32)/9 = C/5 gives (2C - 32)/9 = C/5 → 10C - 160 = 9C → C = 160°C, so F = 320°F. Options 1, 2, and 3 do not satisfy the conversion formula."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Why does a clinical thermometer have a narrow constriction (kink) in the capillary tube just above the mercury bulb?",
+        "Question_image": "",
+        "Options": {
+          "1": "To prevent the mercury thread from falling back into the bulb on its own after the thermometer is removed from the patient's mouth, allowing an accurate reading",
+          "2": "To make the thermometer measure temperatures up to 500°C",
+          "3": "To convert Celsius readings directly into Kelvin",
+          "4": "To prevent the glass tube from expanding"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the constriction holds the mercury level steady once taken out of the mouth/armpit so the doctor or patient can read the temperature accurately before shaking it down. Options 2, 3, and 4 are false."
+      },
+      {
+        "Num": 7,
+        "Question_text": "What is the typical temperature measurement range of a clinical thermometer used to check human body temperature?",
+        "Question_image": "",
+        "Options": {
+          "1": "-10°C to 110°C",
+          "2": "0°C to 100°C",
+          "3": "35°C to 42°C",
+          "4": "50°C to 150°C"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because human body temperature fluctuates only within a narrow range around 37°C, so clinical thermometers are calibrated from 35°C to 42°C (94°F to 108°F). Options 1 and 2 represent laboratory thermometer ranges, and Option 4 is above human survival temperature."
+      },
+      {
+        "Num": 8,
+        "Question_text": "What is the 'specific heat' of a substance?",
+        "Question_image": "",
+        "Options": {
+          "1": "The total heat required to melt 10 kg of the substance",
+          "2": "The amount of heat required to raise the temperature of a unit mass (1 g or 1 kg) of the substance by 1°C",
+          "3": "The boiling point of a liquid at sea level",
+          "4": "The increase in length of a metal rod per degree rise in temperature"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because specific heat (c) is defined as the heat energy needed to increase the temperature of unit mass of a substance by 1°C, expressed in cal/(g·°C) or J/(kg·°C). Options 1, 3, and 4 describe latent heat, boiling point, and thermal expansion."
+      },
+      {
+        "Num": 9,
+        "Question_text": "When a substance of mass 3 kg receives 600 cal of heat, its temperature increases by 10°C. What is the specific heat of the substance?",
+        "Question_image": "",
+        "Options": {
+          "1": "200 cal/(kg·°C)",
+          "2": "18,000 cal/(kg·°C)",
+          "3": "2 cal/(kg·°C)",
+          "4": "20 cal/(kg·°C)"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because Q = m × c × ΔT → 600 cal = 3 kg × c × 10°C → c = 600 / 30 = 20 cal/(kg·°C). Options 1, 2, and 3 result from miscalculating the division."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Which device is used in laboratories to measure the heat content of an object and study heat exchange without heat loss to the surroundings?",
+        "Question_image": "",
+        "Options": {
+          "1": "Calorimeter",
+          "2": "Lactometer",
+          "3": "Barometer",
+          "4": "Sphygmomanometer"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because a calorimeter consists of an inner copper vessel placed inside a thermally insulated outer jacket to prevent heat transfer by conduction, convection, or radiation while measuring heat exchange. Options 2, 3, and 4 measure milk density, air pressure, and blood pressure."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "Why do railway engineers leave small gaps between consecutive steel rails when laying railway tracks?",
+        "Question_image": "",
+        "Options": {
+          "1": "To produce a rhythmic sound when train wheels pass over them",
+          "2": "To reduce friction between the train wheels and the rails",
+          "3": "To allow rainwater to drain underneath the tracks",
+          "4": "To provide space for the linear thermal expansion of steel rails during hot summer days so they do not bend or buckle"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because steel rails expand in length when heated by the sun in summer; leaving expansion gaps prevents the tracks from warping or bending out of alignment. Options 1, 2, and 3 are incorrect."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Which mathematical formula gives the change in length (Δl) during the linear expansion of a solid rod of initial length l₁ when heated by a temperature change ΔT?",
+        "Question_image": "",
+        "Options": {
+          "1": "Δl = λ × l₁ × ΔT",
+          "2": "Δl = l₁ / (λ × ΔT)",
+          "3": "Δl = λ + l₁ + ΔT",
+          "4": "Δl = m × c × ΔT"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because the increase in length (Δl = l₂ - l₁) is directly proportional to the original length (l₁) and the rise in temperature (ΔT), where λ (lambda) is the coefficient of linear expansion. Options 2 and 3 are incorrect formulas, and Option 4 calculates heat energy."
+      },
+      {
+        "Num": 13,
+        "Question_text": "What is the SI unit of the coefficient of linear expansion (λ), areal expansion (σ), and volumetric expansion (β)?",
+        "Question_image": "",
+        "Options": {
+          "1": "m / °C",
+          "2": "J / °C",
+          "3": "1 / °C (or °C⁻¹)",
+          "4": "kg / °C"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because λ = Δl / (l₁ × ΔT); since length units in numerator and denominator cancel out, the coefficient of thermal expansion has the unit of inverse temperature (1/°C or °C⁻¹). Options 1, 2, and 4 include incorrect units."
+      },
+      {
+        "Num": 14,
+        "Question_text": "If a copper rod of length 0.5 m is heated such that its temperature rises by 10°C (given the coefficient of linear expansion of copper λ = 17 × 10⁻⁶ °C⁻¹), by how much does its length increase?",
+        "Question_image": "",
+        "Options": {
+          "1": "8.5 × 10⁻⁴ m",
+          "2": "8.5 × 10⁻⁵ m (0.0085 cm)",
+          "3": "1.7 × 10⁻³ m",
+          "4": "3.4 × 10⁻⁵ m"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because Δl = λ × l₁ × ΔT = (17 × 10⁻⁶) × 0.5 × 10 = 85 × 10⁻⁶ m = 8.5 × 10⁻⁵ m (which equals 0.0085 cm). Options 1, 3, and 4 result from decimal or multiplication errors."
+      },
+      {
+        "Num": 15,
+        "Question_text": "How does a bimetallic strip made of two different metals (such as iron and brass) riveted together behave when heated?",
+        "Question_image": "",
+        "Options": {
+          "1": "It remains completely straight because all metals expand equally.",
+          "2": "It shrinks in length and becomes thicker.",
+          "3": "It melts immediately at room temperature.",
+          "4": "It bends into an arc because the two metals have different coefficients of thermal expansion, with the metal that expands more (brass) on the outer side."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because brass expands more than iron for the same temperature rise, forcing the bonded strip to curve with brass on the outside—a principle used in automatic thermostats in electric irons. Options 1, 2, and 3 are false."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Why do liquids NOT have a definite coefficient of linear or areal expansion, and instead possess only volumetric expansion?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because liquids have no fixed shape of their own and always take the shape of their container, expanding in three dimensions (volume)",
+          "2": "Because liquids do not expand at all when heated",
+          "3": "Because liquids only expand upward in a single straight line",
+          "4": "Because liquids have stronger intermolecular forces than solids"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because liquids lack a fixed length or surface area and fill the volume of their container, so heating causes volumetric expansion (ΔV = β × V₁ × ΔT). Options 2, 3, and 4 are scientifically inaccurate."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Among solids, liquids, and gases, which state of matter shows the maximum volumetric expansion for the same rise in temperature?",
+        "Question_image": "",
+        "Options": {
+          "1": "Solids",
+          "2": "Liquids",
+          "3": "Gases",
+          "4": "All three expand by the exact same volume"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because intermolecular forces in gases are negligible, allowing gas molecules to move apart rapidly when heated and expand far more than liquids or solids. Options 1, 2, and 4 are incorrect."
+      },
+      {
+        "Num": 18,
+        "Question_text": "What happens when a glass bottle completely filled to the brim with water is tightly corked and placed inside a freezer?",
+        "Question_image": "",
+        "Options": {
+          "1": "The water shrinks to half its volume.",
+          "2": "The bottle cracks or bursts because water expands on freezing below 4°C (anomalous expansion of water).",
+          "3": "The glass bottle melts inside the freezer.",
+          "4": "Nothing happens because water does not change volume when frozen."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because water expands as it cools from 4°C to 0°C and freezes into ice, exerting outward pressure that breaks the sealed glass bottle. Options 1, 3, and 4 are false."
+      },
+      {
+        "Num": 19,
+        "Question_text": "Why does an inverted empty glass bottle with a balloon stretched over its mouth inflate the balloon when the bottle is placed in warm water?",
+        "Question_image": "",
+        "Options": {
+          "1": "Warm water passes straight through the glass walls into the balloon.",
+          "2": "The glass bottle shrinks and squeezes the air out.",
+          "3": "The balloon melts and stretches downward.",
+          "4": "The air trapped inside the bottle absorbs heat, expands in volume, and pushes into the balloon."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because heating increases the kinetic energy of the air molecules inside the bottle, causing the gas to expand and inflate the attached balloon. Options 1, 2, and 3 are incorrect."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Why are overhead electric transmission cables strung slightly loose (sagging) between poles during summer?",
+        "Question_image": "",
+        "Options": {
+          "1": "So that when the metal wires contract in cold winter weather, they do not become overly tight and snap",
+          "2": "So that birds cannot sit on the wires",
+          "3": "Because loose wires carry higher electric voltage",
+          "4": "To prevent lightning from striking the poles"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because metallic wires contract in length when temperatures drop in winter; leaving slack during summer prevents excessive tension from snapping the cables in winter. Options 2, 3, and 4 are false."
+      }
+  
+    ]
+  }
+  

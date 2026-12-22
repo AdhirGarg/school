@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Reflection of Light",
+    "Batch": "1 of 2",
+    "NumQuestions":20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "Why are we unable to see objects inside a completely dark room?",
+        "Question_image": "",
+        "Options": {
+          "1": "Our eyes stop working in cold rooms.",
+          "2": "Objects absorb all air in the dark.",
+          "3": "No light falls on the objects to bounce back into our eyes.",
+          "4": "The walls block all sound waves."
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because vision happens when light hits an object and bounces into our eyes; without a light source, no rays reflect toward us. Options 1, 2, and 4 are false."
+      },
+      {
+        "Num": 2,
+        "Question_text": "What is the line drawn at 90 degrees to a reflecting surface at the spot where a light ray hits it called?",
+        "Question_image": "",
+        "Options": {
+          "1": "Normal",
+          "2": "Incident ray",
+          "3": "Reflected ray",
+          "4": "Point of incidence"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because the perpendicular line drawn at the contact spot is the normal. Option 2 is the incoming beam, Option 3 is the bouncing beam, and Option 4 is the contact spot itself."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Between which two lines is the angle of incidence measured?",
+        "Question_image": "",
+        "Options": {
+          "1": "The mirror surface and the incoming ray",
+          "2": "The incoming ray and the bouncing ray",
+          "3": "The mirror surface and the bouncing ray",
+          "4": "The incoming ray and the normal"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because the angle of incidence (i) lies between the incoming ray and the perpendicular normal. Options 1, 2, and 3 pair the wrong lines."
+      },
+      {
+        "Num": 4,
+        "Question_text": "According to the laws of reflection, how does the angle of reflection (r) compare to the angle of incidence (i)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Angle r is always twice angle i.",
+          "2": "Angle r is always equal to angle i.",
+          "3": "Angle r is always half of angle i.",
+          "4": "Angle r and angle i always add up to 180 degrees."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because the first law of reflection states that the angle of reflection equals the angle of incidence (i = r). Options 1, 3, and 4 give false relations."
+      },
+      {
+        "Num": 5,
+        "Question_text": "Which statement correctly describes the spatial arrangement of the incident ray, reflected ray, and normal?",
+        "Question_image": "",
+        "Options": {
+          "1": "All three lie in the exact same flat plane.",
+          "2": "They are always parallel to one another.",
+          "3": "The normal lies behind the mirror while the rays stay in front.",
+          "4": "The incoming and outgoing rays stay on the exact same side of the normal."
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because the laws of reflection state that all three lines share the same plane, with the two rays sitting on opposite sides of the normal. Options 2, 3, and 4 are false."
+      },
+      {
+        "Num": 6,
+        "Question_text": "A light beam strikes a flat mirror making a 40° angle with the mirror's surface. What is the angle of reflection?",
+        "Question_image": "",
+        "Options": {
+          "1": "40°",
+          "2": "90°",
+          "3": "50°",
+          "4": "140°"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because the normal is at 90° to the mirror, so the angle of incidence is 90° - 40° = 50°, making the angle of reflection 50° as well. Options 1, 2, and 4 confuse the surface angle with the normal angle."
+      },
+      {
+        "Num": 7,
+        "Question_text": "If the angle between a flat mirror and the bouncing ray is 23°, what is the angle of incidence?",
+        "Question_image": "",
+        "Options": {
+          "1": "23°",
+          "2": "46°",
+          "3": "113°",
+          "4": "67°"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because the angle of reflection is 90° - 23° = 67°, and since i = r, the angle of incidence is also 67°. Options 1, 2, and 3 result from wrong arithmetic."
+      },
+      {
+        "Num": 8,
+        "Question_text": "A light ray hits a plane mirror straight along the normal (0° from the normal). Along which path does it bounce back?",
+        "Question_image": "",
+        "Options": {
+          "1": "It grazes flat along the mirror surface at 90°.",
+          "2": "It retraces its exact path straight back along the normal (0°).",
+          "3": "It bends at a 45° angle to the left.",
+          "4": "It passes straight through the silvered back of the mirror."
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because when the angle of incidence is 0°, the angle of reflection is also 0°, sending the ray straight back along the same line. Options 1, 3, and 4 violate the laws of reflection."
+      },
+      {
+        "Num": 9,
+        "Question_text": "What kind of reflection occurs when parallel light rays hit a smooth, flat surface like still water and bounce back parallel to each other?",
+        "Question_image": "",
+        "Options": {
+          "1": "Regular reflection",
+          "2": "Irregular (diffused) reflection",
+          "3": "Total internal absorption",
+          "4": "Refraction"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because smooth surfaces keep parallel rays parallel after bouncing, producing a sharp image. Option 2 scatters rays in random directions, Option 3 absorbs light, and Option 4 bends light passing through transparent media."
+      },
+      {
+        "Num": 10,
+        "Question_text": "When a pebble is tossed into a calm pond, why does your reflection in the water suddenly turn blurry?",
+        "Question_image": "",
+        "Options": {
+          "1": "Water stops reflecting any light once ripples form.",
+          "2": "The ripples turn the water into a black opaque solid.",
+          "3": "Ripples create an uneven surface that scatters light in many directions (irregular reflection).",
+          "4": "The laws of reflection stop working on moving water."
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because ripples tilt the surface at varying angles, scattering reflected rays in different directions even though the reflection laws still hold at each tiny point. Options 1, 2, and 4 are false."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "When you stand 2 metres in front of a flat wall mirror, how far behind the mirror does your image appear, and what is the total distance between you and your image?",
+        "Question_image": "",
+        "Options": {
+          "1": "1 metre behind the mirror; 3 metres total distance",
+          "2": "2 metres behind the mirror; 2 metres total distance",
+          "3": "4 metres behind the mirror; 6 metres total distance",
+          "4": "2 metres behind the mirror; 4 metres total distance"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because a plane mirror forms an image at the exact same distance behind the glass as the object stands in front (2 m + 2 m = 4 m total). Options 1, 2, and 3 use wrong distances."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Why is the word 'AMBULANCE' printed backwards in mirror-image lettering on the front of emergency ambulances?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because of lateral inversion in plane mirrors, drivers ahead read it the right way around in their rear-view mirrors",
+          "2": "To save paint on the front hood",
+          "3": "Because upside-down letters reflect more sunlight at night",
+          "4": "To prevent pedestrians from reading the sign"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because a flat mirror swaps left and right (lateral inversion), flipping the reversed lettering back to normal for drivers looking in their mirrors. Options 2, 3, and 4 are false."
+      },
+      {
+        "Num": 13,
+        "Question_text": "Which set of characteristics accurately describes the image formed by a flat plane mirror?",
+        "Question_image": "",
+        "Options": {
+          "1": "Real, upside down, and smaller than the object",
+          "2": "Real, upright, and magnified",
+          "3": "Virtual, upright (erect), and the exact same size as the object",
+          "4": "Virtual, upside down, and stretched horizontally"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because a plane mirror creates a virtual image (cannot be caught on a screen) that stands right-side up and matches the object's size. Options 1, 2, and 4 describe curved mirrors or false properties."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Which formula calculates the number of images (n) formed when an object is placed between two plane mirrors inclined at an angle A?",
+        "Question_image": "",
+        "Options": {
+          "1": "n = (360° / A) + 1",
+          "2": "n = (360° / A) - 1",
+          "3": "n = 180° / A",
+          "4": "n = 360° × A"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because the textbook formula for multiple images between two angled mirrors is n = (360° / A) - 1. Options 1, 3, and 4 are wrong formulas."
+      },
+      {
+        "Num": 15,
+        "Question_text": "If two plane mirrors are placed at a 90° right angle to each other with a small toy between them, how many images of the toy will you see?",
+        "Question_image": "",
+        "Options": {
+          "1": "4 images",
+          "2": "2 images",
+          "3": "Infinite images",
+          "4": "3 images"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because using n = (360° / 90°) - 1 gives 4 - 1 = 3 distinct images. Options 1, 2, and 3 give wrong counts."
+      },
+      {
+        "Num": 16,
+        "Question_text": "How many images are formed when two plane mirrors are placed directly parallel and facing each other (like on opposite walls of a barber shop)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Infinite (countless) images",
+          "2": "Zero images",
+          "3": "Only 2 images",
+          "4": "Exactly 10 images"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because the angle between parallel mirrors is 0°, and light bounces back and forth endlessly between them to form an infinite chain of images. Options 2, 3, and 4 are false."
+      },
+      {
+        "Num": 17,
+        "Question_text": "Inside a kaleidoscope, three rectangular plane mirror strips are joined together in the shape of a triangular prism. What is the angle between each pair of mirrors?",
+        "Question_image": "",
+        "Options": {
+          "1": "90°",
+          "2": "45°",
+          "3": "60°",
+          "4": "120°"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is right because three equal-width strips form an equilateral triangle cross-section where each internal corner angle is 60°, creating symmetric multiple reflections of coloured glass pieces. Options 1, 2, and 4 are wrong angles."
+      },
+      {
+        "Num": 18,
+        "Question_text": "At what angle are the two plane mirrors fixed inside a simple periscope so that light entering from the top reflects straight down to the viewer's eye at the bottom?",
+        "Question_image": "",
+        "Options": {
+          "1": "90° to the tube walls",
+          "2": "45° to the tube walls (and parallel to each other)",
+          "3": "30° to the tube walls",
+          "4": "0° flat against the tube walls"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is right because placing both mirrors at 45° turns incoming horizontal light downward by 90° at the top mirror and back out horizontally by 90° at the bottom mirror. Options 1, 3, and 4 fail to guide the light beam out the eyepiece."
+      },
+      {
+        "Num": 19,
+        "Question_text": "Where is a periscope commonly used in real life?",
+        "Question_image": "",
+        "Options": {
+          "1": "To measure blood pressure in hospitals",
+          "2": "To check the purity of milk samples",
+          "3": "To separate iron nails from sawdust",
+          "4": "In submarines to watch objects above the water surface and in bunkers to observe the ground above safely"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is right because periscopes use two reflections to let observers see over obstacles or above water while remaining hidden or submerged. Options 1, 2, and 3 describe a sphygmomanometer, lactometer, and magnet."
+      },
+      {
+        "Num": 20,
+        "Question_text": "In a standard glass mirror used at home, why is the back surface of the transparent glass sheet coated with a thin layer of silver or aluminium followed by red lead oxide paint?",
+        "Question_image": "",
+        "Options": {
+          "1": "To reflect almost all incoming light and protect the delicate metal coating from scratches and moisture",
+          "2": "To let all light rays pass straight through the wall behind it",
+          "3": "To make the glass heavier so it does not float",
+          "4": "To turn white sunlight into dark green light"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is right because polished metal (silver or aluminium) acts as a smooth reflector while the protective paint keeps the metal layer from oxidizing or peeling off. Options 2, 3, and 4 are false."
+      }
+  
+    ]
+  }
+  

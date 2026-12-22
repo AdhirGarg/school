@@ -1,0 +1,271 @@
+{
+    "Class": 8,
+    "Subject": "Science",
+    "Chapter_name": "Composition of Matter",
+    "Batch": "1 of 2",
+    "NumQuestions": 20,
+    "QuestionsMCQ": [
+      {
+        "Num": 1,
+        "Question_text": "In which state of matter are the intermolecular forces of attraction the strongest and the intermolecular spaces the smallest?",
+        "Question_image": "",
+        "Options": {
+          "1": "Gaseous state",
+          "2": "Liquid state",
+          "3": "Plasma state",
+          "4": "Solid state"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because particles in a solid are tightly packed with very strong intermolecular attraction and minimal distance between them, giving solids a definite shape and volume. Options 1, 2, and 3 have weaker intermolecular forces and larger particle spacing."
+      },
+      {
+        "Num": 2,
+        "Question_text": "Which state of matter has a definite volume, no definite shape of its own, and possesses fluidity?",
+        "Question_image": "",
+        "Options": {
+          "1": "Liquid state",
+          "2": "Solid state",
+          "3": "Gaseous state",
+          "4": "Crystalline state"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because liquids have moderate intermolecular forces that keep their volume constant while allowing particles to slide over one another and take the shape of their container. Option 2 has a fixed shape, Option 3 has neither fixed shape nor fixed volume, and Option 4 is a type of solid."
+      },
+      {
+        "Num": 3,
+        "Question_text": "Why are gases highly compressible compared to solids and liquids?",
+        "Question_image": "",
+        "Options": {
+          "1": "Because gas molecules have zero mass",
+          "2": "Because gas particles are rigid and locked in fixed positions",
+          "3": "Because the intermolecular distances between gas particles are very large and forces of attraction are negligible",
+          "4": "Because gases always exist at absolute zero temperature"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because huge empty spaces exist between gas molecules, allowing external pressure to push them much closer together. Options 1, 2, and 4 are scientifically false."
+      },
+      {
+        "Num": 4,
+        "Question_text": "Which of the following is an example of a compound rather than an element or a mixture?",
+        "Question_image": "",
+        "Options": {
+          "1": "Oxygen gas (O₂)",
+          "2": "Pure water (H₂O)",
+          "3": "Air",
+          "4": "Soil"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because pure water is formed by the chemical combination of two elements (hydrogen and oxygen) in a fixed proportion by weight (1:8), with properties completely different from its constituent elements. Option 1 is an element, while Options 3 and 4 are mixtures."
+      },
+      {
+        "Num": 5,
+        "Question_text": "How do the properties of a compound compare with the properties of its constituent elements?",
+        "Question_image": "",
+        "Options": {
+          "1": "The compound always retains the exact physical and chemical properties of its elements.",
+          "2": "The compound exhibits only the properties of the heavier element.",
+          "3": "The constituent elements can be separated easily by simple filtration.",
+          "4": "The properties of a compound are completely different from those of its constituent elements."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because when elements combine chemically to form a compound (for example, flammable hydrogen and combustion-supporting oxygen forming fire-extinguishing water), new properties emerge. Options 1, 2, and 3 apply to mixtures rather than compounds."
+      },
+      {
+        "Num": 6,
+        "Question_text": "Which of the following is an example of a homogeneous mixture?",
+        "Question_image": "",
+        "Options": {
+          "1": "Common salt completely dissolved in water",
+          "2": "Sand mixed with iron filings",
+          "3": "Chalk powder stirred in water",
+          "4": "Cooking oil floating on water"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because a salt solution has uniform composition throughout and forms a single phase with no visible boundary between salt and water. Options 2, 3, and 4 are heterogeneous mixtures with distinct visible components."
+      },
+      {
+        "Num": 7,
+        "Question_text": "What is a true solution?",
+        "Question_image": "",
+        "Options": {
+          "1": "A heterogeneous mixture where large solid particles settle at the bottom",
+          "2": "A cloudy liquid that scatters a beam of light strongly",
+          "3": "A homogeneous mixture of two or more substances whose particle size is extremely small (around 10⁻⁹ m)",
+          "4": "A pure chemical element in molten form"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because a true solution (like sugar in water) is completely homogeneous with solute particles around 1 nanometer (10⁻⁹ m) that pass through filter paper without leaving residue. Option 1 describes a suspension, Option 2 describes a colloid, and Option 4 describes a pure element."
+      },
+      {
+        "Num": 8,
+        "Question_text": "Milk and fog are examples of which type of mixture, where dispersed particles have a diameter of about 10⁻⁵ m and scatter a beam of light?",
+        "Question_image": "",
+        "Options": {
+          "1": "True solution",
+          "2": "Colloid",
+          "3": "Suspension",
+          "4": "Pure compound"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because colloids (such as milk, fog, and smoke) appear homogeneous to the naked eye but contain intermediate-sized particles (~10⁻⁵ m) that do not settle on standing and scatter light. Option 1 has smaller particles, Option 3 has larger particles (~10⁻⁴ m) that settle down, and Option 4 is a pure substance."
+      },
+      {
+        "Num": 9,
+        "Question_text": "In a mixture of muddy water (a suspension), what is the approximate diameter of the solid particles suspended in the liquid?",
+        "Question_image": "",
+        "Options": {
+          "1": "Smaller than 10⁻¹² m",
+          "2": "Around 10⁻⁹ m",
+          "3": "Around 10⁻⁷ m",
+          "4": "Larger than 10⁻⁴ m"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because the textbook specifies that suspensions have particle diameters larger than 10⁻⁴ m, allowing them to be seen with the naked eye and separated by ordinary filter paper. Options 1, 2, and 3 list much smaller particle sizes."
+      },
+      {
+        "Num": 10,
+        "Question_text": "Which of the following is an example of a solid-in-solid homogeneous mixture (alloy)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Brass (copper and zinc)",
+          "2": "Sea water",
+          "3": "Smoke in air",
+          "4": "Soda water"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because brass is a uniform solid solution (alloy) made by mixing copper and zinc. Option 2 is solid-in-liquid, Option 3 is solid-in-gas, and Option 4 is gas-in-liquid."
+      }    ,
+      {
+        "Num": 11,
+        "Question_text": "What happens when organic compounds like sugar, glucose, or camphor are strongly heated in an evaporating dish until charred?",
+        "Question_image": "",
+        "Options": {
+          "1": "They turn into pure shiny iron metal.",
+          "2": "They evaporate completely leaving zero residue.",
+          "3": "They turn into blue copper sulphate crystals.",
+          "4": "They leave behind a black residue of carbon."
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because organic compounds are carbon compounds obtained directly or indirectly from plants and animals, and on strong heating they decompose to leave a black carbon residue. Options 1, 2, and 3 are scientifically false."
+      },
+      {
+        "Num": 12,
+        "Question_text": "Which of the following substances is classified as an inorganic compound?",
+        "Question_image": "",
+        "Options": {
+          "1": "Common salt (Sodium chloride) and limestone",
+          "2": "Glucose and sucrose (table sugar)",
+          "3": "Urea and proteins",
+          "4": "Camphor and starch"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because inorganic compounds (such as common salt, soda, rust, and blue vitriol) are obtained from minerals and rocks rather than living organisms. Options 2, 3, and 4 are organic carbon compounds."
+      },
+      {
+        "Num": 13,
+        "Question_text": "What are 'complex compounds' as described in Chapter 6?",
+        "Question_image": "",
+        "Options": {
+          "1": "Compounds made of only two hydrogen atoms",
+          "2": "Simple mixtures of sand and iron filings",
+          "3": "Compounds with large molecules formed by many atoms, often containing metal atoms like magnesium in chlorophyll or iron in haemoglobin",
+          "4": "Compounds that exist exclusively in the gaseous state"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because complex compounds (such as chlorophyll, haemoglobin, and cyanocobalamin/vitamin B₁₂) have intricate molecular structures containing metal atoms alongside carbon, hydrogen, oxygen, and nitrogen. Options 1, 2, and 4 are incorrect."
+      },
+      {
+        "Num": 14,
+        "Question_text": "Which specific metal atom is present at the center of the complex compound 'chlorophyll'?",
+        "Question_image": "",
+        "Options": {
+          "1": "Iron (Fe)",
+          "2": "Magnesium (Mg)",
+          "3": "Cobalt (Co)",
+          "4": "Copper (Cu)"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because chlorophyll contains a magnesium (Mg) atom in its complex molecular structure. Option 1 (Iron) is found in haemoglobin, Option 3 (Cobalt) is found in cyanocobalamin (vitamin B₁₂), and Option 4 is incorrect."
+      },
+      {
+        "Num": 15,
+        "Question_text": "What does the molecular formula of a compound indicate?",
+        "Question_image": "",
+        "Options": {
+          "1": "Only the colour and melting point of the compound",
+          "2": "The total weight of the laboratory beaker",
+          "3": "The physical state of the compound at 100°C",
+          "4": "The symbols of the constituent elements and the exact number of atoms of each element present in one molecule"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because a molecular formula (like H₂SO₄ or CaCO₃) uses chemical symbols and subscripts to show which elements make up a molecule and how many atoms of each are present. Options 1, 2, and 3 are incorrect."
+      },
+      {
+        "Num": 16,
+        "Question_text": "Using the cross-multiplication method of valencies, what is the correct molecular formula of Magnesium Chloride (valency of Mg = 2, valency of Cl = 1)?",
+        "Question_image": "",
+        "Options": {
+          "1": "MgCl₂",
+          "2": "Mg₂Cl",
+          "3": "MgCl",
+          "4": "Mg₂Cl₂"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because cross-multiplying the valencies of Mg (2) and Cl (1) gives 1 atom of Mg and 2 atoms of Cl, resulting in MgCl₂. Options 2, 3, and 4 fail to balance the valencies."
+      },
+      {
+        "Num": 17,
+        "Question_text": "What is the correct molecular formula of Carbon Dioxide (valency of C = 4, valency of O = 2)?",
+        "Question_image": "",
+        "Options": {
+          "1": "C₂O₄",
+          "2": "C₄O₂",
+          "3": "CO₂",
+          "4": "CO"
+        },
+        "Correct Option": 3,
+        "Reason_for Correct": "Option 3 is correct because cross-multiplying C (4) and O (2) gives C₂O₄, which is divided by the common factor 2 to obtain the simplest whole-number molecular formula CO₂. Options 1 and 2 are unsimplified ratios, and Option 4 is carbon monoxide."
+      },
+      {
+        "Num": 18,
+        "Question_text": "What is the molecular formula of Calcium Oxide (valency of Ca = 2, valency of O = 2)?",
+        "Question_image": "",
+        "Options": {
+          "1": "Ca₂O₂",
+          "2": "CaO",
+          "3": "CaO₂",
+          "4": "Ca₂O"
+        },
+        "Correct Option": 2,
+        "Reason_for Correct": "Option 2 is correct because both Calcium and Oxygen have a valency of 2; dividing the cross-multiplied ratio (2:2) by 2 gives the simplest formula CaO. Options 1, 3, and 4 are incorrect."
+      },
+      {
+        "Num": 19,
+        "Question_text": "In the compound Ammonia (NH₃), what is the valency of Nitrogen given that the valency of Hydrogen is 1?",
+        "Question_image": "",
+        "Options": {
+          "1": "1",
+          "2": "2",
+          "3": "4",
+          "4": "3"
+        },
+        "Correct Option": 4,
+        "Reason_for Correct": "Option 4 is correct because 1 atom of Nitrogen combines with 3 atoms of monovalent Hydrogen in NH₃, showing that Nitrogen has a valency of 3. Options 1, 2, and 3 are incorrect."
+      },
+      {
+        "Num": 20,
+        "Question_text": "Which method can be used to separate the components of a mixture (such as iron filings and sulphur), whereas it CANNOT separate the constituent elements of a compound?",
+        "Question_image": "",
+        "Options": {
+          "1": "Simple physical methods like magnetic separation, filtration, or distillation",
+          "2": "Electrolysis using high-voltage electric current",
+          "3": "Strong chemical decomposition reactions",
+          "4": "Nuclear fission inside a reactor"
+        },
+        "Correct Option": 1,
+        "Reason_for Correct": "Option 1 is correct because components of a mixture retain their individual properties and can be separated by simple physical methods (like using a magnet for iron filings), whereas compounds require chemical or electrochemical methods to break chemical bonds. Options 2, 3, and 4 are not simple physical separation methods."
+      }
+  
+    ]
+  }
+  

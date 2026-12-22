@@ -3,112 +3,441 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Class 8 AI Tutor</title>
+  <title>Class 8 Smart Learning App</title>
   <style>
     * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
     body { margin: 0; background: #f1f5f9; color: #1e293b; height: 100vh; display: flex; flex-direction: column; }
-    header { background: #4338ca; color: #fff; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; }
+    header { background: #3730a3; color: #fff; padding: 12px 18px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+    .mode-tabs { display: flex; gap: 8px; }
+    .tab-btn { background: rgba(255,255,255,0.15); color: #fff; border: 1px solid rgba(255,255,255,0.25); padding: 8px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 14px; }
+    .tab-btn.active { background: #fff; color: #3730a3; border-color: #fff; }
+    .screen { display: none; flex: 1; overflow-y: auto; flex-direction: column; max-width: 860px; width: 100%; margin: 0 auto; padding: 16px; }
+    .screen.active { display: flex; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 14px; }
     select, input[type="text"] { padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 14px; }
-    button { padding: 8px 14px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 14px; }
-    #openModal { background: #10b981; color: #fff; }
-    #sendBtn { background: #4f46e5; color: #fff; }
-    #sendBtn:disabled { background: #94a3b8; }
-    #chat { flex: 1; overflow-y: auto; padding: 16px; max-width: 840px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
-    #askForm { background: #fff; border-top: 1px solid #e2e8f0; padding: 12px; display: flex; flex-wrap: wrap; gap: 8px; max-width: 840px; width: 100%; margin: 0 auto; align-items: center; }
-    #qInput { flex: 1; min-width: 200px; }
+    button.primary { background: #4f46e5; color: #fff; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 14px; }
+    button.primary:disabled { background: #94a3b8; }
+    button.secondary { background: #e2e8f0; color: #1e293b; border: none; padding: 8px 12px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 13px; }
+    .opt-btn { display: block; width: 100%; text-align: left; background: #f8fafc; border: 2px solid #cbd5e1; padding: 12px 14px; border-radius: 10px; margin-bottom: 10px; font-size: 14.5px; cursor: pointer; transition: 0.15s; }
+    .opt-btn:hover:not(:disabled) { border-color: #6366f1; background: #eef2ff; }
+    .opt-btn.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; font-weight: 600; }
+    .opt-btn.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+    .reason-box { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 12px; border-radius: 8px; font-size: 13.5px; line-height: 1.5; margin-top: 12px; }
+    .badge-banner { text-align: center; padding: 24px; background: linear-gradient(135deg, #eef2ff, #ecfdf5); border-radius: 14px; border: 2px solid #a5b4fc; }
+    #chatFeed { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-bottom: 12px; }
     .msg-user { align-self: flex-end; background: #4f46e5; color: #fff; padding: 12px 16px; border-radius: 14px; max-width: 75%; }
-    .msg-bot { align-self: flex-start; background: #fff; border: 1px solid #e2e8f0; padding: 16px; border-radius: 14px; max-width: 88%; width: 100%; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
-    .status-bar { font-size: 12px; color: #4338ca; font-weight: 600; margin-bottom: 6px; }
-    .query-tag { font-size: 12px; color: #64748b; font-style: italic; margin-bottom: 8px; }
-    .ans-text { white-space: pre-wrap; line-height: 1.55; font-size: 14.5px; }
-    .meta { font-size: 12px; color: #475569; border-top: 1px solid #e2e8f0; margin-top: 12px; padding-top: 8px; font-weight: 500; }
-    img { max-height: 280px; border-radius: 8px; border: 1px solid #cbd5e1; margin-top: 10px; display: block; }
+    .msg-bot { align-self: flex-start; background: #fff; border: 1px solid #e2e8f0; padding: 16px; border-radius: 14px; width: 100%; }
+    img.preview { max-height: 260px; border-radius: 8px; border: 1px solid #cbd5e1; margin-top: 8px; display: block; }
   </style>
 </head>
 <body>
   <header>
     <span style="font-weight: 700; font-size: 18px;">🎓 Class 8 AI Tutor</span>
-    <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
-      <select id="subject">
-        <option value="Science">Science</option>
-        <option value="Maths">Maths</option>
-        <option value="English">English</option>
-        <option value="SST">SST (Social Studies)</option>
-      </select>
-      <label style="font-size: 13px;"><input id="webToggle" type="checkbox" checked /> Web Search</label>
-      <label style="font-size: 13px;"><input id="diagramToggle" type="checkbox" /> Diagram</label>
-      <button type="button" id="openModal">Upload PDF</button>
+    <div class="mode-tabs">
+      <button type="button" id="tabMcq" class="tab-btn active" onclick="switchMode('mcq')">1️⃣ Practice MCQs</button>
+      <button type="button" id="tabAsk" class="tab-btn" onclick="switchMode('ask')">2️⃣ Ask Textbook</button>
     </div>
   </header>
 
-  <main id="chat"></main>
+  <section id="screenMcq" class="screen active">
+    <div id="mcqSetupCard" class="card">
+      <h2 style="margin-top: 0;">📝 Select Chapter(s) for Practice Quiz</h2>
+      <p style="font-size: 13.5px; color: #475569;">Choose one chapter (e.g., Science - Chapter 1) or tick multiple chapters to mix questions:</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0;">
+        <label style="font-size: 13.5px; font-weight: 600;">Subject:
+          <select id="mcqSubjectFilter" onchange="renderChapterOptions()">
+            <option value="all">All Subjects</option>
+          </select>
+        </label>
+        <button type="button" class="secondary" onclick="selectAllChapters(true)">Select All</button>
+        <button type="button" class="secondary" onclick="selectAllChapters(false)">Clear</button>
+        <span id="selectedChapterCount" style="font-size: 12.5px; color: #4338ca; font-weight: 600;">0 selected</span>
+      </div>
 
-  <form id="askForm">
-    <input id="imgFile" type="file" accept="image/*" style="font-size: 12px; width: 175px;" />
-    <input id="qInput" type="text" required placeholder="Ask your question..." />
-    <button type="submit" id="sendBtn">Ask</button>
-  </form>
+      <select id="chapterMultiSelect" multiple size="7" onchange="updateSelectedCount()"
+        style="width: 100%; padding: 8px; border-radius: 10px; border: 1px solid #cbd5e1; font-size: 14px; background: #f8fafc;">
+        <option disabled>Loading chapters...</option>
+      </select>
+      <div style="font-size: 11.5px; color: #64748b; margin-top: 4px;">
+        💡 Tip: Hold <strong>Ctrl</strong> (or drag) to select multiple chapters (e.g., Chapter 1 + Chapter 10).
+      </div>
 
-  <dialog id="pdfModal" style="border: none; border-radius: 12px; padding: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); max-width: 400px; width: 90%;">
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 14px;">
+        <label style="font-size: 14px; font-weight: 600;">Number of Questions:
+          <select id="mcqCount">
+            <option value="5">5 Questions</option>
+            <option value="10" selected>10 Questions</option>
+            <option value="20">All (20 Questions)</option>
+          </select>
+        </label>
+        <button type="button" class="primary" onclick="startQuiz()">Start Quiz 🚀</button>
+      </div>
+    </div>
+
+    <div id="mcqRunnerCard" class="card" style="display: none;">
+      <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: #4338ca; margin-bottom: 10px;">
+        <span id="qProgress">Question 1 of 10</span>
+        <span id="qRunningScore">Score: 0</span>
+      </div>
+      <div id="qChapterTag" style="font-size: 12px; color: #64748b; margin-bottom: 6px;"></div>
+      <h3 id="qText" style="margin: 0 0 14px 0; line-height: 1.45;"></h3>
+      <img id="qImg" class="preview" style="display: none; margin-bottom: 14px;" />
+      <div id="optionsContainer"></div>
+      <div id="reasonBox" class="reason-box" style="display: none;"></div>
+      <div id="moreInfoBox" style="display: none; margin-top: 12px; padding: 14px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 13.5px; line-height: 1.5;"></div>
+
+      <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px;">
+        <button type="button" id="moreInfoBtn" class="secondary" style="display: none; background: #e0e7ff; color: #3730a3;" onclick="fetchMoreInfo()">🔍 More Info</button>
+        <button type="button" id="nextQBtn" class="primary" style="display: none;" onclick="nextQuestion()">Next Question &rarr;</button>
+      </div>
+
+    </div>
+
+    <div id="mcqResultCard" class="card" style="display: none;"></div>
+  </section>
+  <section id="screenAsk" class="screen">
+    <div class="card" style="padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+        <select id="askSubject">
+          <option value="Science">Science</option>
+          <option value="Maths">Maths</option>
+          <option value="English">English</option>
+          <option value="SST">SST</option>
+        </select>
+        <select id="askChapter">
+          <option value="Chapter 1">Chapter 1</option>
+          <option value="Chapter 2">Chapter 2</option>
+          <option value="Chapter 10">Chapter 10</option>
+          <option value="all">All Chapters</option>
+        </select>
+        <label style="font-size: 13px;"><input id="webToggle" type="checkbox" checked /> Web Fallback</label>
+        <label style="font-size: 13px;"><input id="diagramToggle" type="checkbox" /> Diagram</label>
+      </div>
+      <button type="button" class="secondary" onclick="document.getElementById('pdfModal').showModal()">➕ Extra: Upload Textbook PDF</button>
+    </div>
+
+    <div id="chatFeed"></div>
+
+    <form id="askForm" style="background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+      <input id="imgFile" type="file" accept="image/*" style="font-size: 12px; width: 170px;" />
+      <input id="qInput" type="text" required placeholder="Ask from selected Subject & Chapter..." style="flex: 1; min-width: 180px;" />
+      <button type="submit" id="sendBtn" class="primary">Ask</button>
+    </form>
+  </section>
+
+  <dialog id="pdfModal" style="border: none; border-radius: 12px; padding: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); max-width: 420px; width: 92%;">
     <form id="pdfForm" style="display: flex; flex-direction: column; gap: 12px;">
-      <h3 style="margin: 0;">📚 Upload Textbook PDF</h3>
+      <h3 style="margin: 0;">📚 Ingest Textbook Chapter (Extra)</h3>
       <select id="pdfSubject">
         <option value="Science">Science</option>
         <option value="Maths">Maths</option>
         <option value="English">English</option>
-        <option value="SST">SST (Social Studies)</option>
+        <option value="SST">SST</option>
       </select>
+      <input id="pdfChapter" type="text" value="Chapter 1" required placeholder="e.g., Chapter 1" />
       <input id="pdfFile" type="file" accept=".pdf" required />
       <div id="pdfMsg" style="font-size: 13px; color: #4338ca;"></div>
       <div style="display: flex; justify-content: flex-end; gap: 8px;">
-        <button type="button" id="closeModal" style="background: #e2e8f0;">Close</button>
-        <button type="submit" id="indexBtn" style="background: #10b981; color: #fff;">Index PDF</button>
+        <button type="button" class="secondary" onclick="document.getElementById('pdfModal').close()">Close</button>
+        <button type="submit" id="indexBtn" class="primary" style="background: #10b981;">Index Chapter PDF</button>
       </div>
     </form>
   </dialog>
 
   <script>
     const API = "http://localhost:8000";
-    const chat = document.getElementById("chat");
-    const modal = document.getElementById("pdfModal");
-    const subjectSelect = document.getElementById("subject");
-    const pdfSubjectSelect = document.getElementById("pdfSubject");
+    let quizQuestions = [];
+    let currentIdx = 0;
+    let score = 0;
+    let answeredCurrent = false;
 
-    // Persist selected subject across reloads
-    const savedSubj = localStorage.getItem("c8_subject");
-    if (savedSubj) {
-      subjectSelect.value = savedSubj;
-      pdfSubjectSelect.value = savedSubj;
+    function switchMode(mode) {
+      document.getElementById("tabMcq").classList.toggle("active", mode === "mcq");
+      document.getElementById("tabAsk").classList.toggle("active", mode === "ask");
+      document.getElementById("screenMcq").classList.toggle("active", mode === "mcq");
+      document.getElementById("screenAsk").classList.toggle("active", mode === "ask");
     }
-    subjectSelect.onchange = () => {
-      localStorage.setItem("c8_subject", subjectSelect.value);
-      pdfSubjectSelect.value = subjectSelect.value;
-    };
-    pdfSubjectSelect.onchange = () => {
-      localStorage.setItem("c8_subject", pdfSubjectSelect.value);
-      subjectSelect.value = pdfSubjectSelect.value;
-    };
 
-    document.getElementById("openModal").onclick = () => modal.showModal();
-    document.getElementById("closeModal").onclick = () => modal.close();
+    let allChaptersData = [];
 
-    // PDF Upload Handler
+    async function loadMcqChapters() {
+      const selectEl = document.getElementById("chapterMultiSelect");
+      const subjFilter = document.getElementById("mcqSubjectFilter");
+      try {
+        const res = await fetch(API + "/mcqs/chapters");
+        const data = await res.json();
+        allChaptersData = data.chapters || [];
+
+        if (allChaptersData.length === 0) {
+          selectEl.innerHTML = "<option disabled>No MCQ JSON files found in data/mcqs/</option>";
+          return;
+        }
+
+        // Populate unique subjects into the filter dropdown
+        const subjects = [...new Set(allChaptersData.map(c => c.subject))];
+        subjFilter.innerHTML = '<option value="all">All Subjects</option>';
+        subjects.forEach(s => {
+          const opt = document.createElement("option");
+          opt.value = s;
+          opt.textContent = s;
+          subjFilter.appendChild(opt);
+        });
+
+        renderChapterOptions();
+      } catch (err) {
+        selectEl.innerHTML = "<option disabled>Backend offline. Start FastAPI first.</option>";
+      }
+    }
+
+    function renderChapterOptions() {
+      const filterVal = document.getElementById("mcqSubjectFilter").value;
+      const selectEl = document.getElementById("chapterMultiSelect");
+      selectEl.innerHTML = "";
+
+      const filtered = allChaptersData.filter(ch => filterVal === "all" || ch.subject === filterVal);
+      filtered.forEach((ch, idx) => {
+        const opt = document.createElement("option");
+        opt.value = ch.file_id;
+        opt.textContent = ch.chapter_label + " — " + ch.chapter_name + " (" + ch.total_questions + " Qs)";
+        if (idx === 0) opt.selected = true;
+        selectEl.appendChild(opt);
+      });
+      updateSelectedCount();
+    }
+
+
+    function selectAllChapters(selectAll) {
+      const selectEl = document.getElementById("chapterMultiSelect");
+      Array.from(selectEl.options).forEach(opt => {
+        if (!opt.disabled) opt.selected = selectAll;
+      });
+      updateSelectedCount();
+    }
+
+    function updateSelectedCount() {
+      const count = document.getElementById("chapterMultiSelect").selectedOptions.length;
+      document.getElementById("selectedChapterCount").textContent = count + " chapter(s) selected";
+    }
+
+    loadMcqChapters();
+
+    async function startQuiz() {
+      const selectEl = document.getElementById("chapterMultiSelect");
+      const checked = Array.from(selectEl.selectedOptions).map(opt => opt.value);
+      if (checked.length === 0) return alert("Please select at least one chapter!");
+
+      const count = parseInt(document.getElementById("mcqCount").value, 10);
+      const res = await fetch(API + "/mcqs/start", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ file_ids: checked, num_questions: count, shuffle: true })
+      });
+      const data = await res.json();
+      quizQuestions = data.questions || [];
+      if (quizQuestions.length === 0) return alert("No questions available.");
+
+      currentIdx = 0;
+      score = 0;
+      document.getElementById("mcqSetupCard").style.display = "none";
+      document.getElementById("mcqResultCard").style.display = "none";
+      document.getElementById("mcqRunnerCard").style.display = "block";
+      renderQuestion();
+    }
+
+
+    function renderQuestion() {
+      answeredCurrent = false;
+      const q = quizQuestions[currentIdx];
+      document.getElementById("qProgress").textContent = "Question " + (currentIdx + 1) + " of " + quizQuestions.length;
+      document.getElementById("qRunningScore").textContent = "Score: " + score;
+      document.getElementById("qChapterTag").textContent = q.subject + " • " + q.source_chapter;
+      document.getElementById("qText").textContent = (currentIdx + 1) + ". " + q.Question_text;
+      document.getElementById("moreInfoBtn").style.display = "none";
+      document.getElementById("moreInfoBox").style.display = "none";
+      document.getElementById("moreInfoBox").innerHTML = "";
+
+      const imgEl = document.getElementById("qImg");
+      if (q.Question_image && q.Question_image.trim() !== "") {
+        imgEl.src = q.Question_image;
+        imgEl.style.display = "block";
+      } else {
+        imgEl.style.display = "none";
+      }
+
+      const reasonBox = document.getElementById("reasonBox");
+      reasonBox.style.display = "none";
+      reasonBox.textContent = "";
+      document.getElementById("nextQBtn").style.display = "none";
+
+      const optsDiv = document.getElementById("optionsContainer");
+      optsDiv.innerHTML = "";
+      Object.entries(q.Options).forEach(([optKey, optText]) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "opt-btn";
+        btn.dataset.opt = optKey;
+        btn.textContent = optKey + ". " + optText;
+        btn.onclick = () => selectOption(parseInt(optKey, 10), btn);
+        optsDiv.appendChild(btn);
+      });
+    }
+    async function fetchMoreInfo() {
+      const q = quizQuestions[currentIdx];
+      const btn = document.getElementById("moreInfoBtn");
+      const box = document.getElementById("moreInfoBox");
+      const correctKey = String(q["Correct Option"]);
+      const correctText = q.Options[correctKey] || "";
+
+      btn.disabled = true;
+      box.style.display = "block";
+      box.innerHTML =
+        '<div id="miTextbook" style="margin-bottom: 10px;">⏳ Searching textbook...</div>' +
+        '<div id="miWeb">⏳ Searching web...</div>' +
+        '<div id="miTimer" style="text-align: right; font-size: 11px; color: #64748b; margin-top: 6px;"></div>';
+
+      const tbEl = document.getElementById("miTextbook");
+      const webEl = document.getElementById("miWeb");
+      const timerEl = document.getElementById("miTimer");
+      let webTextEl = null;
+
+      try {
+        const res = await fetch(API + "/mcqs/more-info", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            subject: q.subject || "Science",
+            chapter: q.chapter_label || "all",
+            question_text: q.Question_text,
+            correct_answer: correctText
+          })
+        });
+
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = "";
+
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+          const lines = buffer.split("\n\n");
+          buffer = lines.pop();
+
+          for (const line of lines) {
+            if (!line.startsWith("data: ")) continue;
+            const ev = JSON.parse(line.slice(6));
+
+            if (ev.type === "textbook") {
+              const src = ev.data.source ? ' <small style="color:#059669;">[' + ev.data.source + ']</small>' : "";
+              tbEl.innerHTML =
+                '<strong>📖 Exact Textbook Context:</strong>' + src +
+                '<div style="margin-top:4px;color:#334155;background:#fff;padding:8px 10px;border-radius:6px;border:1px solid #e2e8f0;">' +
+                ev.data.text + '</div>';
+            } else if (ev.type === "web_status") {
+              webEl.innerHTML = '<strong>🌐 Web Insight (30–40 words):</strong> <small style="color:#4338ca;">' + ev.message + '</small><div id="miWebText" style="margin-top:4px;color:#334155;"></div>';
+              webTextEl = document.getElementById("miWebText");
+            } else if (ev.type === "web_token") {
+              if (!webTextEl) {
+                webEl.innerHTML = '<strong>🌐 Web Insight (30–40 words):</strong><div id="miWebText" style="margin-top:4px;color:#334155;"></div>';
+                webTextEl = document.getElementById("miWebText");
+              }
+              webTextEl.textContent += ev.text;
+            } else if (ev.type === "done") {
+              timerEl.textContent = "Completed in " + ev.elapsed_sec + "s";
+            }
+          }
+        }
+      } catch (err) {
+        box.innerHTML = '<span style="color:#dc2626;">Error fetching More Info: ' + err.message + '</span>';
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function selectOption(chosenNum, clickedBtn) {
+      if (answeredCurrent) return;
+      answeredCurrent = true;
+      const q = quizQuestions[currentIdx];
+      const correctNum = q["Correct Option"];
+      const allBtns = document.querySelectorAll(".opt-btn");
+
+      allBtns.forEach(b => {
+        b.disabled = true;
+        const bNum = parseInt(b.dataset.opt, 10);
+        if (bNum === correctNum) b.classList.add("correct");
+      });
+
+      if (chosenNum === correctNum) {
+        score++;
+        document.getElementById("qRunningScore").textContent = "Score: " + score;
+      } else {
+        clickedBtn.classList.add("wrong");
+      }
+
+      const reasonBox = document.getElementById("reasonBox");
+      reasonBox.textContent = "💡 Explanation: " + (q["Reason_for Correct"] || "");
+      reasonBox.style.display = "block";
+
+      const nextBtn = document.getElementById("nextQBtn");
+      nextBtn.textContent = (currentIdx + 1 < quizQuestions.length) ? "Next Question →" : "Finish & See Badge 🏆";
+      nextBtn.style.display = "inline-block";
+
+      document.getElementById("moreInfoBtn").style.display = "inline-block";
+    }
+
+    async function nextQuestion() {
+      currentIdx++;
+      if (currentIdx < quizQuestions.length) {
+        renderQuestion();
+      } else {
+        await showFinalScore();
+      }
+    }
+
+    async function showFinalScore() {
+      document.getElementById("mcqRunnerCard").style.display = "none";
+      const resCard = document.getElementById("mcqResultCard");
+      resCard.style.display = "block";
+
+      const res = await fetch(API + "/mcqs/grade", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ score: score, total: quizQuestions.length })
+      });
+      const badgeData = await res.json();
+
+      resCard.innerHTML =
+        '<div class="badge-banner">' +
+        '<div style="font-size: 42px; margin-bottom: 8px;">' + badgeData.badge.split(" ")[0] + '</div>' +
+        '<h2 style="margin: 0; color: #312e81;">' + badgeData.badge + '</h2>' +
+        '<p style="font-size: 18px; font-weight: 700; margin: 10px 0;">Final Score: ' + score + ' / ' + quizQuestions.length + ' (' + badgeData.percent + '%)</p>' +
+        '<p style="color: #475569; font-size: 14px; margin-bottom: 18px;">' + badgeData.message + '</p>' +
+        '<button type="button" class="primary" onclick="resetQuiz()">Choose Another Chapter / Retake</button>' +
+        '</div>';
+    }
+
+    function resetQuiz() {
+      document.getElementById("mcqResultCard").style.display = "none";
+      document.getElementById("mcqSetupCard").style.display = "block";
+    }
+
     document.getElementById("pdfForm").onsubmit = async (e) => {
       e.preventDefault();
       const msg = document.getElementById("pdfMsg");
       const btn = document.getElementById("indexBtn");
       btn.disabled = true;
-      msg.textContent = "⏳ Indexing PDF locally via Ollama...";
+      msg.textContent = "⏳ Indexing chapter PDF...";
 
       const fd = new FormData();
-      fd.append("subject", pdfSubjectSelect.value);
+      fd.append("subject", document.getElementById("pdfSubject").value);
+      fd.append("chapter", document.getElementById("pdfChapter").value);
       fd.append("file", document.getElementById("pdfFile").files[0]);
 
       try {
         const res = await fetch(API + "/upload", { method: "POST", body: fd });
         const data = await res.json();
         msg.textContent = res.ok
-          ? "✅ Indexed " + data.chunks_indexed + " chunks into " + data.subject + " (" + data.processing_time_sec + "s)"
+          ? "✅ Indexed " + data.chunks_indexed + " chunks into " + data.subject + " (" + data.chapter + ") in " + data.processing_time_sec + "s"
           : "❌ " + (data.detail || "Upload failed");
       } catch (err) {
         msg.textContent = "❌ Error: " + err.message;
@@ -117,31 +446,32 @@
       }
     };
 
-    // Streaming Ask Handler
     document.getElementById("askForm").onsubmit = async (e) => {
       e.preventDefault();
+      const chatFeed = document.getElementById("chatFeed");
       const q = document.getElementById("qInput").value.trim();
-      const subj = subjectSelect.value;
+      const subj = document.getElementById("askSubject").value;
+      const chap = document.getElementById("askChapter").value;
       const img = document.getElementById("imgFile").files[0];
       const sendBtn = document.getElementById("sendBtn");
 
-      // Render User Bubble
       const uBox = document.createElement("div");
       uBox.className = "msg-user";
-      uBox.innerHTML = '<div style="font-size:11px;opacity:0.8;margin-bottom:4px;font-weight:700;">' + subj + '</div>';
+      uBox.innerHTML = '<div style="font-size:11px;opacity:0.8;margin-bottom:4px;font-weight:700;">' + subj + ' • ' + chap + '</div>';
       const uText = document.createElement("div");
       uText.textContent = q;
       uBox.appendChild(uText);
       if (img) {
         const preview = document.createElement("img");
+        preview.className = "preview";
         preview.src = URL.createObjectURL(img);
         uBox.appendChild(preview);
       }
-      chat.appendChild(uBox);
+      chatFeed.appendChild(uBox);
 
-      // Prepare FormData
       const fd = new FormData();
       fd.append("subject", subj);
+      fd.append("chapter", chap);
       fd.append("question", q);
       fd.append("allow_web", document.getElementById("webToggle").checked);
       fd.append("force_diagram", document.getElementById("diagramToggle").checked);
@@ -151,22 +481,21 @@
       document.getElementById("imgFile").value = "";
       sendBtn.disabled = true;
 
-      // Create Streaming Bot Card
       const bBox = document.createElement("div");
       bBox.className = "msg-bot";
       const statusEl = document.createElement("div");
-      statusEl.className = "status-bar";
+      statusEl.style.cssText = "font-size:12px;color:#4338ca;font-weight:600;margin-bottom:6px;";
       statusEl.textContent = "⏳ Connecting to agent...";
       const queryEl = document.createElement("div");
-      queryEl.className = "query-tag";
+      queryEl.style.cssText = "font-size:12px;color:#64748b;font-style:italic;margin-bottom:8px;";
       const ansEl = document.createElement("div");
-      ansEl.className = "ans-text";
+      ansEl.style.cssText = "white-space:pre-wrap;line-height:1.55;font-size:14.5px;";
       const metaEl = document.createElement("div");
-      metaEl.className = "meta";
+      metaEl.style.cssText = "font-size:12px;color:#475569;border-top:1px solid #e2e8f0;margin-top:12px;padding-top:8px;";
 
       bBox.append(statusEl, queryEl, ansEl, metaEl);
-      chat.appendChild(bBox);
-      chat.scrollTop = chat.scrollHeight;
+      chatFeed.appendChild(bBox);
+      chatFeed.scrollTop = chatFeed.scrollHeight;
 
       try {
         const res = await fetch(API + "/ask", { method: "POST", body: fd });
@@ -184,19 +513,15 @@
           for (const line of lines) {
             if (!line.startsWith("data: ")) continue;
             const event = JSON.parse(line.slice(6));
-
-            if (event.type === "status") {
-              statusEl.textContent = event.message;
-            } else if (event.type === "query") {
-              queryEl.textContent = '🔍 Optimized Query: "' + event.rewritten_query + '"';
-            } else if (event.type === "vision") {
-              queryEl.textContent = "👁️ Image Text Extracted | " + queryEl.textContent;
-            } else if (event.type === "token") {
+            if (event.type === "status") statusEl.textContent = event.message;
+            else if (event.type === "query") queryEl.textContent = '🔍 Optimized Query: "' + event.rewritten_query + '"';
+            else if (event.type === "token") {
               statusEl.textContent = "🎓 Tutor Response";
               ansEl.textContent += event.text;
-              chat.scrollTop = chat.scrollHeight;
+              chatFeed.scrollTop = chatFeed.scrollHeight;
             } else if (event.type === "image") {
               const pic = document.createElement("img");
+              pic.className = "preview";
               pic.src = event.image_url;
               bBox.insertBefore(pic, metaEl);
             } else if (event.type === "done") {
@@ -211,7 +536,7 @@
         ansEl.textContent = err.message;
       } finally {
         sendBtn.disabled = false;
-        chat.scrollTop = chat.scrollHeight;
+        chatFeed.scrollTop = chatFeed.scrollHeight;
       }
     };
   </script>
